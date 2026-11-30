@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Ulf Kristersson blir statsminister för en regering med M, C, KD och L",
+      "link": "https://www.sverigesradio.se/artikel/9352998",
+      "summary": "Nu är det klart med ny regering i Sverige. Riksdagen har röstat ja till Ulf Kristersson som statsminister. Han ska leda en regering med Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet.",
+      "date": "2026-11-30T15:06:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/81a7a678-3fdc-4693-912d-ca47ea714a6a.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-11-30T15:23:49.829Z"
+    },
+    {
+      "title": "Olagliga krämer som bleker huden säljs i butiker",
+      "link": "https://www.sverigesradio.se/artikel/9352889",
+      "summary": "Farliga och olagliga krämer som bleker huden säljs i Göteborg. Det har P4 Göteborg sett när de besökt butiker i staden.",
+      "date": "2026-11-30T14:03:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/8cb0d5d8-d285-4218-8874-37d2249f1c75.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-11-30T15:23:49.829Z"
+    },
+    {
       "title": "Han är statsminister igen",
       "link": "https://8sidor.se/politik/2026/11/han-ar-statsminister-igen/",
       "summary": "Nu har riksdagen röstat. Ulf Kristersson från partiet Moderaterna är statsminister igen.",
@@ -85,7 +105,7 @@
       "link": "https://8sidor.se/varlden/2026/11/sarskild-grupp-till-gaza/",
       "summary": "Israels attacker i området Gaza fortsätter. Nu ska en särskild grupp till Gaza för att få Hamas att sluta med vapen.",
       "date": "2026-11-30T09:20:36.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/Gaza2.jpg",
+      "image": "https://8sidor.se/app/uploads/2026/11/gazacity.jpg",
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-30T09:42:02.373Z"
@@ -1769,36 +1789,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-16T17:26:29.274Z"
-    },
-    {
-      "title": "Centerpartiet besked – Vänsterpartiet får inte vara med",
-      "link": "https://www.sverigesradio.se/artikel/9343804",
-      "summary": "Centerpartiets partiledare Elisabeth Thand Ringqvist har nu berättat att de vill vara med i en regering med Socialdemokraterna och Miljöpartiet. Hon säger att det då kommer bli mycket centerpolitik. Elisabeth Thand Ringqvist säger att Vänsterpartiet bara får vara med och samarbeta med den regeringen.",
-      "date": "2026-11-16T15:18:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/37ac6c05-06c9-4f7a-b67e-6e134d09701a.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-16T15:21:32.401Z"
-    },
-    {
-      "title": "Elever gör dörrkryckor för bättre säkerhet i skolan",
-      "link": "https://www.sverigesradio.se/artikel/9343842",
-      "summary": "Eleverna på den anpassade gymnasieskolan i Sundsvall gör 500 dörrkryckor till kommunen . Kryckan är en sorts dörrstopp. Dörrkryckan är en pinne som man kan sätta mellan golvet och dörrhandtaget, så att ingen kan trycka ner handtaget och öppna dörren utifrån.",
-      "date": "2026-11-16T15:09:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/3d0417ad-1ef7-4bc2-a7fc-60d47f6a0165.png?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-16T15:21:32.401Z"
-    },
-    {
-      "title": "Ledaren för kriminella gänget Foxtrot fortfarande aktiv",
-      "link": "https://www.sverigesradio.se/artikel/9343690",
-      "summary": "Polisen tror att gängledaren Rawa Majid fortfarande är aktiv. Hans kriminella gäng Foxtrot är svagare än tidigare, enligt polisen. Men medlemmar begår fortfarande brott i Sverige.",
-      "date": "2026-11-16T14:40:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/830efd8f-6bd7-43aa-aae0-e3309d77339d.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-16T15:21:32.401Z"
     }
   ]
 }
