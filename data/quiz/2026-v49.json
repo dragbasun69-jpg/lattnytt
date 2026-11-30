@@ -1,0 +1,225 @@
+{
+  "id": "2026-v49",
+  "year": 2026,
+  "week": 49,
+  "title": "Nyhetsquiz vecka 49",
+  "period": "23–27 november 2026",
+  "siteUrl": "https://dragbasun69-jpg.github.io/lattnytt/",
+  "created": "2026-11-30T05:13:25.376Z",
+  "model": "manuellt",
+  "teacherIntro": "Veckans quiz handlar om omröstningen om ny statsminister, FN:s klimatmöte, dyrare bensin, ett jättestort pepparkakshus, en ny gymnasieutbildning och rymdfarkosten Voyager 1. Alla flervalsfrågor går att besvara med rubriken och ingressen på sajten Lätt nytt.",
+  "lessonTips": [
+    "Låt eleverna arbeta i par och leta upp nyheterna på sajten innan de svarar på flervalsfrågorna.",
+    "Gå igenom ordfrågorna tillsammans och låt eleverna hitta på egna meningar med orden.",
+    "Använd diskussionsfrågorna i smågrupper och avsluta med en kort redovisning i helklass.",
+    "Kör Kahooten som repetition i slutet av lektionen."
+  ],
+  "news": [
+    {
+      "n": 1,
+      "title": "Riksdagen röstar om Ulf Kristersson",
+      "studentSummary": "Riksdagens talman har pratat med alla partiledare. Nu ska riksdagen rösta om Moderaternas ledare Ulf Kristersson kan bli statsminister. Omröstningen är måndag den 30 november.",
+      "teacherBackground": "I Sverige är det talmannen som föreslår en ny statsminister, och sedan röstar riksdagen. Den som föreslås godkänns om inte mer än hälften av riksdagens 349 ledamöter röstar nej. Talmannen får föreslå en statsminister högst fyra gånger. Om riksdagen säger nej alla fyra gångerna blir det ett nytt val (extraval).",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9349354",
+      "originalTitle": "Riksdagen ska rösta om Ulf Kristersson som statsminister"
+    },
+    {
+      "n": 2,
+      "title": "Inget nytt avtal på klimatmötet",
+      "studentSummary": "FN:s stora klimatmöte COP 31 var i Turkiet. Länderna kunde inte komma överens om ett nytt avtal för att minska klimatförändringarna. Länder som säljer mycket olja vill fortsätta med det, vilket bland annat EU tycker är fel.",
+      "teacherBackground": "COP är FN:s årliga klimatmöte där världens länder förhandlar om hur klimatförändringarna ska begränsas. På mötet i Paris 2015 kom länderna överens om Parisavtalet, som säger att den globala uppvärmningen ska hållas långt under två grader. Besluten på klimatmötena fattas i samförstånd, så ett enda land eller en grupp länder kan stoppa ett avtal.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9348240",
+      "originalTitle": "Världens länder kom inte överens om klimatet"
+    },
+    {
+      "n": 3,
+      "title": "Bensin och diesel blir dyrare",
+      "studentSummary": "Den 1 december blir bensin och diesel tre kronor dyrare per liter. Det beror på att en tillfällig skattesänkning tas bort. Därför tankar en del extra mycket nu, och bränslet kan ta slut på vissa mackar.",
+      "teacherBackground": "En stor del av priset på bensin och diesel är skatt till staten. Riksdagen kan besluta att sänka skatten på drivmedel under en period, till exempel när priserna är höga. Läraren kan kontrollera i nyhetsartikeln hur länge sänkningen har gällt.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9351398",
+      "originalTitle": "Bensin och diesel kan ta slut på vissa mackar"
+    },
+    {
+      "n": 4,
+      "title": "Pepparkakshus med eldsprutande drake",
+      "studentSummary": "Konstnären Erik Olof Wiklund har byggt Sveriges största pepparkakshus för femte året i rad. I år ser huset ut som ett sagoslott med många torn. Över slottet flyger en drake som sprutar eld.",
+      "teacherBackground": "Att baka pepparkakor och bygga pepparkakshus är en vanlig jultradition i Sverige. Många städer och museer har utställningar med pepparkakshus i december. Läraren kan kontrollera i artikeln var pepparkakshuset visas.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9351872",
+      "originalTitle": "Drake sprutar eld över Sveriges största pepparkakshus"
+    },
+    {
+      "n": 5,
+      "title": "Ny utbildning om betong i Torsby",
+      "studentSummary": "Det väntas bli brist på arbetare som jobbar med betong. Därför startar en ny gymnasieutbildning i Torsby. Den tar emot elever från hela Sverige och startar hösten 2027.",
+      "teacherBackground": "Betong är ett av de vanligaste byggmaterialen och görs av cement, vatten, sand och sten. Torsby ligger i Värmland. På gymnasiet finns yrkesprogram, till exempel bygg- och anläggningsprogrammet, där eleverna lär sig ett yrke.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9351682",
+      "originalTitle": "Det behövs fler som arbetar med betong"
+    },
+    {
+      "n": 6,
+      "title": "Voyager 1 är långt ute i rymden",
+      "studentSummary": "Rymdfarkosten Voyager 1 har varit i rymden i nästan 50 år. Nu är den ett ljusdygn från jorden. Det betyder att ljuset behöver ett dygn för att nå dit.",
+      "teacherBackground": "Voyager 1 skickades upp av den amerikanska rymdstyrelsen NASA år 1977. Den är det föremål som människor har byggt som har kommit längst bort från jorden. Ett ljusdygn är den sträcka som ljuset färdas på ett dygn, ungefär 26 miljarder kilometer. Farkosten har med sig en skiva med ljud och bilder från jorden.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/varlden/2026/11/farkost-undersoker-rymden/",
+      "originalTitle": "Farkost undersöker rymden"
+    }
+  ],
+  "questions": {
+    "mc": [
+      {
+        "q": "Nyheten om omröstningen i riksdagen: Vem har bestämt att riksdagen ska rösta om Ulf Kristersson som statsminister?",
+        "options": [
+          "Riksdagens talman",
+          "Alla väljare i Sverige",
+          "Centerpartiets ledare",
+          "Kungen"
+        ],
+        "answer": 0,
+        "explanation": "Ingressen säger att riksdagens talman har pratat med alla partiledare och bestämt att riksdagen ska rösta.",
+        "news": 1
+      },
+      {
+        "q": "Nyheten om klimatmötet COP 31 i Turkiet: Varför blev det inget nytt avtal?",
+        "options": [
+          "Alla länder tyckte att klimatet redan var tillräckligt bra",
+          "Mötet ställdes in på grund av dåligt väder",
+          "Länder som säljer mycket olja vill fortsätta med det, och andra länder tycker att det är fel",
+          "Turkiet ville inte ha mötet i sitt land"
+        ],
+        "answer": 2,
+        "explanation": "Ingressen säger att länder som säljer mycket olja vill fortsätta med det och att bland annat EU tycker att det är fel. Därför kom länderna inte överens.",
+        "news": 2
+      },
+      {
+        "q": "Nyheten om bensin och diesel: Varför tankar en del människor extra mycket just nu?",
+        "options": [
+          "Mackarna ska stänga under hela december",
+          "De vill tanka innan priset höjs med tre kronor per liter",
+          "Priset på bensin sänks med tre kronor per liter",
+          "Det kommer en ny sorts bensin den 1 december"
+        ],
+        "answer": 1,
+        "explanation": "Priset höjs med tre kronor per liter den 1 december, när en tillfällig skattesänkning tas bort. Därför tankar en del innan dess.",
+        "news": 3
+      },
+      {
+        "q": "Nyheten om Sveriges största pepparkakshus: Vad stämmer om Erik Olof Wiklunds pepparkakshus?",
+        "options": [
+          "Han har byggt det största pepparkakshuset flera år i rad",
+          "Det är det första pepparkakshus han har byggt",
+          "Det är byggt av choklad i stället för pepparkaka",
+          "I år ser det ut som en vanlig villa"
+        ],
+        "answer": 0,
+        "explanation": "Han har byggt Sveriges största pepparkakshus för femte året i rad. I år ser det ut som ett sagoslott med torn och en drake.",
+        "news": 4
+      },
+      {
+        "q": "Nyheten om betong: Varför startar en ny gymnasieutbildning i Torsby?",
+        "options": [
+          "Torsby ska bara ta emot elever från sin egen kommun",
+          "Betong ska inte användas när man bygger hus längre",
+          "Det finns redan för många som jobbar med betong",
+          "Det väntas bli brist på arbetare som jobbar med betong"
+        ],
+        "answer": 3,
+        "explanation": "Ingressen säger att det väntas bli brist på betongarbetare och att utbildningen tar emot elever från hela Sverige.",
+        "news": 5
+      },
+      {
+        "q": "Nyheten om farkosten Voyager 1: Vad stämmer?",
+        "options": [
+          "Den skickades upp till rymden förra året",
+          "Den är ett ljusår från jorden",
+          "Den har landat på månen",
+          "Den har varit i rymden i nästan 50 år"
+        ],
+        "answer": 3,
+        "explanation": "Ingressen säger att Voyager 1 har varit i rymden i nästan 50 år och att den är ett ljusdygn (inte ett ljusår) från jorden.",
+        "news": 6
+      }
+    ],
+    "words": [
+      {
+        "word": "talman",
+        "context": "Riksdagens talman har idag tisdag pratat med alla partiledarna i Sveriges riksdag.",
+        "options": [
+          "En person som håller tal på fester",
+          "Landets statsminister",
+          "Den som leder riksdagens arbete och möten",
+          "En journalist som rapporterar från riksdagen"
+        ],
+        "answer": 2,
+        "explanation": "Talmannen leder riksdagens arbete och föreslår vem som ska bli statsminister."
+      },
+      {
+        "word": "brist",
+        "context": "Det väntas bli brist på arbetare som jobbar med betong.",
+        "options": [
+          "Att det finns för mycket av något",
+          "En sorts byggmaterial",
+          "Ett fel på en maskin",
+          "Att det finns för lite av något"
+        ],
+        "answer": 3,
+        "explanation": "Brist betyder att det inte finns tillräckligt av något, här arbetare."
+      },
+      {
+        "word": "tillfällig",
+        "context": "Det beror på att en tillfällig sänkning av skatten tas bort.",
+        "options": [
+          "Som gäller för alltid",
+          "Som bara gäller under en kort tid",
+          "Som är förbjuden",
+          "Som är mycket stor"
+        ],
+        "answer": 1,
+        "explanation": "Något tillfälligt gäller bara en period och tar sedan slut."
+      },
+      {
+        "word": "avtal",
+        "context": "Länderna hade inte kunnat komma överens om ett nytt avtal för att minska klimatförändringarna.",
+        "options": [
+          "Ett långt tal på ett möte",
+          "En tävling mellan länder",
+          "En överenskommelse som flera parter bestämmer tillsammans",
+          "En sorts skatt på olja"
+        ],
+        "answer": 2,
+        "explanation": "Ett avtal är något som två eller flera parter kommer överens om och lovar att följa."
+      }
+    ],
+    "discussion": [
+      {
+        "q": "Riksdagen röstar om vem som ska bli statsminister. Varför tror ni att det är riksdagen, och inte en enda person, som bestämmer det?",
+        "tips": "Prata om demokrati: väljarna röstar fram riksdagen, och riksdagen bestämmer vem som ska leda regeringen. Jämför gärna med andra länder eller med hur beslut fattas i en klass eller förening. Håll samtalet neutralt och ta inte ställning för något parti.",
+        "news": 1
+      },
+      {
+        "q": "Det är svårt för världens länder att komma överens om klimatet. Varför är det så svårt? Vad kan en vanlig person göra för klimatet?",
+        "tips": "Länder har olika intressen, till exempel länder som tjänar pengar på olja. Låt eleverna jämföra vad länder kan göra tillsammans med vad man kan göra själv i vardagen, till exempel resor, mat och återvinning.",
+        "news": 2
+      },
+      {
+        "q": "Bensin blir dyrare. Hur påverkar höga priser på bensin eller el människors vardag? Vilka påverkas mest?",
+        "tips": "Prata om att det kan bero på var man bor, till exempel på landet där man ofta behöver bil. Eleverna kan också nämna kollektivtrafik, cykel och att priser påverkar familjens ekonomi. Undvik att ta ställning i frågan om skatter.",
+        "news": 3
+      },
+      {
+        "q": "Det behövs fler som jobbar med betong. Vilka yrken tror ni behövs i framtiden? Vad skulle ni vilja jobba med?",
+        "tips": "Prata om yrkesprogram och högskoleprogram, om att flytta för att plugga och om vilka yrken som behövs där eleverna bor. Låt eleverna berätta om sina egna drömyrken.",
+        "news": 5
+      }
+    ]
+  },
+  "kahoot": {
+    "uuid": "5ea6a77a-713d-451b-8225-d8837ffbfead",
+    "url": "https://create.kahoot.it/creator/5ea6a77a-713d-451b-8225-d8837ffbfead"
+  }
+}
