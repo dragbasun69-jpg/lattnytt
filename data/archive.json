@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Han är statsminister igen",
+      "link": "https://8sidor.se/politik/2026/11/han-ar-statsminister-igen/",
+      "summary": "Nu har riksdagen röstat. Ulf Kristersson från partiet Moderaterna är statsminister igen.",
+      "date": "2026-11-30T13:29:46.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/11/261130_kristersson.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-11-30T13:38:44.703Z"
+    },
+    {
+      "title": "Framtidens hus som kakor",
+      "link": "https://8sidor.se/din-vardag/2026/11/framtidens-hus-som-kakor/",
+      "summary": "Hur bor vi i framtiden? I en raket, kyrka eller flygande bil? Nu finns en tävling med pepparkakshus.",
+      "date": "2026-11-30T12:48:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/11/web-pepparkaka-raket.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-11-30T13:38:44.703Z"
+    },
+    {
+      "title": "Äldre mer aktiva idag jämfört med förr",
+      "link": "https://www.sverigesradio.se/artikel/9352836",
+      "summary": "Äldre personer över 65 år är oftare med i olika föreningar jämfört med resten av befolkningen i Sverige. De äldre är också mer intresserade av politik. Det visar en ny rapport från SOM-institutet vid Göteborgs universitet.",
+      "date": "2026-11-30T11:52:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/ea6bf49b-c9b2-4d32-85ed-9cff16c32865.jpeg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-11-30T13:38:44.703Z"
+    },
+    {
       "title": "Viktigt att kontrollera julbelysningen innan den tänds",
       "link": "https://www.sverigesradio.se/artikel/9352689",
       "summary": "Nu lyser julstjärnor och adventsljusstakar i fönstren. Men det gäller att kontrollera så att julbelysningen är hel. Om belysningen är trasig kan det hända en olycka . Särskilt viktigt är det att kontrollera gammal belysning, säger elektrikern Mathias Hultman.",
@@ -1766,16 +1796,6 @@
       "summary": "Polisen tror att gängledaren Rawa Majid fortfarande är aktiv. Hans kriminella gäng Foxtrot är svagare än tidigare, enligt polisen. Men medlemmar begår fortfarande brott i Sverige.",
       "date": "2026-11-16T14:40:00.000Z",
       "image": "https://image-api.sr.se/v1/static/AA/4916/830efd8f-6bd7-43aa-aae0-e3309d77339d.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-16T15:21:32.401Z"
-    },
-    {
-      "title": "Centerpartiet går vidare med den rödgröna sidan i politiken",
-      "link": "https://www.sverigesradio.se/artikel/9343591",
-      "summary": "Sverige har fortfarande ingen ny regering efter valet. Det senaste som hänt är att Centerpartiet väljer den rödgröna sidan i politiken, med Socialdemokraternas Magdalena Andersson som statsminister. Det sa partiledaren Elisabeth Thand Ringqvist igår söndag.",
-      "date": "2026-11-16T12:44:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/df76ed16-0526-4f37-b884-f75c5c88c5be.jpg?w=1200&h=675&q=75",
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-16T15:21:32.401Z"
