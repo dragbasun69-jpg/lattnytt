@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Ulf Kristersson vald till statsminister igen",
+      "link": "https://www.sverigesradio.se/artikel/9353172",
+      "summary": "Ulf Kristersson blir Sveriges statsminister igen. Det blev klart när riksdagen röstade på måndagen. Den nya regeringen består av Moderaterna, Liberalerna, Kristdemokraterna och Centerpartiet. Regeringen kallar sig för samarbetsregeringen. Den här gången samarbetar den inte med partiet Sverigedemokraterna.",
+      "date": "2026-11-30T16:09:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/16ea969c-3519-4885-82cb-87f22ea0b16e.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-11-30T17:19:36.864Z"
+    },
+    {
+      "title": "Centern röstade olika om Ulf Kristersson",
+      "link": "https://www.sverigesradio.se/artikel/9353156",
+      "summary": "Sveriges statsminister heter Ulf Kristersson. Det röstade riksdagen om på måndagen. Mycket har handlat om vilken statsminister Centerpartiet skulle rösta ja till. Efter valet har Centerpartiet 25 riksdagsledamöter. Dom 25, var inte alls överens om vilken statsminister de ville ha.",
+      "date": "2026-11-30T16:00:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/1706abce-435d-487d-b430-cdf324eaabc7.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-11-30T17:19:36.864Z"
+    },
+    {
       "title": "Ulf Kristersson blir statsminister för en regering med M, C, KD och L",
       "link": "https://www.sverigesradio.se/artikel/9352998",
       "summary": "Nu är det klart med ny regering i Sverige. Riksdagen har röstat ja till Ulf Kristersson som statsminister. Han ska leda en regering med Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet.",
@@ -1769,26 +1789,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Hundarnas rastgård ska bli tillgänglig för alla",
-      "link": "https://www.sverigesradio.se/artikel/9343869",
-      "summary": "Viveka och Johan Heilborn i Östersund ska se till att en hundrastgård där blir tillgänglig för alla. I en hundrastgård kan hundarna springa fritt och leka. Där behöver hundägarna inte vara oroliga att deras hund ska rymma.",
-      "date": "2026-11-16T16:33:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/9e98e33d-9ca7-48df-9bb0-426873e50b56.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-16T17:26:29.274Z"
-    },
-    {
-      "title": "Svårt för Julia att bevisa att hon kan svenska",
-      "link": "https://www.sverigesradio.se/artikel/9343836",
-      "summary": "Testet i svenska för den som söker medborgarskap är försenat. Det blir troligen klart först år 2030. Fram till dess kan det bli svårt för personer utan betyg från till exempel sfi att visa att de kan svenska.",
-      "date": "2026-11-16T15:31:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/e8175ce2-9134-4cf8-9631-cebb248c6f14.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-16T17:26:29.274Z"
     }
   ]
 }
