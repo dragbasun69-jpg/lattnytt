@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Viktigt att kontrollera julbelysningen innan den tänds",
+      "link": "https://www.sverigesradio.se/artikel/9352689",
+      "summary": "Nu lyser julstjärnor och adventsljusstakar i fönstren. Men det gäller att kontrollera så att julbelysningen är hel. Om belysningen är trasig kan det hända en olycka . Särskilt viktigt är det att kontrollera gammal belysning, säger elektrikern Mathias Hultman.",
+      "date": "2026-11-30T11:13:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/656867ca-90d9-49a7-a2ad-ea60e2531ec9.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-11-30T11:23:13.767Z"
+    },
+    {
+      "title": "Sirius från Uppsala är svenska mästare i fotboll",
+      "link": "https://www.sverigesradio.se/artikel/9352727",
+      "summary": "Laget Sirius från Uppsala är svenska mästare i fotboll. Det är första gången Sirius vinner SM-guld.",
+      "date": "2026-11-30T10:56:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/59e8d004-caab-497c-ac41-94cb7a03e70f.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-11-30T11:23:13.767Z"
+    },
+    {
+      "title": "Stort intresse för datacenter i Norrland",
+      "link": "https://www.sverigesradio.se/artikel/9352646",
+      "summary": "Flera kommuner i Sverige får många frågor om att bygga datacenter. Det visar en kartläggning som P4 har gjort. Det handlar om företag som vill bygga stora hallar med dataservrar. Kommunerna i Norrland får mest frågor.",
+      "date": "2026-11-30T10:02:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/c9ca5e03-d440-4b51-83fb-8a26e9dd59ec.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-11-30T11:23:13.767Z"
+    },
+    {
       "title": "Nyheter på lätt svenska den 30 november",
       "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-30-november-5/",
       "summary": "",
@@ -1749,16 +1779,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-16T15:21:32.401Z"
-    },
-    {
-      "title": "Dans hjälper äldre med beroende",
-      "link": "https://www.sverigesradio.se/artikel/9342486",
-      "summary": "Äldre patienter som var beroende av alkohol eller droger fick dansa som hjälp för att må bättre. Under fem år fick de träna dans. Kjell som är nykter alkoholist valde att fortsätta med dansen.",
-      "date": "2026-11-16T10:39:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/b102aa4e-4d69-40ab-999e-e80050378099.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-16T11:35:21.506Z"
     }
   ]
 }
