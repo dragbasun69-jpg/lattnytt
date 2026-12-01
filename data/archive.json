@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Andreas Almgren får pris",
+      "link": "https://8sidor.se/sport/2026/12/andreas-almgren-far-pris/",
+      "summary": "Löparen Andreas Almgren får priset Bragdguldet. Han har vunnit flera viktiga lopp under året.",
+      "date": "2026-12-01T12:58:12.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/almgren.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T13:20:38.798Z"
+    },
+    {
+      "title": "Centerpartister lämnar partiet i protest",
+      "link": "https://www.sverigesradio.se/artikel/9353773",
+      "summary": "Flera centerpartister runt om i Sverige lämnar partiet. De ville inte att partiet skulle stötta Ulf Kristersson som statsminister.",
+      "date": "2026-12-01T12:43:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/5856d308-4c21-473f-b72b-9a41591ae284.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-01T13:20:38.798Z"
+    },
+    {
+      "title": "Artisterna i Mello nästa år",
+      "link": "https://8sidor.se/kultur/2026/12/hon-tavlar-i-mello-nasta-ar/",
+      "summary": "Arja Saijonmaa är en av artisterna som är med i Melodifestivalen 2027. Här kan du läsa hela listan.",
+      "date": "2026-12-01T11:26:53.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261201_arja.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T13:20:38.798Z"
+    },
+    {
+      "title": "Estland stänger gränsen",
+      "link": "https://8sidor.se/varlden/2026/12/estland-stanger-gransen/",
+      "summary": "Estland har stängt sin gräns till Ryssland. Det beror på Rysslands krig mot Ukraina.",
+      "date": "2026-12-01T11:20:45.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/gra%CC%88ns.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T13:20:38.798Z"
+    },
+    {
       "title": "Leon, Mira och Ester samlar in till Musikhjälpen",
       "link": "https://www.sverigesradio.se/artikel/9353517",
       "summary": "Nu har Musikhjälpen 2026 startat på Stora Torget i Linköping. Programmet sänds i Sveriges Radio P3 och på SVT .",
@@ -1749,26 +1789,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-17T15:06:49.428Z"
-    },
-    {
-      "title": "De firade Rocky",
-      "link": "https://8sidor.se/kultur/2026/11/de-firade-rocky/",
-      "summary": "Rocky är en populär film om boxaren Rocky Balboa. Folk i hans stad Philadelphia firade att filmen fyller 50 år.",
-      "date": "2026-11-17T11:52:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/sdlzMtNcV9-XDk-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T12:04:19.510Z"
-    },
-    {
-      "title": "Polisen varnar för att bedragare kan lura dig under Black Week",
-      "link": "https://www.sverigesradio.se/artikel/9344241",
-      "summary": "Nu är det snart Black Week, då butiker lockar med rabatter och erbjudanden. Och då ökar risken att bli utsatt för bedrägerier, säger polisen.",
-      "date": "2026-11-17T11:05:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/0d55b5ef-da85-4e2f-91e2-bf7a290840f4.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-17T11:14:20.309Z"
     }
   ]
 }
