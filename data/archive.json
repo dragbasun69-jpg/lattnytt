@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "title": "Leon, Mira och Ester samlar in till Musikhjälpen",
+      "link": "https://www.sverigesradio.se/artikel/9353517",
+      "summary": "Nu har Musikhjälpen 2026 startat på Stora Torget i Linköping. Programmet sänds i Sveriges Radio P3 och på SVT .",
+      "date": "2026-12-01T10:20:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/d0428819-70a0-45a4-ae3a-cd99af9c92dc.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 1 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-1-december-7/",
+      "summary": "",
+      "date": "2026-12-01T09:18:14.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Pernilla ringde sista samtalet",
+      "link": "https://8sidor.se/sverige/2026/12/hon-ringde-sista-samtalet/",
+      "summary": "Pernilla Lindell ringde till sin gamla mormor. Det var det sista samtalet med telefon på gammalt vis.",
+      "date": "2026-12-01T09:17:20.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/telefon.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Nu gäller det för Sverige",
+      "link": "https://8sidor.se/sport/2026/12/nu-galler-det-for-sverige-3/",
+      "summary": "Nu gäller det för Sveriges damer i fotboll. De har en sista chans att komma till VM.",
+      "date": "2026-12-01T09:12:24.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/11/feliciaschroder.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Kris i Centerpartiet",
+      "link": "https://8sidor.se/politik/2026/12/kris-i-centerpartiet/",
+      "summary": "Det är kris i Centerpartiet. Sju politiker i partiet röstade nej till Ulf Kristersson trots att partiet hade bestämt ja.",
+      "date": "2026-12-01T09:01:36.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Centerpartiet.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Inga bevis för fusk i valet",
+      "link": "https://8sidor.se/politik/2026/12/inga-bevis-for-fusk-i-valet/",
+      "summary": "Det finns hittills inga bevis för fusk i valet i Borlänge. Därför är nu flera personer inte längre misstänkta för fusk.",
+      "date": "2026-12-01T08:54:08.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/valet2026.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
+      "title": "Hon blev inte statsminister",
+      "link": "https://8sidor.se/politik/2026/12/hon-blev-inte-statsminister/",
+      "summary": "Många trodde att Magdalena Andersson skulle bli ny statsminister i Sverige. Men hon lyckades inte ordna en regering.",
+      "date": "2026-12-01T08:49:15.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261201_andersson.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-01T10:49:05.208Z"
+    },
+    {
       "title": "Ulf Kristersson vald till statsminister igen",
       "link": "https://www.sverigesradio.se/artikel/9353172",
       "summary": "Ulf Kristersson blir Sveriges statsminister igen. Det blev klart när riksdagen röstade på måndagen. Den nya regeringen består av Moderaterna, Liberalerna, Kristdemokraterna och Centerpartiet. Regeringen kallar sig för samarbetsregeringen. Den här gången samarbetar den inte med partiet Sverigedemokraterna.",
@@ -41,7 +111,7 @@
       "firstSeen": "2026-11-30T15:23:49.829Z"
     },
     {
-      "title": "Han är statsminister igen",
+      "title": "Han ska leda Sverige igen",
       "link": "https://8sidor.se/politik/2026/11/han-ar-statsminister-igen/",
       "summary": "Nu har riksdagen röstat. Ulf Kristersson från partiet Moderaterna är statsminister igen.",
       "date": "2026-11-30T13:29:46.000Z",
@@ -1699,96 +1769,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-17T11:14:20.309Z"
-    },
-    {
-      "title": "Människor bestämmer",
-      "link": "https://8sidor.se/kronika/2026/11/manniskor-bestammer/",
-      "summary": "Det är människor som styr och bestämmer. Det är vi som bestämmer vilken teknik vi vill ha.",
-      "date": "2026-11-17T10:05:58.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261117_dator.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T11:14:20.309Z"
-    },
-    {
-      "title": "Sveriges damer tog brons i ishockey-VM",
-      "link": "https://www.sverigesradio.se/artikel/9344178",
-      "summary": "Sveriges damlandslag i ishockey tog brons i VM. Det var den första medaljen på 19 år. Sverige kom trea och tog medaljen genom att vinna matchen mot Finland igår måndag.",
-      "date": "2026-11-17T09:41:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/6f0b6dea-cec0-4bc7-90f4-4419f6cce21b.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-17T11:14:20.309Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 17 november",
-      "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-17-november-6/",
-      "summary": "",
-      "date": "2026-11-17T09:14:28.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Epstein kan ha blivit mördad",
-      "link": "https://8sidor.se/varlden/2026/11/epstein-kan-ha-blivit-mordad/",
-      "summary": "Sexbrottslingen Jeffrey Epstein dog i ett fängelse år 2019. Nu säger forskare att han kan ha blivit mördad.",
-      "date": "2026-11-17T09:09:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2021/12/epstein-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Tusentals höns blev dödade",
-      "link": "https://8sidor.se/sverige/2026/11/tusentals-hons-blev-dodade/",
-      "summary": "En gård i Halland blev tvungen att döda 200 tusen höns. Djuren hade blivit smittade av ett farligt virus.",
-      "date": "2026-11-17T09:05:19.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/231108_hons.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Estelle jobbade med kungen",
-      "link": "https://8sidor.se/sverige/2026/11/estelle-jobbade-med-kungen/",
-      "summary": "Prinsessan Estelles skola har veckor med prao. Estelle har fått jobba med sin morfar kungen.",
-      "date": "2026-11-17T08:57:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/estelle-prao-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Pingviner får vaccin",
-      "link": "https://8sidor.se/varlden/2026/11/pingviner-far-vaccin/",
-      "summary": "Australien vaccinerar fem tusen dvärgpingviner. Vaccinet ska skydda djuren mot ett farligt virus.",
-      "date": "2026-11-17T08:56:07.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/ab1a3d7d-5f1a-387c-8b8c-944a5120ada9-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Politiker ändrar sig",
-      "link": "https://8sidor.se/politik/2026/11/politiker-andrar-sig-2/",
-      "summary": "Sverigedemokraten Rasmus Giertz skulle sluta i riksdagen. Nu har han ändrat sig.",
-      "date": "2026-11-17T08:41:15.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261113_giertz.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
-    },
-    {
-      "title": "Medalj i ishockey",
-      "link": "https://8sidor.se/sport/2026/11/medalj-i-ishockey/",
-      "summary": "Sveriges damer tog medalj i VM i ishockey. De vann mot Finland i matchen om brons.",
-      "date": "2026-11-17T07:40:46.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261117_damkronorna.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-17T09:18:56.867Z"
     }
   ]
 }
