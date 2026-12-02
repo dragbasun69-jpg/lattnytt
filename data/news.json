@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T18:05:38.863Z",
+  "updated": "2026-12-02T20:12:50.420Z",
   "sources": [
     {
       "id": "8sidor",
       "name": "8 Sidor",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "This operation was aborted"
     },
     {
       "id": "radiosweden",
