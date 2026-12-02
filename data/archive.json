@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Artisten Plura är sjuk",
+      "link": "https://8sidor.se/kultur/2026/12/plura-slutar-med-musik/",
+      "summary": "Artisten Plura Jonsson slutar med musik. Han har fått sjukdomen parkinson.",
+      "date": "2026-12-02T11:10:23.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/plura.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-02T12:24:48.161Z"
+    },
+    {
+      "title": "2 december sista dagen att köpa månadskort för halva priset i flera städer",
+      "link": "https://www.sverigesradio.se/artikel/9354348",
+      "summary": "Den 2 december är den sista dagen som man kan köpa månadskort för halva priset i Dalarna, Uppsala, Stockholm och Västra Götaland bland annat.",
+      "date": "2026-12-02T10:19:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/ffe50996-a774-44cf-9f23-185e0ad19c46.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-02T12:24:48.161Z"
+    },
+    {
+      "title": "Ellen och Emma vill att alla barn får en julklapp",
+      "link": "https://www.sverigesradio.se/artikel/9354317",
+      "summary": "Några tjejer på gymnasiet i Jönköping samlar in pengar inför julen. Pengarna ska gå till julklappar till barn och familjer som inte har råd att köpa julklappar.",
+      "date": "2026-12-02T10:17:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/20a8e157-5eba-4ebd-a04b-6aa2777c727a.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-02T12:24:48.161Z"
+    },
+    {
       "title": "Nyheter på lätt svenska den 2 december",
       "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-2-december-6/",
       "summary": "",
@@ -1699,36 +1729,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-18T14:40:59.862Z"
-    },
-    {
-      "title": "Alla partier utom SD vill ha lag som stoppar tonårsutvisningar",
-      "link": "https://www.sverigesradio.se/artikel/9345104",
-      "summary": "Riksdagen har sagt ja till att arbeta vidare med ett förslag. Förslaget är att stoppa vissa utvisningar av unga personer. De kallas ibland tonårsutvisningar.",
-      "date": "2026-11-18T10:52:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/8e2923e8-b7a2-4863-be5e-8ee089abc089.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-18T12:11:15.656Z"
-    },
-    {
-      "title": "De firade populärt spel",
-      "link": "https://8sidor.se/sverige/2026/11/de-firade-populart-spel/",
-      "summary": "Nyligen firade många det populära spelet Pokémon Go. Spelet fyllde tio år.",
-      "date": "2026-11-18T10:29:56.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261117_pokemongo2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-18T13:29:33.727Z"
-    },
-    {
-      "title": "Innan jul ska folket veta",
-      "link": "https://8sidor.se/politik/2026/11/innan-jul-ska-folket-veta/",
-      "summary": "Innan jul ska folket i Sverige veta om det blir en ny regering eller ett nytt val. Det säger riksdagens ledare.",
-      "date": "2026-11-18T09:49:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/sdlCwJWbCQOEsg-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-18T10:20:30.775Z"
     }
   ]
 }
