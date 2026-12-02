@@ -1,3 +1,136 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "2026-12-02-ulf-kristersson-blir-statsminister-igen",
+      "title": "Ulf Kristersson blir statsminister igen",
+      "emoji": "🏛️",
+      "color": "#1d4e89",
+      "paragraphs": [
+        "Måndagen den 30 november röstade riksdagen om Ulf Kristersson (M). Han får bli statsminister igen. Det var den tredje omröstningen om statsminister efter valet den 13 september.",
+        "Kristersson skulle bara förlora om minst 175 ledamöter röstade nej. Det gjorde 158 ledamöter. 127 röstade ja och 63 avstod. Moderaterna, Kristdemokraterna och Liberalerna röstade ja. De flesta i Centerpartiet röstade också ja.",
+        "Den nya regeringen har fyra partier: Moderaterna, Centerpartiet, Kristdemokraterna och Liberalerna. Partierna har inte majoritet i riksdagen. Det betyder att de behöver stöd från andra partier för att få igenom sina förslag.",
+        "Fredagen den 4 december ska Kristersson berätta vilka som blir ministrar. Samma dag tar den nya regeringen över vid ett möte med kungen på slottet."
+      ],
+      "tip": {
+        "label": "Ord",
+        "text": "Att avstå betyder att man varken röstar ja eller nej."
+      },
+      "sources": [
+        {
+          "title": "Riksdagen: Ulf Kristersson (M) godkändes som statsminister",
+          "url": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/"
+        },
+        {
+          "title": "SVT: Ulf Kristersson vald till statsminister",
+          "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu"
+        },
+        {
+          "title": "Altinget: Kristersson får fortsätta som statsminister",
+          "url": "https://www.altinget.se/artikel/riksdagen-rostar-om-ulf-kristersson"
+        }
+      ],
+      "written": "2026-12-02T14:40:24.956Z"
+    },
+    {
+      "id": "2026-12-02-ny-e-legitimation-fran-polisen",
+      "title": "Ny e-legitimation från polisen",
+      "emoji": "📱",
+      "color": "#2f4858",
+      "paragraphs": [
+        "Den 1 december började Polisen ge ut en ny e-legitimation. Den heter SverigeID. Det är staten som står bakom den.",
+        "Med en e-legitimation kan man visa vem man är på internet. Många använder i dag BankID. SverigeID ska inte ersätta BankID. Den blir ett extra val.",
+        "Svenska medborgare och personer som är folkbokförda i Sverige kan få SverigeID. Man kan söka från det år man fyller 9 år. Man bokar en tid på polisen.se och går sedan till ett polisens kontor. SverigeID är alltid kopplad till ett id-kort.",
+        "Först går SverigeID bara att använda på Polisens egen webbplats. Sedan ska fler myndigheter, kommuner och företag ta emot den. Många av dem börjar under 2027."
+      ],
+      "tip": {
+        "label": "Ord",
+        "text": "Folkbokförd betyder att man är skriven i Sverige hos Skatteverket. Man har då ett svenskt personnummer."
+      },
+      "sources": [
+        {
+          "title": "Polisen: Idag lanserar Polismyndigheten SverigeID",
+          "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/idag-lanserar-polismyndigheten-den-statliga-e-legitimationen-sverigeid/"
+        },
+        {
+          "title": "Computer Sweden: Sverige-id är här",
+          "url": "https://computersweden.se/article/4255229/sverige-id-ar-har-ny-statlig-e-legitimation.html"
+        },
+        {
+          "title": "Digg: SverigeID ansluter till Sweden Connect",
+          "url": "https://www.digg.se/om-oss/nyheter/digital-identitet/nyheter/2026-11-16-sverigeid-ansluter-till-auktorisationssystemet-och-sweden-connect"
+        }
+      ],
+      "written": "2026-12-02T14:40:24.956Z"
+    },
+    {
+      "id": "2026-12-02-halt-pa-vagarna-i-norra-sverige",
+      "title": "Halt på vägarna i norra Sverige",
+      "emoji": "🧊",
+      "color": "#0f5e7a",
+      "paragraphs": [
+        "SMHI har varnat för plötslig ishalka flera gånger den här veckan. Alla varningar har varit gula.",
+        "Natten mellan den 30 november och den 1 december gällde en varning i nordvästra Svealand och delar av södra Norrland. Den 1 december gällde en varning längs kusten i Västerbotten och Norrbotten.",
+        "Den 2 december kom nya varningar för inlandet och fjällen i Norrbotten och för Norrbottens kust.",
+        "Ishalka kan komma när det regnar på vägar som är kalla. Då fryser vattnet till is. Isen är tunn och svår att se. Bilister ska köra långsamt. Bussar och tåg kan bli försenade. Även gång- och cykelvägar kan bli hala."
+      ],
+      "tip": {
+        "label": "Bra att veta",
+        "text": "Från den 1 december till den 31 mars måste bilar ha vinterdäck när det är vinterväglag."
+      },
+      "sources": [
+        {
+          "title": "SMHI: Varning för plötslig ishalka",
+          "url": "https://www.smhi.se/kunskapsbanken/meteorologi/varningar-och-meddelanden/varning-for-plotslig-ishalka-och-isbelaggning"
+        },
+        {
+          "title": "NSD: Ny varning för ishalka i inlandet",
+          "url": "https://www.nsd.se/nyheter/norrbotten/artikel/smhi-utfardar-ny-gul-varning-for-ishalka-inland/j82yq54j"
+        },
+        {
+          "title": "NSD: Ny varning för blixthalka längs kusten",
+          "url": "https://www.nsd.se/nyheter/norrbotten/artikel/ny-smhi-varning-for-blixthalka-i-norrbotten/lyxp0opr"
+        },
+        {
+          "title": "Hurbra: Ishalka 30 november–1 december",
+          "url": "https://hurbra.se/ishalka-30-november-1-december-2026/"
+        }
+      ],
+      "written": "2026-12-02T14:40:24.956Z"
+    },
+    {
+      "id": "2026-12-02-influensan-har-kommit-tidigt-i-ar",
+      "title": "Influensan har kommit tidigt i år",
+      "emoji": "🤒",
+      "color": "#7a1f3d",
+      "paragraphs": [
+        "Influensa är en sjukdom som sprids lätt mellan människor. Man kan få feber, hosta och ont i kroppen.",
+        "Den 19 november sa Folkhälsomyndigheten att influensan har börjat spridas i Sverige. Det är tidigare än vanligt. En orsak är en ny variant av viruset.",
+        "Den 1 december skrev Region Västerbotten att det blir fler sjuka de närmaste veckorna. Regionen tror att flest blir sjuka runt jul.",
+        "Folkhälsomyndigheten tycker att alla som är 65 år eller äldre ska vaccinera sig. Det gäller också yngre personer som lätt kan bli mycket sjuka, till exempel gravida. Vaccinet skyddar efter ungefär två veckor."
+      ],
+      "tip": {
+        "label": "Gör så här",
+        "text": "Stanna hemma när du är sjuk. Då smittar du inte andra."
+      },
+      "sources": [
+        {
+          "title": "Folkhälsomyndigheten: Tidig influensasäsong i år",
+          "url": "https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2026/november/tidig-influensasasong-i-ar/"
+        },
+        {
+          "title": "Göteborgs-Posten: Influensasäsongen är här",
+          "url": "https://www.gp.se/nyheter/sverige/fhm-influensasasongen-ar-har.2305b55c-eb3c-55c7-a74d-2498aafda51c"
+        },
+        {
+          "title": "Region Västerbotten: Influensasäsongen är här",
+          "url": "https://www.mynewsdesk.com/se/regionvasterbotten/pressreleases/influensasaesongen-aer-haer-3485150"
+        },
+        {
+          "title": "1177: Vaccination mot influensa",
+          "url": "https://www.1177.se/undersokning-behandling/vaccinationer/vaccination-mot-influensa/"
+        }
+      ],
+      "written": "2026-12-02T14:40:24.956Z"
+    }
+  ]
 }
