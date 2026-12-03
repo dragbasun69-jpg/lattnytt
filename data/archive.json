@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Annika odlar vitlök på vintern: ”Den behöver kylan”",
+      "link": "https://www.sverigesradio.se/artikel/9355164",
+      "summary": "Nu är det vinter och kallt ute. Men vissa håller ändå på med odling i sina trädgårdar eller på sina balkonger.",
+      "date": "2026-12-03T10:34:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/3072137d-913b-4e99-b040-3361ffcfa5bf.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-03T11:37:36.536Z"
+    },
+    {
+      "title": "9-åriga Gabys familj fick lämna Sverige för att hennes pappa hade för låg lön",
+      "link": "https://www.sverigesradio.se/artikel/9355123",
+      "summary": "Färre arbetskraftsinvandrare får uppehållstillstånd, enligt Migrationsverket. Det beror på att kraven höjdes i november 2023 och de måste tjäna mer för att få stanna i Sverige.",
+      "date": "2026-12-03T10:17:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/be646085-9f90-414c-96f0-37a6793257ee.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-03T11:37:36.536Z"
+    },
+    {
+      "title": "Hon är redo för EM",
+      "link": "https://8sidor.se/sport/2026/12/hon-ar-redo-for-em/",
+      "summary": "Den här veckan börjar EM i handboll för damer. Nina Koppang är en av spelarna i Sveriges lag.",
+      "date": "2026-12-03T09:08:23.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261203_ninakoppang.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-03T11:37:36.536Z"
+    },
+    {
       "title": "Flod av lera dödade många",
       "link": "https://8sidor.se/varlden/2026/12/flod-av-lera-dodade-manga/",
       "summary": "Nästan fyra tusen människor dog efter att en stor glaciär gick sönder i Nepal i augusti. Det säger myndigheterna.",
@@ -1669,56 +1699,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-19T13:34:26.000Z"
-    },
-    {
-      "title": "Regeringen vill stoppa ryska idrottare från att tävla i Sverige",
-      "link": "https://www.sverigesradio.se/artikel/9346067",
-      "summary": "Regeringen vill stoppa ryska idrottare från att komma till Sverige och tävla. Det gäller till exempel på VM i skidor i Falun i början av nästa år.",
-      "date": "2026-11-19T11:11:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/ee8e4807-d315-48cd-964e-c4a5c3d2388c.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-19T12:13:09.635Z"
-    },
-    {
-      "title": "De vill stoppa jakten",
-      "link": "https://8sidor.se/sverige/2026/11/de-vill-stoppa-jakten/",
-      "summary": "Nästa år får jägare skjuta 72 vargar i Sverige. Naturskyddsföreningen vill stoppa det.",
-      "date": "2026-11-19T09:56:09.000Z",
-      "image": "https://8sidor.se/app/uploads/2025/01/varg.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-19T11:14:14.478Z"
-    },
-    {
-      "title": "Kommunen där alla partier är överens",
-      "link": "https://www.sverigesradio.se/artikel/9345964",
-      "summary": "Sverige har fortfarande ingen ny regering eftersom partierna inte har kommit överens. Men i Tranemo kommun är det tvärtom. Där har alla partier kommit överens om budgeten för nästa år.",
-      "date": "2026-11-19T09:45:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/04d6e9a6-51a6-4962-ac5e-fda111356e41.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-19T11:14:14.478Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 19 november",
-      "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-19-november-5/",
-      "summary": "",
-      "date": "2026-11-19T09:20:34.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-19T09:21:55.321Z"
-    },
-    {
-      "title": "Ovanligt möte i dag",
-      "link": "https://8sidor.se/varlden/2026/11/ovanligt-mote-borjar-i-dag/",
-      "summary": "Ledarna för USA, Kina och Ryssland har möte i Kina i dag. Det är mycket ovanligt.",
-      "date": "2026-11-19T08:55:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/sdlHHoCFz8UMJY-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-19T09:21:55.321Z"
     }
   ]
 }
