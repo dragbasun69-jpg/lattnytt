@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Emma firar funktionsrättsdagen: ”Vi sprider hopp”",
+      "link": "https://www.sverigesradio.se/artikel/9355687",
+      "summary": "Den 3 december är det den internationella funktionsrätts-dagen. Det har uppmärksammats på många ställen i världen. I Karlstad har Funktionsrätt Värmland haft öppet hus tillsammans med många olika organisationer. Till exempel Strokeföreningen och Autism Värmland.",
+      "date": "2026-12-03T16:23:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/0bb46068-a8ac-446a-852a-0cbe6eb580fa.jpeg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-03T17:18:11.836Z"
+    },
+    {
+      "title": "Fler yngre får tarmcancer",
+      "link": "https://www.sverigesradio.se/artikel/9355455",
+      "summary": "Allt fler yngre personer får cancer i tarmen. Tarmcancer är en av de vanligaste cancersjukdomarna i Sverige. För Stefan Lundell från Kristinehamn började det med mycket ont i magen.",
+      "date": "2026-12-03T14:38:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/988b3f9d-1939-4488-af5c-d056330b7516.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-03T17:18:11.836Z"
+    },
+    {
       "title": "Allt fler barn pratar med AI",
       "link": "https://www.sverigesradio.se/artikel/9355116",
       "summary": "Allt fler barn och ungdomar använder AI. Det visar en ny rapport från Internetstiftelsen.",
@@ -425,7 +445,7 @@
       "link": "https://www.sverigesradio.se/artikel/9353172",
       "summary": "Ulf Kristersson blir Sveriges statsminister igen. Det blev klart när riksdagen röstade på måndagen. Den nya regeringen består av Moderaterna, Liberalerna, Kristdemokraterna och Centerpartiet. Regeringen kallar sig för samarbetsregeringen. Den här gången samarbetar den inte med partiet Sverigedemokraterna.",
       "date": "2026-11-30T16:09:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/16ea969c-3519-4885-82cb-87f22ea0b16e.jpg?w=1200&h=675&q=75",
+      "image": "",
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-30T17:19:36.864Z"
@@ -1649,36 +1669,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-20T08:29:35.916Z"
-    },
-    {
-      "title": "Sex äldre elever åtalas för brott mot yngre elever på gymnasieskola",
-      "link": "https://www.sverigesradio.se/artikel/9346490",
-      "summary": "Sex elever på gymnasiet Sigtunaskolan åtalas för brott mot flera andra elever på skolan. Enligt åklagaren ska de ha utsatt yngre elever för våld och kränkningar.",
-      "date": "2026-11-19T15:23:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/dba93318-2b75-421a-8470-800f3ec280d9.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-19T16:17:55.112Z"
-    },
-    {
-      "title": "Ny regler ska skydda igelkottar",
-      "link": "https://www.sverigesradio.se/artikel/9344652",
-      "summary": "Igelkotten har nu blivit fridlyst. Det innebär förändringar för alla med trädgård. Man ska till exempel inte köra robotgräsklipparen på kvällar och nätter eftersom den kan skada igelkottar. ”Jag tror inte att folk känner till det”, säger Henrik Johansson , naturvårdshandläggare på Gotland.",
-      "date": "2026-11-19T14:53:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/e6d4bf5e-8916-4af4-9d3f-9c3e5271baf6.png?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-19T15:13:00.637Z"
-    },
-    {
-      "title": "Mötet i Kina är slut – oklart vad ledarna sa",
-      "link": "https://www.sverigesradio.se/artikel/9346313",
-      "summary": "Mötet mellan USA, Kina och Rysslands högsta ledare är slut. Det var Kinas president Xi Jinping, Rysslands president Vladimir Putin och USAs president Donald Trump som var med på mötet i Kina. Exakt vad som sas på mötet vet man inte. Men kinesisk statlig media berättar att ledarna kommit överens om några saker.",
-      "date": "2026-11-19T14:47:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/6ba45aec-4556-4661-ac53-1241c635efe7.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-19T15:13:00.637Z"
     }
   ]
 }
