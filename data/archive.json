@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Ebba Busch blir ny utrikesminister",
+      "link": "https://www.sverigesradio.se/artikel/9356058",
+      "summary": "Det är nu klart vilka som blir ministrar i den nya regeringen. Centerledaren Elisabeth Thand Ringqvist blir näringsminister. Ebba Busch, ledare för Kristdemokraterna, blir utrikesminister.",
+      "date": "2026-12-04T11:07:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/b4b62619-e39a-4f7a-88cd-36b5d111640d.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
+      "title": "Pensionärer missar pengar",
+      "link": "https://8sidor.se/sverige/2026/12/pensionarer-missar-pengar/",
+      "summary": "Pensionärer kan få hjälp av staten att betala hyran. Men många missar att söka de extra pengarna.",
+      "date": "2026-12-04T10:30:10.000Z",
+      "image": "https://8sidor.se/app/uploads/2023/05/230503_pengar.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 4 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-4-december-5/",
+      "summary": "",
+      "date": "2026-12-04T10:18:53.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
+      "title": "Nej till regeringens förslag",
+      "link": "https://8sidor.se/politik/2026/12/regeringen-kan-fa-svart/",
+      "summary": "Snart ska politikerna rösta om en plan för Sveriges pengar. Sverigedemokraterna säger nej till regeringens förslag.",
+      "date": "2026-12-04T10:09:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/sdlrMKBqRAVtSc-nh.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
+      "title": "Många som fått återvandringsbidraget är syrier",
+      "link": "https://www.sverigesradio.se/artikel/9356001",
+      "summary": "Många som söker och får det så kallade återvandringsbidraget är från Syrien. De väljer att åka tillbaka hem igen nu när det är säkrare i landet.",
+      "date": "2026-12-04T09:45:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/9b1bcad2-8f4c-4b24-a2a4-f1e7505fea7d.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
+      "title": "– Rättigheterna måste bli lag",
+      "link": "https://8sidor.se/politik/2026/12/rattigheterna-maste-bli-lag/",
+      "summary": "FNs rättigheter för personer med funktionsnedsättning måste bli lag i Sverige. Det vill Nicklas Mårtensson.",
+      "date": "2026-12-04T09:39:03.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/nicklasmartensson1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T11:14:56.093Z"
+    },
+    {
       "title": "Rättegång om mord på kvinna",
       "link": "https://8sidor.se/sverige/2026/12/rattegang-om-mord-pa-kvinna-3/",
       "summary": "Förra året vid jul mördades en 25-årig kvinna i Rönninge. Snart börjar rättegången mot den misstänkta mördaren.",
@@ -1609,26 +1669,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-20T13:29:25.027Z"
-    },
-    {
-      "title": "Ryssar redan stoppade",
-      "link": "https://8sidor.se/sport/2026/11/ryssar-redan-stoppade/",
-      "summary": "Regeringen vill stoppa ryssar från att tävla i Sverige. Men det finns redan lagar som gör det.",
-      "date": "2026-11-20T09:41:25.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/sdluDiD5BrL1XU-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Influensan har börjat",
-      "link": "https://8sidor.se/sverige/2026/11/influensan-har-borjat/",
-      "summary": "Årets influensa har börjat. Det är tidigare än vanligt. Många blir också sjuka av viruset corona.",
-      "date": "2026-11-20T09:39:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2025/12/sjuka.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
     }
   ]
 }
