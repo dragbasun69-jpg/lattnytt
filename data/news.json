@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:19:04.614Z",
+  "updated": "2026-12-04T18:12:18.833Z",
   "sources": [
     {
       "id": "8sidor",
@@ -1868,17 +1868,6 @@
       "source": "8 Sidor",
       "color": "#d62828",
       "id": "8sidor-167"
-    },
-    {
-      "title": "Barnen får bo kvar – pappan: ”Vi är glada och lättade”",
-      "link": "https://www.sverigesradio.se/artikel/9347482",
-      "summary": "Barnboendet Safiren i Vallentuna i Stockholm får vara kvar. Det bestämde Region Stockholm på torsdagen. Boendet skulle ha stängts på fredagen, efter beslut från Inspektionen för vård och omsorg, Ivo. Det var för att Region Stockholm gjort fel flera gånger med papper vid anställning av ny personal till boendet.",
-      "date": "2026-11-20T16:21:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/cd1c475f-c096-44bf-95bf-4da0eb2ecb92.png?w=1200&h=675&q=75",
-      "sourceId": "klartext",
-      "source": "Klartext",
-      "color": "#2a9d8f",
-      "id": "klartext-168"
     }
   ]
 }
