@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Hästen Bella räddar Kärleksstigen",
+      "link": "https://www.sverigesradio.se/artikel/9356412",
+      "summary": "I Svärdsjö, Dalarna får hästen Isabella, eller Bella som hon kallas, hjälpa till att ta bort träd som fallit i en storm.",
+      "date": "2026-12-04T14:07:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/60038a17-e7cc-47d6-b812-51c3a02cdc61.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-04T14:31:58.778Z"
+    },
+    {
+      "title": "Klartext avslöjar: Hon får ansvar för LSS och funktionshinderfrågor",
+      "link": "https://www.sverigesradio.se/artikel/9356389",
+      "summary": "Sverige har fått en ny regering. Statsminister Ulf Kristersson berättade under fredagen vad regeringen planerar att göra de kommande fyra åren. Han sa också att alla partierna i riksdagen behöver samarbeta nu. Även de partier som inte är med i regeringen. Han berättade vilka som blir ministrar.",
+      "date": "2026-12-04T13:51:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/834d55d3-8d4c-4240-b05e-a12d1741a7f7.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-04T14:31:58.778Z"
+    },
+    {
+      "title": "Ulf Kristersson presenterade nya regeringens politik",
+      "link": "https://www.sverigesradio.se/artikel/9356054",
+      "summary": "Idag kom statsminister Ulf Kristersson med regeringsförklaringen och berättade vilken politik som hans nya regering vill ha.",
+      "date": "2026-12-04T12:44:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/a27a996f-717e-446e-95df-76cb62a6fdd5.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-04T14:31:58.778Z"
+    },
+    {
+      "title": "Duterte i domstol",
+      "link": "https://8sidor.se/varlden/2026/12/duterte-i-domstol/",
+      "summary": "Nu börjar en rättegång mot Filippinernas tidigare ledare. Han är misstänkt för brott mot mänskligheten.",
+      "date": "2026-12-04T12:41:23.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Duterte.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T14:31:58.778Z"
+    },
+    {
       "title": "De är överens om pengarna",
       "link": "https://8sidor.se/politik/2026/12/de-ar-overens-om-pengarna/",
       "summary": "Delar av regeringen och Sverigedemokraterna är överens om att rösta på samma plan för Sveriges pengar.",
@@ -15,7 +55,7 @@
       "link": "https://8sidor.se/politik/2026/12/de-ar-med-i-nya-regeringen/",
       "summary": "På fredagen berättade statsminister Ulf Kristersson vilka som är med i hans nya regering.",
       "date": "2026-12-04T12:07:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/regering.jpg",
+      "image": "https://8sidor.se/app/uploads/2026/12/ny.jpg",
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-12-04T12:24:04.318Z"
@@ -1646,36 +1686,6 @@
       "summary": "På den dagliga verksamheten Mosaikteatern i Stockholm håller deltagarna på med teater och dans. Nu har det varit premiär för deras nya föreställning Herr och Fru Duns. Herr och Fru Duns spelas av Pablo Deacha och Maria af Klintberg. Maria jobbar vanligtvis på Teater Slava i Huddinge.",
       "date": "2026-11-20T15:07:00.000Z",
       "image": "https://image-api.sr.se/v1/static/AA/493/d8e86f0a-15a9-4ff7-a7c1-50d3cd20a233.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-20T15:10:34.583Z"
-    },
-    {
-      "title": "Göran, 81, och Assar, 101, promenerar varje dag",
-      "link": "https://www.sverigesradio.se/artikel/9347255",
-      "summary": "Göran som är 81 år är ute och promenerar varje dag. Det var hans nya vän Assar som är 101 år som fick honom att börja promenera, säger Göran.",
-      "date": "2026-11-20T14:13:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/51757f5c-3123-4dad-9aaa-3f031e952834.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-20T15:10:34.583Z"
-    },
-    {
-      "title": "Hon kan vinna fint pris",
-      "link": "https://8sidor.se/sport/2026/11/hon-kan-vinna-fint-pris/",
-      "summary": "Ebba Årsjö är en av idrottarna som har chans att vinna Jerringpriset.",
-      "date": "2026-11-20T14:01:59.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261120_ebbaarsjo.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T15:10:34.583Z"
-    },
-    {
-      "title": "Hilma af Klints målning såld för rekordmycket pengar",
-      "link": "https://www.sverigesradio.se/artikel/9347185",
-      "summary": "Hilma af Klint gjorde målningen 1920. Målningen är ganska liten, bara 38 cm hög. På torsdagen såldes den för 108 miljoner kronor. Målningen föreställer olika former. En cirkel, en trekant och tre fyrkanter. Hilma af Klint målade flera sådana tavlor med olika former.",
-      "date": "2026-11-20T13:51:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/c4f54549-3cbc-4638-965e-ee495ec1ff6a.jpg?w=1200&h=675&q=75",
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-20T15:10:34.583Z"
