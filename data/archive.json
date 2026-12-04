@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Rättegång om mord på kvinna",
+      "link": "https://8sidor.se/sverige/2026/12/rattegang-om-mord-pa-kvinna-3/",
+      "summary": "Förra året vid jul mördades en 25-årig kvinna i Rönninge. Snart börjar rättegången mot den misstänkta mördaren.",
+      "date": "2026-12-04T09:07:57.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/ronninge.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T09:30:01.286Z"
+    },
+    {
+      "title": "Oväder kostar mycket pengar",
+      "link": "https://8sidor.se/varlden/2026/12/ovader-kostar-mycket-pengar/",
+      "summary": "Det var mycket torka, värme och översvämningar i Europa i somras. Ovädret kostar mycket pengar.",
+      "date": "2026-12-04T09:00:03.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/brand.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T09:30:01.286Z"
+    },
+    {
+      "title": "Ostkakan får särskilt skydd",
+      "link": "https://8sidor.se/din-vardag/2026/12/ostkakan-far-sarskilt-skydd/",
+      "summary": "Ostkakan från Hälsingland får särskilt skydd av EU. Kakan görs av färsk mjölk från kor.",
+      "date": "2026-12-04T08:23:18.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/ostkaka.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T09:30:01.286Z"
+    },
+    {
+      "title": "De tävlar i finalen i Idol",
+      "link": "https://8sidor.se/kultur/2026/12/de-tavlar-i-finalen-i-idol-3/",
+      "summary": "På lördag är det final i programmet Idol . Darya Turial, Bligh Walter och Saga Uvemark tävlar.",
+      "date": "2026-12-04T08:22:35.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/idol.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T09:30:01.286Z"
+    },
+    {
       "title": "Emma firar funktionsrättsdagen: ”Vi sprider hopp”",
       "link": "https://www.sverigesradio.se/artikel/9355687",
       "summary": "Den 3 december är det den internationella funktionsrätts-dagen. Det har uppmärksammats på många ställen i världen. I Karlstad har Funktionsrätt Värmland haft öppet hus tillsammans med många olika organisationer. Till exempel Strokeföreningen och Autism Värmland.",
@@ -1589,86 +1629,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Influensan är redan här",
-      "link": "https://www.sverigesradio.se/artikel/9346854",
-      "summary": "Redan nu är det många som har smittats av influensa. Det brukar vara flest som är sjuka runt jul. Men i år kom influensan ovanligt tidigt till Sverige, säger Folkhälsomyndigheten. Spridningen är så stor att den räknas som en epidemi.",
-      "date": "2026-11-20T09:28:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/cacff412-2efc-4356-a0a8-a33aa426e341.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 20 november",
-      "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-20-november-5/",
-      "summary": "",
-      "date": "2026-11-20T08:57:58.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Ryssland attackerar broar",
-      "link": "https://8sidor.se/varlden/2026/11/ryssland-attackerar-broar/",
-      "summary": "Ryssland har attackerat flera broar i Ukrainas huvudstad Kiev. Minst sex människor har dött.",
-      "date": "2026-11-20T08:56:04.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/bro.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Många pratar om henne",
-      "link": "https://8sidor.se/kultur/2026/11/manga-pratar-om-henne/",
-      "summary": "Elizabeth Holmes lurade folk på pengar. Nu går det att se en hyllad film om henne.",
-      "date": "2026-11-20T08:50:00.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/Holmes.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Snö i Stockholm",
-      "link": "https://8sidor.se/sverige/2026/11/sno-i-stockholm/",
-      "summary": "Det ska snöa i Stockholm från fredag till måndag. Det säger experter på myndigheten SMHI.",
-      "date": "2026-11-20T08:45:42.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/2026_sno.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T10:20:52.743Z"
-    },
-    {
-      "title": "Han blir nya James Bond",
-      "link": "https://8sidor.se/kultur/2026/11/han-blir-nya-james-bond/",
-      "summary": "Nu är det klart vilken skådespelare som ska spela spionen James Bond. Det blir Robert Pattinson.",
-      "date": "2026-11-20T08:25:48.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/2026_pattinson.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T08:29:35.916Z"
-    },
-    {
-      "title": "Företag för AI slog rekord",
-      "link": "https://8sidor.se/varlden/2026/11/foretag-for-ai-slog-rekord/",
-      "summary": "Det blev rekord när aktier för företaget Anthropic började säljas på börsen i USA.",
-      "date": "2026-11-20T08:14:32.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/anthropic.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T08:29:35.916Z"
-    },
-    {
-      "title": "Drycken kan skada tänder",
-      "link": "https://8sidor.se/din-vardag/2026/11/drycken-kan-skada-tander/",
-      "summary": "Fler unga människor i Sverige har skador på tänderna jämfört med tidigare. Energidrycker kan ha gjort skadorna.",
-      "date": "2026-11-20T08:07:49.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/09/energidr.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-20T08:29:35.916Z"
     }
   ]
 }
