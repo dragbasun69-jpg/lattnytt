@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Hästarna hjälpte Ava må bättre – nu läggs projektet ner",
+      "link": "https://www.sverigesradio.se/artikel/9352958",
+      "summary": "Ava Binnquist brukade vara hemma från skolan alla dagar. Men efter att ha varit med i projektet Väx med häst, har hon börjat gå till skolan igen. ”Man blir lugn av att vara med hästar. Hästar känner av väldigt mycket hur man mår”, säger Ava. Men nu ska projektet bakom Väx med häst läggas ner av Strängnäs kommun .",
+      "date": "2026-12-04T15:41:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/2b33f2b6-6941-41df-802e-6295c9c3e289.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-04T16:19:04.610Z"
+    },
+    {
+      "title": "Varningslarm kommer till allas mobiler",
+      "link": "https://www.sverigesradio.se/artikel/9356439",
+      "summary": "På måndag den 7 december klockan 15.00 kommer ett nytt varningslarm att testas i Sverige. Larmet kommer komma till allas smarta mobiltelefoner. Det behövs ingen speciell app för att larmet ska fungera. Mobilen kommer att låta och vibrera, även om mobilen är på tyst läge.",
+      "date": "2026-12-04T14:33:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/b5d58e17-0fc4-419e-a73c-e6fe9938d3e9.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-04T16:19:04.610Z"
+    },
+    {
       "title": "Hästen Bella räddar Kärleksstigen",
       "link": "https://www.sverigesradio.se/artikel/9356412",
       "summary": "I Svärdsjö, Dalarna får hästen Isabella, eller Bella som hon kallas, hjälpa till att ta bort träd som fallit i en storm.",
@@ -15,7 +35,7 @@
       "link": "https://www.sverigesradio.se/artikel/9356389",
       "summary": "Sverige har fått en ny regering. Statsminister Ulf Kristersson berättade under fredagen vad regeringen planerar att göra de kommande fyra åren. Han sa också att alla partierna i riksdagen behöver samarbeta nu. Även de partier som inte är med i regeringen. Han berättade vilka som blir ministrar.",
       "date": "2026-12-04T13:51:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/834d55d3-8d4c-4240-b05e-a12d1741a7f7.jpg?w=1200&h=675&q=75",
+      "image": "https://image-api.sr.se/v1/static/AA/493/a80b0fcb-03d7-4d7f-ab24-58572d6bc210.jpg?w=1200&h=675&q=75",
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-12-04T14:31:58.778Z"
@@ -1669,26 +1689,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-20T17:12:37.769Z"
-    },
-    {
-      "title": "Brister i skyddet mot spionage och sabotage",
-      "link": "https://www.sverigesradio.se/artikel/9347397",
-      "summary": "Flera verksamheter som är viktiga för Sveriges säkerhet har haft stora brister i hur de skyddar sig själva. Det handlar om hur de skyddar sig för att stoppa bland annat spionage, sabotage och terrorism. Det visar Ekots granskning.",
-      "date": "2026-11-20T15:26:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/385f8d45-ef69-4242-982a-96e655d11f34.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-20T16:10:42.583Z"
-    },
-    {
-      "title": "Premiär för Mosaikteaterns nya pjäs – Herr och fru Duns",
-      "link": "https://www.sverigesradio.se/artikel/9346233",
-      "summary": "På den dagliga verksamheten Mosaikteatern i Stockholm håller deltagarna på med teater och dans. Nu har det varit premiär för deras nya föreställning Herr och Fru Duns. Herr och Fru Duns spelas av Pablo Deacha och Maria af Klintberg. Maria jobbar vanligtvis på Teater Slava i Huddinge.",
-      "date": "2026-11-20T15:07:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/d8e86f0a-15a9-4ff7-a7c1-50d3cd20a233.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-20T15:10:34.583Z"
     }
   ]
 }
