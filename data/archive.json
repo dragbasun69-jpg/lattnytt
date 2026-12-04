@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "De är överens om pengarna",
+      "link": "https://8sidor.se/politik/2026/12/de-ar-overens-om-pengarna/",
+      "summary": "Delar av regeringen och Sverigedemokraterna är överens om att rösta på samma plan för Sveriges pengar.",
+      "date": "2026-12-04T12:15:57.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/05/regeringen5.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T12:24:04.318Z"
+    },
+    {
+      "title": "Här är Sveriges nya regering",
+      "link": "https://8sidor.se/politik/2026/12/de-ar-med-i-nya-regeringen/",
+      "summary": "På fredagen berättade statsminister Ulf Kristersson vilka som är med i hans nya regering.",
+      "date": "2026-12-04T12:07:10.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/regering.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-04T12:24:04.318Z"
+    },
+    {
       "title": "Ebba Busch blir ny utrikesminister",
       "link": "https://www.sverigesradio.se/artikel/9356058",
       "summary": "Det är nu klart vilka som blir ministrar i den nya regeringen. Centerledaren Elisabeth Thand Ringqvist blir näringsminister. Ebba Busch, ledare för Kristdemokraterna, blir utrikesminister.",
@@ -1659,16 +1679,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-20T15:10:34.583Z"
-    },
-    {
-      "title": "Föräldrar kan dömas för brott om barnet kör för snabb elsparkcykel",
-      "link": "https://www.sverigesradio.se/artikel/9347045",
-      "summary": "Föräldrar kan få böter om deras barn kör för snabba elsparkcyklar. Under hösten har flera föräldrar blivit dömda eller misstänkta för brott. Brottet handlar om att föräldrarna har låtit sina barn köra elsparkcyklarna, fast det är olagligt.",
-      "date": "2026-11-20T12:13:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/2fc8fefc-33bc-4642-9c7e-4752fc66102d.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-20T13:29:25.027Z"
     }
   ]
 }
