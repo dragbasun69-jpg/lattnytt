@@ -1,0 +1,221 @@
+{
+  "id": "2026-v50",
+  "year": 2026,
+  "week": 50,
+  "title": "Nyhetsquiz vecka 50",
+  "period": "30 november – 4 december 2026",
+  "siteUrl": "https://dragbasun69-jpg.github.io/lattnytt/",
+  "created": "2026-12-07T05:12:56.902Z",
+  "model": "manuellt",
+  "teacherIntro": "Veckan präglades av att Sverige fick en ny regering, men det hände mycket annat också. Quizet tar upp ett nytt varningslarm i mobilen, regeringen, Estlands gräns mot Ryssland, ostkakan från Hälsingland, Sirius SM-guld och barns användning av AI. Alla flervalsfrågor går att besvara med rubrik och ingress på sajten.",
+  "lessonTips": [
+    "Låt eleverna arbeta i par och leta upp nyheterna på sajten innan de svarar på flervalsfrågorna.",
+    "Gå igenom ordfrågorna först som förberedelse, så blir nyheterna lättare att läsa.",
+    "Välj en eller två diskussionsfrågor och låt grupperna redovisa sina tankar för klassen.",
+    "Avsluta med Kahooten som en snabb repetition."
+  ],
+  "news": [
+    {
+      "n": 1,
+      "title": "Varningslarm testas i allas mobiler",
+      "studentSummary": "Måndagen den 7 december klockan 15.00 testas ett nytt varningslarm i Sverige. Larmet kommer till alla smarta mobiltelefoner utan någon särskild app. Mobilen låter och vibrerar även om den är på tyst läge.",
+      "teacherBackground": "Sverige har länge haft utomhuslarmet ”Hesa Fredrik”, som testas klockan 15.00 den första måndagen i mars, juni, september och december. Det nya larmet skickas direkt till mobiler i ett område, så att många människor kan nås snabbt vid till exempel bränder, utsläpp eller allvarliga störningar. Liknande mobillarm finns redan i flera andra europeiska länder. Läraren kan kontrollera aktuell information om testet hos ansvarig myndighet.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9356439",
+      "originalTitle": "Varningslarm kommer till allas mobiler"
+    },
+    {
+      "n": 2,
+      "title": "Ulf Kristersson leder ny regering",
+      "studentSummary": "Riksdagen har röstat ja till Ulf Kristersson som statsminister. Han ska leda en regering med Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet.",
+      "teacherBackground": "Ulf Kristersson (M) har varit statsminister sedan 2022. Efter riksdagsvalet i september 2026 har partierna förhandlat om en ny regering. I Sverige blir en statsministerkandidat godkänd om inte mer än hälften av riksdagens 349 ledamöter röstar nej. Statsministern utser sedan sina ministrar.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9352998",
+      "originalTitle": "Ulf Kristersson blir statsminister för en regering med M, C, KD och L"
+    },
+    {
+      "n": 3,
+      "title": "Estland stänger gränsen mot Ryssland",
+      "studentSummary": "Från den 1 december har Estland stängt gränsen helt mot Ryssland. Estlands regering säger att Ryssland gör hotfulla saker och att landet måste skyddas. Gränsen ska vara stängd i minst sex månader.",
+      "teacherBackground": "Estland är ett av de tre baltiska länderna och har varit självständigt sedan 1991, efter att tidigare ha varit en del av Sovjetunionen. Landet är medlem i både EU och Nato och har en lång gräns mot Ryssland. Sedan Rysslands fullskaliga invasion av Ukraina 2022 har oron för säkerheten ökat i länderna runt Östersjön.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9353778",
+      "originalTitle": "Estland stänger gränsen mot Ryssland"
+    },
+    {
+      "n": 4,
+      "title": "Ostkakan från Hälsingland får skydd av EU",
+      "studentSummary": "Ostkakan från Hälsingland får ett särskilt skydd av EU. Kakan görs av färsk mjölk från kor.",
+      "teacherBackground": "EU har ett system för att skydda livsmedel som har en tydlig koppling till en viss plats eller ett traditionellt sätt att tillverka. Det betyder att bara produkter som görs på rätt sätt, och ibland på rätt plats, får använda namnet. Kända exempel i Europa är parmesanost och champagne. Läraren kan kontrollera exakt vilken typ av skydd ostkakan har fått.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/din-vardag/2026/12/ostkakan-far-sarskilt-skydd/",
+      "originalTitle": "Ostkakan får särskilt skydd"
+    },
+    {
+      "n": 5,
+      "title": "Sirius vinner SM-guld i fotboll",
+      "studentSummary": "Fotbollslaget Sirius från Uppsala är svenska mästare. Det är första gången laget vinner SM-guld.",
+      "teacherBackground": "IK Sirius är en idrottsförening från Uppsala. Allsvenskan är den högsta serien i svensk herrfotboll, och laget som vinner serien blir svenska mästare. Att ett lag vinner sitt första SM-guld är ovanligt och blir ofta en stor händelse i hemstaden.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9352727",
+      "originalTitle": "Sirius från Uppsala är svenska mästare i fotboll"
+    },
+    {
+      "n": 6,
+      "title": "Fler barn pratar med AI",
+      "studentSummary": "Allt fler barn och ungdomar använder AI. Det visar en ny rapport från Internetstiftelsen.",
+      "teacherBackground": "Internetstiftelsen är en oberoende organisation som ansvarar för toppdomänen .se och som varje år gör undersökningar om hur människor i Sverige använder internet. AI-tjänster som chattrobotar har blivit mycket vanliga de senaste åren, även bland unga. Det har lett till diskussioner om hur AI ska användas i skolan och om källkritik.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9355116",
+      "originalTitle": "Allt fler barn pratar med AI"
+    }
+  ],
+  "questions": {
+    "mc": [
+      {
+        "q": "Nyheten om det nya varningslarmet: Vad händer med mobilen när larmet testas?",
+        "options": [
+          "Den låter bara om man har laddat ner en särskild app",
+          "Den visar larmet bara om ljudet är påslaget",
+          "Den låter och vibrerar, även om den är på tyst läge",
+          "Den stängs av i några minuter"
+        ],
+        "answer": 2,
+        "explanation": "I ingressen står att det inte behövs någon speciell app och att mobilen kommer att låta och vibrera, även om den är på tyst läge.",
+        "news": 1
+      },
+      {
+        "q": "Nyheten om Sveriges nya regering: Vilka partier ska vara med i regeringen som Ulf Kristersson leder?",
+        "options": [
+          "Moderaterna, Centerpartiet och Miljöpartiet",
+          "Moderaterna, Kristdemokraterna, Liberalerna och Sverigedemokraterna",
+          "Moderaterna, Kristdemokraterna, Liberalerna och Centerpartiet",
+          "Moderaterna och Socialdemokraterna"
+        ],
+        "answer": 2,
+        "explanation": "Rubriken och ingressen säger att regeringen består av M, C, KD och L.",
+        "news": 2
+      },
+      {
+        "q": "Nyheten om Estland: Varför har Estland stängt gränsen mot Ryssland, enligt Estlands regering?",
+        "options": [
+          "För att vägarna vid gränsen ska lagas",
+          "För att det har varit en stor storm vid gränsen",
+          "För att många ryssar vill flytta till Estland",
+          "För att skydda landet, eftersom Ryssland gör hotfulla saker"
+        ],
+        "answer": 3,
+        "explanation": "Estlands regering säger att Ryssland gör hotfulla saker mot Estland och att de måste stänga gränsen för att skydda landet.",
+        "news": 3
+      },
+      {
+        "q": "Nyheten om ostkakan från Hälsingland: Vilket påstående stämmer?",
+        "options": [
+          "Den får särskilt skydd av Sveriges regering och görs av getmjölk",
+          "Den har blivit förbjuden att sälja i EU",
+          "Den görs av torrmjölk och säljs bara i Hälsingland",
+          "Den får särskilt skydd av EU och görs av färsk mjölk från kor"
+        ],
+        "answer": 3,
+        "explanation": "Ingressen säger att ostkakan får särskilt skydd av EU och att den görs av färsk mjölk från kor.",
+        "news": 4
+      },
+      {
+        "q": "Nyheten om Sirius från Uppsala: Varför är lagets SM-guld i fotboll extra speciellt?",
+        "options": [
+          "Laget vann SM-guld i ishockey samma år",
+          "Det är första gången ett lag från Uppsala spelar fotboll",
+          "Det är första gången laget vinner SM-guld",
+          "Laget har vunnit SM-guld många gånger tidigare"
+        ],
+        "answer": 2,
+        "explanation": "I ingressen står att det är första gången Sirius vinner SM-guld.",
+        "news": 5
+      },
+      {
+        "q": "Nyheten om barn och AI: Vad visar den nya rapporten från Internetstiftelsen?",
+        "options": [
+          "Att allt fler barn och ungdomar använder AI",
+          "Att färre barn använder AI än tidigare",
+          "Att barn inte får använda AI i skolan",
+          "Att bara vuxna använder AI"
+        ],
+        "answer": 0,
+        "explanation": "Ingressen säger att allt fler barn och ungdomar använder AI enligt en ny rapport från Internetstiftelsen.",
+        "news": 6
+      }
+    ],
+    "words": [
+      {
+        "word": "vibrera",
+        "context": "Mobilen kommer att låta och vibrera, även om mobilen är på tyst läge.",
+        "options": [
+          "ladda batteriet",
+          "stänga av sig själv",
+          "skaka snabbt med små rörelser",
+          "lysa med ett starkt ljus"
+        ],
+        "answer": 2,
+        "explanation": "Att vibrera betyder att skaka snabbt med små rörelser, som en mobil gör när den surrar."
+      },
+      {
+        "word": "riksdagen",
+        "context": "Riksdagen har röstat ja till Ulf Kristersson som statsminister.",
+        "options": [
+          "en grupp som ger kungen råd",
+          "Sveriges högsta domstol",
+          "Sveriges parlament, där folkvalda politiker beslutar om lagar",
+          "en kommun i Stockholm"
+        ],
+        "answer": 2,
+        "explanation": "Riksdagen är Sveriges parlament. Där sitter 349 folkvalda ledamöter som bland annat beslutar om lagar och röstar om statsministern."
+      },
+      {
+        "word": "hotfulla",
+        "context": "Estlands regering säger att Ryssland gör hotfulla saker mot Estland.",
+        "options": [
+          "som kostar mycket pengar",
+          "som känns farliga och skrämmande",
+          "vänliga och hjälpsamma",
+          "som händer långt bort"
+        ],
+        "answer": 1,
+        "explanation": "Något som är hotfullt känns farligt och kan skrämma, eftersom det kan leda till att något dåligt händer."
+      },
+      {
+        "word": "rapport",
+        "context": "Det visar en ny rapport från Internetstiftelsen.",
+        "options": [
+          "ett radioprogram",
+          "en skriftlig redovisning av en undersökning",
+          "en ny lag",
+          "en reklamfilm"
+        ],
+        "answer": 1,
+        "explanation": "En rapport är en text där man berättar vad man har undersökt och vad man har kommit fram till."
+      }
+    ],
+    "discussion": [
+      {
+        "q": "Varför kan det vara viktigt att kunna varna många människor samtidigt via mobilen? I vilka situationer skulle ett sådant larm behövas?",
+        "tips": "Samtalet kan handla om bränder, oväder, farliga utsläpp eller strömavbrott. Diskutera också vad man ska göra när man får ett larm och hur man kan hjälpa personer som inte har mobil.",
+        "news": 1
+      },
+      {
+        "q": "Vilka fördelar och nackdelar kan det finnas med att flera partier samarbetar i samma regering?",
+        "tips": "Håll diskussionen neutral och fokusera på hur demokrati fungerar: kompromisser, att fler väljare blir representerade, men också att det kan vara svårt att komma överens. Jämför gärna med hur grupparbeten fungerar.",
+        "news": 2
+      },
+      {
+        "q": "Finns det någon mat som är typisk för den plats där du bor eller kommer ifrån? Varför kan det vara viktigt att skydda traditionell mat?",
+        "tips": "Låt eleverna berätta om maträtter från olika delar av Sverige och världen. Samtalet kan handla om kultur, identitet, turism och om att lokala producenter vill skydda sina produkter mot kopior.",
+        "news": 4
+      },
+      {
+        "q": "Använder du AI, till exempel en chattrobot? Till vad? Vad är bra med AI och vad behöver man vara försiktig med?",
+        "tips": "Samtalet kan handla om skolarbete, fusk, källkritik, att AI kan ha fel och vilka personuppgifter man inte bör dela. Låt eleverna ge konkreta exempel.",
+        "news": 6
+      }
+    ]
+  }
+}

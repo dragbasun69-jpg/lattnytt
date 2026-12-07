@@ -1,6 +1,12 @@
 {
   "quizzes": [
     {
+      "id": "2026-v50",
+      "title": "Nyhetsquiz vecka 50",
+      "period": "30 november – 4 december 2026",
+      "created": "2026-12-07T05:12:56.902Z"
+    },
+    {
       "id": "2026-v49",
       "title": "Nyhetsquiz vecka 49",
       "period": "23–27 november 2026",
