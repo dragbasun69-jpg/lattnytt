@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Man misstänks för brott hemma hos Ebba Busch",
+      "link": "https://www.sverigesradio.se/artikel/9357702",
+      "summary": "Sveriges nya utrikesminister Ebba Busch kan ha utsatts för ett brott . I lördags kväll tog sig en man in hemma hos henne. Polisen tog fast en man på lördagskvällen. Han har nu släppts fri. Men han är fortfarande misstänkt för brott. Nu ska polisen undersöka vad som hände.",
+      "date": "2026-12-07T15:12:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/b9a53530-fb88-4f0e-89e6-401051b0747c.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-07T16:24:43.758Z"
+    },
+    {
+      "title": "Sveriges nya varningssystem testades i hela landet",
+      "link": "https://www.sverigesradio.se/artikel/9357660",
+      "summary": "Idag måndag testades Sveriges nya system för varningar i hela landet. Ett larmljud och ett meddelande skickades till mobiltelefoner vid 15-tiden på eftermiddagen.",
+      "date": "2026-12-07T15:04:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/c4396438-0d1e-4791-80ac-6841b4560fb8.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-07T16:24:43.758Z"
+    },
+    {
+      "title": "Rekordmånga samlade in pengar till Musikhjälpen",
+      "link": "https://www.sverigesradio.se/artikel/9357387",
+      "summary": "Årets Musikhjälpen fick rekordmånga att engagera sig för att samla in pengar. Pengarna går till att hjälpa människor som lider av psykisk ohälsa efter krig eller kris i deras länder. I år samlade programmet in över 71 miljoner kronor.",
+      "date": "2026-12-07T14:34:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/aac13e08-3cce-4761-8301-bce6cbe627d4.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-07T16:24:43.758Z"
+    },
+    {
       "title": "Nobelpriset lyser upp Stockholm",
       "link": "https://8sidor.se/sverige/2026/12/nobelpriset-lyser-upp-stockholm/",
       "summary": "Den här veckan märks det i Stockholm att det är dags att dela ut årets Nobelpriser. På Stadshuset syns särskilda bilder.",
@@ -1649,36 +1679,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-24T09:24:42.999Z"
-    },
-    {
-      "title": "Kompisarna Mattis och Carl tycker olika om Black Week",
-      "link": "https://www.sverigesradio.se/artikel/9348464",
-      "summary": "Nu har Black Week börjat. Butikerna lockar med sänkta priser och erbjudanden. Många människor handlar mycket, ibland mer än de hade tänkt.",
-      "date": "2026-11-23T15:24:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/4d8a1df4-06ad-4d84-9c31-416dd739a5f9.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-23T17:16:56.654Z"
-    },
-    {
-      "title": "Chef är tillbaka",
-      "link": "https://8sidor.se/varlden/2026/11/chef-ar-tillbaka/",
-      "summary": "Jensen Huang blev tvingad att sluta som chef för det stora företaget Nvidia. Men nu är han tillbaka.",
-      "date": "2026-11-23T15:08:49.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261123_jensenhuang.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-23T15:22:10.902Z"
-    },
-    {
-      "title": "Ryska båtar har attackerats",
-      "link": "https://www.sverigesradio.se/artikel/9348405",
-      "summary": "Under helgen har två ryska fartyg attackerats. Ett fraktfartyg i Östersjön och ett militärt fartyg utanför landet Libyen. Ukraina säger att de attackerat det militära fartyget. Inga personer ska ha skadats allvarligt i dessa attacker. Samtidigt fortsätter Ryssland att attackera många platser inne i Ukraina.",
-      "date": "2026-11-23T14:50:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/877b3ab2-a7b0-4ddc-8d5e-8b1df6c4b0b6.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-23T15:22:10.902Z"
     }
   ]
 }
