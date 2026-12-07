@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Tonårspojke sköts till döds i Jordbro",
+      "link": "https://www.sverigesradio.se/artikel/9357282",
+      "summary": "En pojke i 15-årsåldern blev skjuten till döds i Jordbro centrum utanför Stockholm på söndagskvällen. En person som är misstänkt för skjutningen har gripits av polisen.",
+      "date": "2026-12-07T10:14:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/beac4247-0000-443b-ad37-38244349d416.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-07T10:36:32.490Z"
+    },
+    {
+      "title": "Israel kan få ny regering",
+      "link": "https://8sidor.se/varlden/2026/12/israel-kan-fa-ny-regering/",
+      "summary": "I oktober var det val till Israels riksdag. Nu kan det snart finnas en ny regering i landet.",
+      "date": "2026-12-07T09:49:25.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/israel-eisenkot.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-07T10:36:32.490Z"
+    },
+    {
       "title": "Nyheter på lätt svenska den 7 december",
       "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-7-december-5/",
       "summary": "",
@@ -1639,16 +1659,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-23T12:08:55.468Z"
-    },
-    {
-      "title": "Snö ger problem i trafiken",
-      "link": "https://www.sverigesradio.se/artikel/9348083",
-      "summary": "Det har snöat på flera platser i landet och det har blivit problem i trafiken. Tåg har blivit försenade och inställda.",
-      "date": "2026-11-23T10:12:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/8293a104-7aab-4271-8062-4e5663268e2b.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-23T10:27:00.324Z"
     }
   ]
 }
