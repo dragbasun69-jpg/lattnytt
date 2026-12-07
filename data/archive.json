@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Nobelpriset lyser upp Stockholm",
+      "link": "https://8sidor.se/sverige/2026/12/nobelpriset-lyser-upp-stockholm/",
+      "summary": "Den här veckan märks det i Stockholm att det är dags att dela ut årets Nobelpriser. På Stadshuset syns särskilda bilder.",
+      "date": "2026-12-07T14:33:04.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/nobelljus.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-07T14:35:31.510Z"
+    },
+    {
+      "title": "Yvonne Lombard är död",
+      "link": "https://8sidor.se/kultur/2026/12/yvonne-lombard-ar-dod/",
+      "summary": "Skådespelaren Yvonne Lombard är död. Hon spelade bland annat Berts mormor på film.",
+      "date": "2026-12-07T13:49:01.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/lombard2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-07T14:35:31.510Z"
+    },
+    {
+      "title": "Varbergsband samlade in mycket pengar till Musikhjälpen",
+      "link": "https://www.sverigesradio.se/artikel/9357423",
+      "summary": "Nu är Musikhjälpen slut. Totalt samlades det in lite mer än 71 miljoner kronor för psykisk hälsa i krig och kris. Pengarna gör så att Radiohjälpen kan hjälpa personer som varit med om krig eller kris att må bättre. Fantastiska Underhållningsbandet i Varberg samlade in pengar för tionde året i rad.",
+      "date": "2026-12-07T13:30:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/5c183d7b-02a5-4800-b9c9-b36feb75eda7.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-07T14:35:31.510Z"
+    },
+    {
+      "title": "Texas lever med ovanligt syndrom – kan äta ihjäl sig",
+      "link": "https://www.sverigesradio.se/artikel/9357530",
+      "summary": "Texas Bygdeståhl lever med Prader-Willis syndrom och har svårt att sluta äta . Han bor på ett boende i Mölndal där han får hjälp att äta rätt. Personalen lagar mat på nätterna för att lukten inte ska göra de som bor där hungriga.",
+      "date": "2026-12-07T13:19:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/9960a892-9afc-4ef0-8f18-1eb871c4161a.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-07T14:35:31.510Z"
+    },
+    {
       "title": "Protester mot AI",
       "link": "https://8sidor.se/sverige/2026/12/protester-mot-ai/",
       "summary": "Under helgen var det protester mot tekniken AI i Malmö och Stockholm.",
@@ -1639,26 +1679,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-23T15:22:10.902Z"
-    },
-    {
-      "title": "Sverige kritiskt efter misslyckat klimatmöte",
-      "link": "https://www.sverigesradio.se/artikel/9348283",
-      "summary": "I går, söndag, avslutades FN:s stora klimatmöte COP31 i Turkiet. Men länderna kunde inte komma överens. Sverige, EU och flera andra länder sa nej till förslaget om ett avtal.",
-      "date": "2026-11-23T14:23:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/9608917e-7c90-4817-9b3b-6c48180a2f40.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-23T15:22:10.902Z"
-    },
-    {
-      "title": "Världens länder kom inte överens om klimatet",
-      "link": "https://www.sverigesradio.se/artikel/9348240",
-      "summary": "Det har varit ett stort klimatmöte i Turkiet. Det var årets FN-möte som kallas för COP 31. När mötet tog slut igår så hade länderna inte kunnat komma överens om ett nytt avtal för att minska klimatförändringarna. Länder som säljer mycket olja vill fortsätta med det. Det tycker bland annat länderna i EU är fel.",
-      "date": "2026-11-23T13:30:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/e586ef0c-d705-4d74-b8b0-1a55d1cede94.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-23T13:36:43.225Z"
     }
   ]
 }
