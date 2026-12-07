@@ -217,5 +217,9 @@
         "news": 6
       }
     ]
+  },
+  "kahoot": {
+    "uuid": "46ea3572-720a-4660-932b-db6571b41fb2",
+    "url": "https://create.kahoot.it/creator/46ea3572-720a-4660-932b-db6571b41fb2"
   }
 }
