@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Protester mot AI",
+      "link": "https://8sidor.se/sverige/2026/12/protester-mot-ai/",
+      "summary": "Under helgen var det protester mot tekniken AI i Malmö och Stockholm.",
+      "date": "2026-12-07T12:11:36.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/AI-protest.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-07T12:19:38.817Z"
+    },
+    {
+      "title": "Centerpartist lämnar viktiga uppdrag – vill inte samarbeta med Sverigedemokraterna",
+      "link": "https://www.sverigesradio.se/artikel/9357392",
+      "summary": "Centerpartiets politiker Martin Ådahl lämnar två viktiga politiska uppdrag. Han gör det för att han inte vill samarbeta med Sverigedemokraterna.",
+      "date": "2026-12-07T11:12:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/e979b7c9-6724-4e8c-98d3-97776eea37bf.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-07T12:19:38.817Z"
+    },
+    {
+      "title": "Sverige klart för VM i fotboll",
+      "link": "https://8sidor.se/sport/2026/12/sverige-klart-for-vm-i-fotboll/",
+      "summary": "Sveriges damer ska spela VM i fotboll nästa år. Det är klart efter två matcher mot Skottland.",
+      "date": "2026-12-07T10:51:14.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/fotboll.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-07T12:19:38.817Z"
+    },
+    {
       "title": "Tonårspojke sköts till döds i Jordbro",
       "link": "https://www.sverigesradio.se/artikel/9357282",
       "summary": "En pojke i 15-årsåldern blev skjuten till döds i Jordbro centrum utanför Stockholm på söndagskvällen. En person som är misstänkt för skjutningen har gripits av polisen.",
@@ -63,7 +93,7 @@
     {
       "title": "Misstänkt inbrott hos Busch",
       "link": "https://8sidor.se/politik/2026/12/man-ska-ha-tagit-sig-in-hos-busch/",
-      "summary": "En man ska ha tagit sig in hemma hos Sveriges nya utrikesminister Ebba Busch. Det ska ha hänt i lördags.",
+      "summary": "En man tog sig in hemma hos Sveriges nya utrikesminister Ebba Busch. Det ska ha hänt i lördags.",
       "date": "2026-12-07T08:30:56.000Z",
       "image": "https://8sidor.se/app/uploads/2026/12/Busch.jpg",
       "source": "8 Sidor",
@@ -1629,36 +1659,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-23T13:36:43.225Z"
-    },
-    {
-      "title": "Vänsterpartiet säger nej till nytt förslag om regering",
-      "link": "https://www.sverigesradio.se/artikel/9348184",
-      "summary": "Socialdemokraterna, Centerpartiet och Miljöpartiet har gett ett nytt förslag till Vänsterpartiet. Det handlar om hur partierna skulle kunna samarbeta om en ny regering. Men Vänsterpartiet har redan sagt nej.",
-      "date": "2026-11-23T12:13:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/c587b921-3607-4d7f-ac0f-1acb9b5372b0.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-23T13:36:43.225Z"
-    },
-    {
-      "title": "Föräldrar döms för hål i tänder",
-      "link": "https://8sidor.se/sverige/2026/11/foraldrar-doms-for-hal-i-tander/",
-      "summary": "En sjuårig flicka fick hål i alla sina tänder. Nu döms hennes föräldrar för misshandel.",
-      "date": "2026-11-23T12:03:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/sdlTBAfz9rA3F0-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-23T12:08:55.468Z"
-    },
-    {
-      "title": "Wilma ska äta middag med kungen",
-      "link": "https://www.sverigesradio.se/artikel/9348130",
-      "summary": "Wilma Axelsson från Högsby är ordförande för Unga rörelsehindrade. Hon ska äta middag med kungen . Wilma tycker att inbjudan visar att hon har gjort något viktigt för unga med funktionsnedsättningar. Hon får tips från sin mormor och morfar. Så hon vet hur man talar till en kung.",
-      "date": "2026-11-23T11:23:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/7ea0e9d3-b77d-403e-837d-0484ae431dd6.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-23T12:08:55.468Z"
     }
   ]
 }
