@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:22:34.328Z",
+  "updated": "2026-12-08T18:05:01.017Z",
   "sources": [
     {
       "id": "8sidor",
@@ -1868,28 +1868,6 @@
       "source": "8 Sidor",
       "color": "#d62828",
       "id": "8sidor-167"
-    },
-    {
-      "title": "Riksdagen ska rösta om Moderaternas Ulf Kristersson som statsminister",
-      "link": "https://www.sverigesradio.se/artikel/9349368",
-      "summary": "På måndag ska riksdagen rösta om Moderaternas partiledare Ulf Kristersson som statsminister. Det sa talmannen Andreas Norlén på tisdagen.",
-      "date": "2026-11-24T16:39:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/d1f73ba1-2313-4153-9e8f-70f9cbbb9038.png?w=1200&h=675&q=75",
-      "sourceId": "radiosweden",
-      "source": "Radio Sweden på lätt svenska",
-      "color": "#1d4e89",
-      "id": "radiosweden-168"
-    },
-    {
-      "title": "Riksdagen ska rösta om Ulf Kristersson som statsminister",
-      "link": "https://www.sverigesradio.se/artikel/9349354",
-      "summary": "Riksdagens talman har idag tisdag pratat med alla partiledarna i Sveriges riksdag. Nu har han bestämt att riksdagen ska rösta och se om Moderaternas partiledare Ulf Kristersson kan bli nästa statsminister. Riksdagen röstar om det måndag den 30 november.",
-      "date": "2026-11-24T16:27:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/39a16e76-5d1c-40a1-abbe-5bd33eb59d5a.jpg?w=1200&h=675&q=75",
-      "sourceId": "klartext",
-      "source": "Klartext",
-      "color": "#2a9d8f",
-      "id": "klartext-169"
     }
   ]
 }
