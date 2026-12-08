@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Ola älskar livet utan smart telefon",
+      "link": "https://www.sverigesradio.se/artikel/9358471",
+      "summary": "Intresset ökar för enklare mobiltelefoner. De kallas ibland för dumma telefoner. Det är telefoner utan appar och utan smarta funktioner.",
+      "date": "2026-12-08T15:26:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/f3e33476-853b-4e88-b8bb-3e866379613c.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-08T16:22:34.324Z"
+    },
+    {
+      "title": "Ny lag gör det krångligt för gode män",
+      "link": "https://www.sverigesradio.se/artikel/9358280",
+      "summary": "En ny lag gör det krångligt för gode män . Det handlar om den nya konsumentkreditlagen som började gälla den 20 november i år. Den gäller när någon handlar först och betalar sen, alltså på faktura eller kredit.",
+      "date": "2026-12-08T15:19:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/3f439e59-88ff-48f5-82db-8b7bc6223a2e.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-08T16:22:34.324Z"
+    },
+    {
+      "title": "Hanna färgar sin vita katt för att han ska synas",
+      "link": "https://www.sverigesradio.se/artikel/9358392",
+      "summary": "En vit katt i Boden som heter Motomoto har fått nya färger. Det är för att katten ska synas bättre och inte bli påkörd. Det är ägaren Hanna Olofsson som har färgat pälsen i lila, blått och rosa.",
+      "date": "2026-12-08T14:39:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/72751295-953f-424c-a949-6c3a7756a316.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-08T16:22:34.324Z"
+    },
+    {
+      "title": "Elsa blir lucia i SVT – så fick hon jobbet",
+      "link": "https://www.sverigesradio.se/artikel/9358453",
+      "summary": "Elsa Olsson från Tidavad i Mariestads kommun är årets lucia i SVT:s Luciamorgon. Hon pluggar på Vadstenas sång- och pianoakademi. På söndag klockan 7 sänds SVT:s Luciamorgon från Vadstena slott. Programmet fyller 70 år.",
+      "date": "2026-12-08T14:38:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/05a7a5ac-089e-4d4d-acf8-8c6f1d4f53be.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-08T16:22:34.324Z"
+    },
+    {
       "title": "Kvartsfinal för Sveriges herrar",
       "link": "https://8sidor.se/sport/2026/12/kvartsfinal-for-sveriges-herrar/",
       "summary": "Just nu är det VM i innebandy för herrar. Sveriges lag är klart för kvartsfinal.",
@@ -1659,26 +1699,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-24T17:14:58.251Z"
-    },
-    {
-      "title": "Robin har juldekorerat sitt hus med över 36 000 lampor",
-      "link": "https://www.sverigesradio.se/artikel/9349115",
-      "summary": "Om några veckor är det jul. Många har pyntat sina hus med julbelysning. Robin Johansson i Svedala dekorerar sitt hus med väldigt många ljusslingor varje jul. I år är det totalt över 36 000 lampor. Hela husets framsida är täckt av ljusslingor, säger han till P4 Malmöhus.",
-      "date": "2026-11-24T15:16:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/89f155cc-14cc-466e-bce1-d0161cb1a547.jpeg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-24T15:18:34.314Z"
-    },
-    {
-      "title": "Chat GPT kan göra skolattacker lättare att planera",
-      "link": "https://www.sverigesradio.se/artikel/9349079",
-      "summary": "Personer i flera länder misstänks ha använt AI-verktyget Chat GPT när de planerat skolattacker och massmord. Företaget bakom Chat GPT, Open AI, säger att säkerheten har blivit bättre. Företaget säger bland annat att deras nya AI-modeller ska kunna upptäcka varningssignaler bättre.",
-      "date": "2026-11-24T15:03:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/76accce3-4175-4cb7-92de-0c741c4cc944.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-24T15:18:34.314Z"
     }
   ]
 }
