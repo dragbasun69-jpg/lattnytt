@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "title": "Kakan som gör dig snäll",
+      "link": "https://8sidor.se/din-vardag/2026/12/kakan-som-gor-dig-snall/",
+      "summary": "I dag är pepparkakans dag. Det är julens mest älskade kaka. Det sägs att den som äter pepparkakor blir snäll.",
+      "date": "2026-12-09T09:15:01.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/pepparkakor-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 9 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-9-december-5/",
+      "summary": "",
+      "date": "2026-12-09T09:06:48.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Riksdagen röstar om pengarna",
+      "link": "https://8sidor.se/politik/2026/12/riksdagen-rostar-om-pengarna/",
+      "summary": "I dag onsdag röstar riksdagen om planen för Sveriges pengar. Sverigedemokraterna kommer säga ja till regeringens förslag.",
+      "date": "2026-12-09T09:04:12.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/budget.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Här finns jobben",
+      "link": "https://8sidor.se/sverige/2026/12/har-finns-jobben/",
+      "summary": "Arbetsförmedlingen har gjort en lista över yrken där chansen att få jobb är stor. Kock är ett sådant jobb.",
+      "date": "2026-12-09T09:00:16.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/kock.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Parti får makt i Tyskland",
+      "link": "https://8sidor.se/varlden/2026/12/parti-far-makt-i-tyskland/",
+      "summary": "Partiet som heter Alternativ för Tyskland får nu makt i ett område i Tyskland.",
+      "date": "2026-12-09T08:58:32.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261209_magdeburg2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "– Fler ska få assistans",
+      "link": "https://8sidor.se/politik/2026/12/fler-ska-fa-assistans/",
+      "summary": "Fler ska få personlig assistans. Det säger den nya ministern Lina Nordquist till tidningen Heja Olika .",
+      "date": "2026-12-09T08:47:15.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Nordquist.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Damerna vidare i handboll",
+      "link": "https://8sidor.se/sport/2026/12/damerna-vidare-i-handboll/",
+      "summary": "Just nu är det EM i handboll för damer. Sveriges damer är klara att spela vidare.",
+      "date": "2026-12-09T08:45:08.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261209_handboll.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Attack mot hus i Saudiarabien",
+      "link": "https://8sidor.se/varlden/2026/12/attack-mot-hus-i-saudiarabien/",
+      "summary": "Ett högt hus i Saudiarabiens huvudstad Riyad har blivit attackerat av något från luften.",
+      "date": "2026-12-09T07:58:13.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/saudiarabien-hus.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
+      "title": "Ingen Järvavecka nästa år",
+      "link": "https://8sidor.se/politik/2026/12/ingen-jarvavecka-nasta-ar/",
+      "summary": "Varje år är Järvaveckan i Stockholm. Det är ett stort möte om politik. Men nästa år blir det ingen Järvavecka.",
+      "date": "2026-12-09T07:38:43.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/jarvaveckan2026.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T09:18:38.985Z"
+    },
+    {
       "title": "Ola älskar livet utan smart telefon",
       "link": "https://www.sverigesradio.se/artikel/9358471",
       "summary": "Intresset ökar för enklare mobiltelefoner. De kallas ibland för dumma telefoner. Det är telefoner utan appar och utan smarta funktioner.",
@@ -1609,76 +1699,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-25T11:12:28.930Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 25 november",
-      "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-25-november-5/",
-      "summary": "",
-      "date": "2026-11-25T08:44:54.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Riksdagen röstar om Kristersson",
-      "link": "https://8sidor.se/politik/2026/11/riksdagen-ska-rosta-om-kristersson/",
-      "summary": "På måndag ska riksdagen rösta om de vill ha Ulf Kristersson som statsminister.",
-      "date": "2026-11-25T08:43:21.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/uffe.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Donald Trump hjälpte chef",
-      "link": "https://8sidor.se/varlden/2026/11/donald-trump-hjalpte-chef/",
-      "summary": "USAs ledare Donald Trump hjälpte till att få tillbaka chefen på det stora företaget Nvidia. Det var fel, tycker experter.",
-      "date": "2026-11-25T08:41:21.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/trumphuang.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Paus för utvisningar",
-      "link": "https://8sidor.se/politik/2026/11/paus-for-utvisningar-2/",
-      "summary": "Migrationsverket pausar utvisningar av tonåringar från andra länder. Det säger chefen Maria Mindhammar.",
-      "date": "2026-11-25T08:39:46.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/migrationsverket-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Odla egen amaryllis",
-      "link": "https://8sidor.se/din-vardag/2026/11/odla-egen-amaryllis/",
-      "summary": "Blomman amaryllis är populär på julen. Den går att odla själv i slutet av november.",
-      "date": "2026-11-25T07:59:56.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/amaryllis-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Senegal mästare till sist",
-      "link": "https://8sidor.se/sport/2026/11/senegal-mastare-till-sist/",
-      "summary": "Först blev Senegal mästare i afrikansk fotboll. Sedan var de inte det. Nu är de mästare igen.",
-      "date": "2026-11-25T07:42:57.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/2026_senegal.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T09:29:16.526Z"
-    },
-    {
-      "title": "Ingen köpte Batmans bil",
-      "link": "https://8sidor.se/kultur/2026/11/ingen-kopte-batmans-bil/",
-      "summary": "Ingen köpte batmobilen. Det är bilen som figuren Batman kör i filmer.",
-      "date": "2026-11-25T07:28:06.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/batmobil.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T07:41:29.655Z"
     }
   ]
 }
