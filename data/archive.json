@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Lättare för iranier att få asyl i Sverige",
+      "link": "https://www.sverigesradio.se/artikel/9358876",
+      "summary": "Det kan bli lättare för iranier att få asyl i Sverige. Migrationsverket säger att läget för mänskliga rättigheter i Iran har blivit sämre.",
+      "date": "2026-12-09T10:24:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/0a8be153-d1cd-43cc-84cf-9ed7d57a3f4b.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-09T11:54:09.070Z"
+    },
+    {
+      "title": "Mycket snö i Stockholm",
+      "link": "https://8sidor.se/sverige/2026/12/mycket-sno-i-stockholm/",
+      "summary": "Det ska komma mycket snö i Stockholm och i området runt Stockholm. Det säger myndigheten SMHI.",
+      "date": "2026-12-09T10:16:37.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/sno2026.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T11:54:09.070Z"
+    },
+    {
+      "title": "Många i Syrien firar",
+      "link": "https://8sidor.se/varlden/2026/12/manga-i-syrien-firar/",
+      "summary": "Folk i Syrien firar att det gått två år sedan diktatorn Bashar al-Assad tvingades fly landet.",
+      "date": "2026-12-09T09:37:51.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/syrien2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T11:54:09.070Z"
+    },
+    {
       "title": "Kakan som gör dig snäll",
       "link": "https://8sidor.se/din-vardag/2026/12/kakan-som-gor-dig-snall/",
       "summary": "I dag är pepparkakans dag. Det är julens mest älskade kaka. Det sägs att den som äter pepparkakor blir snäll.",
@@ -1659,46 +1689,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-25T14:31:48.515Z"
-    },
-    {
-      "title": "Undersökning: Stödet för Centerpartiet minskar",
-      "link": "https://www.sverigesradio.se/artikel/9349810",
-      "summary": "Det har gått över 70 dagar sedan valet, och det finns fortfarande ingen ny regering. Om partierna inte kommer överens så kan det till slut bli ett nytt val. Idag kom en ny undersökning om hur väljarna skulle rösta om det var nytt val nu. Den visar att stödet för Centerpartiet har minskat mycket.",
-      "date": "2026-11-25T11:25:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/ab219919-14d9-4f4c-8a02-9b8c38bde66d.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-25T12:18:06.401Z"
-    },
-    {
-      "title": "Marie väljer Luleå i vinter i stället för Portugal",
-      "link": "https://www.sverigesradio.se/artikel/9349612",
-      "summary": "Marie Meritsdotter från Stockholm brukar vara i varma Portugal på vintrarna. Men i år åkte hon norrut istället. Hon kommer vara i Norrbotten i Sverige under vintern för första gången. Hon har fått många idéer om vad hon kan göra där.",
-      "date": "2026-11-25T11:02:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/28f25250-eebd-4fcb-a944-e603a1d027aa.jpeg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-25T11:12:28.930Z"
-    },
-    {
-      "title": "Busshållplatsen lugnar demenssjuka",
-      "link": "https://www.sverigesradio.se/artikel/9349622",
-      "summary": "Inne på äldreboendet i Hofors finns en busshållplats. Hållplatsen hjälper personer med demenssjukdom att glömma sin hemlängtan. När den demenssjuka saknar det gamla hemmet kan personalen gå med den boende till hållplatsen. Det är undersköterskan Sari Laksola Lövgren som kom med idén till hållplatsen.",
-      "date": "2026-11-25T10:26:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/0af5e8b4-69d4-4eb2-b81e-ab06ca0ad21a.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-25T11:12:28.930Z"
-    },
-    {
-      "title": "Kvinnor dör av våld",
-      "link": "https://8sidor.se/varlden/2026/11/kvinnor-dor-av-vald/",
-      "summary": "Mäns våld mot kvinnor är ett stort problem. Varje dag blir över hundra kvinnor i världen dödade.",
-      "date": "2026-11-25T10:16:04.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/kvinnor-skylt.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T11:12:28.930Z"
     }
   ]
 }
