@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Druid tillbaka i radion",
+      "link": "https://8sidor.se/kultur/2026/12/druid-tillbaka-i-radion/",
+      "summary": "Programledaren David Druid fick ta en paus från sitt jobb. Men torsdagen den 10 december är han tillbaka i radion igen.",
+      "date": "2026-12-09T13:28:51.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261209_daviddruid.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T13:58:46.509Z"
+    },
+    {
+      "title": "Dikter ändrar hur jag tänker",
+      "link": "https://8sidor.se/kronika/2026/12/dikter-andrar-hur-jag-tanker/",
+      "summary": "Jag har fått en ny hobby. Det är att skriva dikter. Vi skriver dikter som gör att jag tänker nytt.",
+      "date": "2026-12-09T12:47:46.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/10/anteckna.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T13:58:46.509Z"
+    },
+    {
+      "title": "Caisa är orolig för elpriserna i december",
+      "link": "https://www.sverigesradio.se/artikel/9358991",
+      "summary": "Elpriserna har stigit mycket i november i södra Sverige. Nu i december har elen blivit ännu dyrare. I fredags var elpriset i södra Sverige det högsta på flera år.",
+      "date": "2026-12-09T12:18:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/c4208d30-9132-4cea-8e6c-466a2ab64712.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-09T13:58:46.509Z"
+    },
+    {
+      "title": "Carson i Rinkeby",
+      "link": "https://8sidor.se/kultur/2026/12/forfattaren-besokte-rinkeby/",
+      "summary": "Anne Carson får årets Nobelpris i litteratur. Hon har varit i Rinkeby i Stockholm och träffat elever.",
+      "date": "2026-12-09T12:01:07.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/carson.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-09T13:58:46.509Z"
+    },
+    {
       "title": "Lättare för iranier att få asyl i Sverige",
       "link": "https://www.sverigesradio.se/artikel/9358876",
       "summary": "Det kan bli lättare för iranier att få asyl i Sverige. Migrationsverket säger att läget för mänskliga rättigheter i Iran har blivit sämre.",
@@ -1668,26 +1708,6 @@
       "image": "https://image-api.sr.se/v1/static/AA/493/055bb5b9-ab67-4927-99dc-81ab2633da89.jpeg?w=1200&h=675&q=75",
       "source": "Klartext",
       "sourceId": "klartext",
-      "firstSeen": "2026-11-25T14:31:48.515Z"
-    },
-    {
-      "title": "Han är tillbaka i riksdagen",
-      "link": "https://8sidor.se/politik/2026/11/han-ar-tillbaka-i-riksdagen/",
-      "summary": "Politikern Mohamed Ali i Vänsterpartiet är tillbaka i riksdagen efter att han tagit en paus.",
-      "date": "2026-11-25T12:47:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/mohamedali.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-25T14:31:48.515Z"
-    },
-    {
-      "title": "Vänsterpartiet sa nej",
-      "link": "https://8sidor.se/politik/2026/11/vansterpartiet-sa-nej/",
-      "summary": "Vänsterpartiet sa nej till förslag om politik från Socialdemokraterna, Miljöpartiet och Centerpartiet.",
-      "date": "2026-11-25T12:34:50.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/Vansterpartiet-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
       "firstSeen": "2026-11-25T14:31:48.515Z"
     }
   ]
