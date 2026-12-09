@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Regeringen fick igenom budgeten med stöd av SD",
+      "link": "https://www.sverigesradio.se/artikel/9359431",
+      "summary": "Idag röstade riksdagen igenom regeringens budget för nästa år. Budgeten är planen för statens pengar. Sverigedemokraterna stöttade budgeten.",
+      "date": "2026-12-09T15:39:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/7d5350d8-51bd-4575-b930-4db9ca706c98.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-09T15:55:38.455Z"
+    },
+    {
+      "title": "Varje vinter flyttar Stefan till skidbacken",
+      "link": "https://www.sverigesradio.se/artikel/9359190",
+      "summary": "Stefan Sköld bor i Skene i sydvästra Sverige. Han älskar att åka skidor. Varje vinter flyttar han till Härjedalen i norra Sverige för att kunna åka skidor så mycket som möjligt. Han bor i en husvagn nära backen för att kunna åka varje dag.",
+      "date": "2026-12-09T14:59:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/148f7685-2370-4c1c-bc83-98ec9d932947.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-09T15:55:38.455Z"
+    },
+    {
+      "title": "Imago läggs ner – konstnärer mister en plats att synas",
+      "link": "https://www.sverigesradio.se/artikel/9358626",
+      "summary": "Kulturtidningen Imago läggs ner. Nu i december kommer det sista numret ut. Tidningen har skrivit om kultur som görs av personer med olika funktionsnedsättningar. Imago har kommit ut fyra gånger per år. Tidningen har kunnat göras med pengar från bland annat Arvsfonden, sponsorer och Kulturrådet.",
+      "date": "2026-12-09T14:50:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/fb951ef3-0ee5-4167-ad4a-7267fab7285b.jpeg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-09T15:55:38.455Z"
+    },
+    {
+      "title": "MotoMoto är färgglad för att synas i snön",
+      "link": "https://www.sverigesradio.se/artikel/9358934",
+      "summary": "Katten MotoMoto har lång vit päls. Han syns dåligt i snön. Hans matte Hanna Olofsson har därför färgat pälsen blå och rosa. Då syns han bättre. Hanna säger att färgen inte skadar MotoMoto, och Länsstyrelsen har kontrollerat att han mår bra.",
+      "date": "2026-12-09T14:00:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/509510f9-01c5-4d9f-8f95-b664d9e48ae7.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-09T15:55:38.455Z"
+    },
+    {
       "title": "Druid tillbaka i radion",
       "link": "https://8sidor.se/kultur/2026/12/druid-tillbaka-i-radion/",
       "summary": "Programledaren David Druid fick ta en paus från sitt jobb. Men torsdagen den 10 december är han tillbaka i radion igen.",
@@ -1669,46 +1709,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-26T09:26:31.591Z"
-    },
-    {
-      "title": "Migrationsverket pausar utvisningar av unga vuxna",
-      "link": "https://www.sverigesradio.se/artikel/9350141",
-      "summary": "Migrationsverket pausar utvisningar av vissa unga vuxna. Det gäller unga personer som har familj kvar i Sverige. Orsaken är att politikerna arbetar med en ny lag som ska ändra reglerna.",
-      "date": "2026-11-25T15:42:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/d0da3ff2-49f6-40ae-85f7-386482656513.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-25T16:24:04.040Z"
-    },
-    {
-      "title": "Guld efter kremeringar har grävts ner",
-      "link": "https://www.sverigesradio.se/artikel/9350013",
-      "summary": "När en död person kremeras kan små bitar av metall bli kvar i askan. Det kan till exempel vara guld från lagade tänder. Sådan metall ska återvinnas. Men flera kyrkogårdar har i stället grävt ner metallen. Det rapporterar P4 på Sveriges Radio.",
-      "date": "2026-11-25T15:18:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/96a1dc92-cefd-4872-a472-b8754034f7be.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-25T16:24:04.040Z"
-    },
-    {
-      "title": "Olyckorna med el-sparkcyklar ökar",
-      "link": "https://www.sverigesradio.se/artikel/9349964",
-      "summary": "Under första halvåret i år skadades nästan 3000 personer i olyckor med el-sparkcyklar. Det är en ökning med 16 procent jämfört med samma period förra året. Det visar siffror från myndigheten Transportstyrelsen. Olyckorna har framför allt blivit vanligare bland barn och unga.",
-      "date": "2026-11-25T15:11:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/fae2f6eb-09ce-4c48-8ecb-8985c91ba825.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-25T16:24:04.040Z"
-    },
-    {
-      "title": "Kritik mot nytt hus för daglig verksamhet i Umeå",
-      "link": "https://www.sverigesradio.se/artikel/9349889",
-      "summary": "I Umeå bygger man just nu ett nytt femvåningshus . Där ska sju dagliga verksamheter få plats. FUB i Umeå tycker att ha så många dagliga verksamheter på ett ställe gör att det blir som förr i tiden. När det fanns stora institutioner. Politikerna i Umeå var överens om att huset skulle byggas. Nu tycker politikerna olika.",
-      "date": "2026-11-25T14:12:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/055bb5b9-ab67-4927-99dc-81ab2633da89.jpeg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-25T14:31:48.515Z"
     }
   ]
 }
