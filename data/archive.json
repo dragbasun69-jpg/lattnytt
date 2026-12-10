@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Nyheter på lätt svenska den 10 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-10-december-5/",
+      "summary": "",
+      "date": "2026-12-10T08:06:28.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-10T08:17:48.431Z"
+    },
+    {
+      "title": "Han läser dikten på nyår",
+      "link": "https://8sidor.se/kultur/2026/12/han-laser-dikten-pa-nyar-2/",
+      "summary": "Varje nyårsafton läser en känd person en dikt i tv. I år ska skådespelaren Gustaf Hammarsten läsa dikten.",
+      "date": "2026-12-10T08:05:27.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/ring1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-10T08:17:48.431Z"
+    },
+    {
       "title": "Regeringen fick igenom budgeten med stöd av SD",
       "link": "https://www.sverigesradio.se/artikel/9359431",
       "summary": "Idag röstade riksdagen igenom regeringens budget för nästa år. Budgeten är planen för statens pengar. Sverigedemokraterna stöttade budgeten.",
@@ -41,9 +61,9 @@
       "firstSeen": "2026-12-09T15:55:38.455Z"
     },
     {
-      "title": "Druid tillbaka i radion",
+      "title": "Druid kom inte tillbaka",
       "link": "https://8sidor.se/kultur/2026/12/druid-tillbaka-i-radion/",
-      "summary": "Programledaren David Druid fick ta en paus från sitt jobb. Men torsdagen den 10 december är han tillbaka i radion igen.",
+      "summary": "Det var sagt att David Druid skulle komma tillbaka till Morgonpasset . Men han kom inte tillbaka.",
       "date": "2026-12-09T13:28:51.000Z",
       "image": "https://8sidor.se/app/uploads/2026/12/261209_daviddruid.jpg",
       "source": "8 Sidor",
@@ -1669,46 +1689,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-11-26T11:11:05.423Z"
-    },
-    {
-      "title": "Finskt besök på 8 Sidor",
-      "link": "https://8sidor.se/8-sidor/2026/11/finskt-besok-pa-8-sidor/",
-      "summary": "Nyligen fick 8 Sidor besök av två journalister från Finland som jobbar med lättlästa nyheter.",
-      "date": "2026-11-26T08:15:27.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/lattabladet.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-26T09:26:31.591Z"
-    },
-    {
-      "title": "Hon är favorit i skidskytte",
-      "link": "https://8sidor.se/sport/2026/11/hon-ar-favorit-i-skidskytte/",
-      "summary": "Elvira Öberg från Sverige kan vinna hela världscupen i skidskytte. Det tror en expert.",
-      "date": "2026-11-26T08:03:41.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261124_elviraoberg2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-26T09:26:31.591Z"
-    },
-    {
-      "title": "Högre löner i Bangladesh",
-      "link": "https://8sidor.se/varlden/2026/11/hogre-loner-i-bangladesh/",
-      "summary": "Efter flera veckor av protester ska nu arbetare i Bangladesh få högre löner.",
-      "date": "2026-11-26T08:01:14.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/bangladesh-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-26T09:26:31.591Z"
-    },
-    {
-      "title": "Olyckorna fortsätter öka",
-      "link": "https://8sidor.se/sverige/2026/11/olyckorna-fortsatter-oka/",
-      "summary": "Olyckor med elsparkcyklar fortsätter att öka i Sverige. Det visar siffror från myndigheten Transportstyrelsen.",
-      "date": "2026-11-26T08:01:00.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/261125_elsparkcykel.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-26T09:26:31.591Z"
     }
   ]
 }
