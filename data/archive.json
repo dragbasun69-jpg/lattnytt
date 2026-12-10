@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Över 1 000 klagomål till regeringen om elpriserna",
+      "link": "https://www.sverigesradio.se/artikel/9360225",
+      "summary": "Det är många som är missnöjda och oroliga över de höga elpriserna. Och allt fler hör av sig till regeringen för att klaga. Det rapporterar TV4 Nyheterna.",
+      "date": "2026-12-10T15:09:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/475fffe2-a47e-497b-9bdd-03a84c5fc02a.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-10T16:51:40.117Z"
+    },
+    {
+      "title": "Nobelpristagaren Anne Carson mötte skolelever i Rinkeby",
+      "link": "https://www.sverigesradio.se/artikel/9359933",
+      "summary": "Torsdagen den 10 december är det Nobeldagen. Då får alla Nobelpristagarna ta emot sina priser. På kvällen är det en stor fest. Årets Nobelpristagare i litteratur är författaren Anne Carson. På onsdagen träffade hon skolelever i Rinkeby. Inför mötet hade eleverna jobbat med Anne Carsons texter i ett skolarbete.",
+      "date": "2026-12-10T15:02:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/03bce902-27ff-46a8-9ad8-eae2f67d0a05.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-10T16:51:40.117Z"
+    },
+    {
       "title": "Stora problem i Nepal",
       "link": "https://8sidor.se/varlden/2026/12/stora-problem-i-nepal/",
       "summary": "En flod av lera förstörde flera byar i landet Nepal tidigare i år. Problemen är fortfarande stora.",
@@ -1689,16 +1709,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Trafiklärare: Använd reflex i mörkret",
-      "link": "https://www.sverigesradio.se/artikel/9350917",
-      "summary": "Trafikläraren Kick Ohlsson är trött på att många går ute i mörkret utan reflexer. Hon säger att folk tror att de syns bättre än de gör. Men det kan vara svårt för den som kör bil att se människor som går eller cyklar över vägen utan reflex. Det säger hon till P4 Kronoberg.",
-      "date": "2026-11-26T15:16:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/858074d1-195c-4253-b687-150e40ddfecf.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-26T17:21:30.196Z"
     }
   ]
 }
