@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Stora problem i Nepal",
+      "link": "https://8sidor.se/varlden/2026/12/stora-problem-i-nepal/",
+      "summary": "En flod av lera förstörde flera byar i landet Nepal tidigare i år. Problemen är fortfarande stora.",
+      "date": "2026-12-10T14:26:44.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/50-4-nepal.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-10T15:03:03.617Z"
+    },
+    {
+      "title": "Organisation vill ha mer pengar till funktionsrätt",
+      "link": "https://www.sverigesradio.se/artikel/9360183",
+      "summary": "Igår röstade riksdagen om hur Sveriges pengar ska användas under nästa år. Men den planen kommer att ändras. Då vill organisationen Funktionsrätt Sverige att mer pengar ska gå till satsningar som gör livet bättre för personer med funktionsnedsättningar.",
+      "date": "2026-12-10T14:02:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/9dacd5af-b11f-41db-b577-cbece8fbc030.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-10T15:03:03.617Z"
+    },
+    {
+      "title": "Flera olyckor på vägarna",
+      "link": "https://8sidor.se/sverige/2026/12/flera-olyckor-pa-vagarna/",
+      "summary": "Det har snöat mycket i mitten av Sverige. På vägarna har det varit flera olyckor.",
+      "date": "2026-12-10T14:01:36.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/sno2026.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-10T15:03:03.617Z"
+    },
+    {
+      "title": "Elever mötte Nobelpristagaren Anne Carson",
+      "link": "https://www.sverigesradio.se/artikel/9359954",
+      "summary": "Denna vecka firas Nobelpriset i Stockholm. Idag torsdag får författaren Anne Carson och de andra Nobelpristagarna sina priser. Och igår besökte Anne Carson barn i Rinkeby. Eleverna har arbetat med hennes texter.",
+      "date": "2026-12-10T13:48:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/fb3bfd0e-6aaa-4370-a3b4-b879015c0487.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-10T15:03:03.617Z"
+    },
+    {
       "title": "Kommunen lyssnade – nu kan Stefan komma in i värmen",
       "link": "https://www.sverigesradio.se/artikel/9359519",
       "summary": "Stefan Falks i Ockelbo använder elrullstol. Förr när han skulle åka tåg var han tvungen att vänta utanför tågstationen. För han kom inte in genom dörren. Därför lämnade han in ett förslag till kommunen om att ändra på dörren. Kommunen lyssnade. Nu kan Stefan också vänta inomhus.",
@@ -1659,26 +1699,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-11-26T17:21:30.196Z"
-    },
-    {
-      "title": "Höga elpriser kan göra det svårt för småföretag",
-      "link": "https://www.sverigesradio.se/artikel/9350720",
-      "summary": "Småföretag kan få det svårt när elpriserna stiger. Det säger organisationen Företagarna. De är kritiska till att småföretag inte får samma elstöd från staten som hushåll får.",
-      "date": "2026-11-26T14:02:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/c29ff2e4-5bb2-4121-86b6-de1a8b23b0dd.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-26T15:18:34.118Z"
-    },
-    {
-      "title": "Många kan bli sjuka i influensa i jul",
-      "link": "https://www.sverigesradio.se/artikel/9350563",
-      "summary": "Influensaperioden började extra tidigt den här vintern . Det gör att det finns en risk att flest är sjuka under jul- och nyårshelgerna. För att slippa bli sjuk så tipsar läkaren Ingvar Eliasson om saker man kan gör. Han berättar också om hur man ska göra för att inte smitta andra.",
-      "date": "2026-11-26T13:54:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/b5b86845-4d78-4ecc-8083-2bfb526d474f.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-11-26T15:18:34.118Z"
     }
   ]
 }
