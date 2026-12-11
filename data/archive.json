@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "title": "Ljus för pojken i Jordbro",
+      "link": "https://8sidor.se/sverige/2026/12/ljus-for-pojken-i-jordbro/",
+      "summary": "Många människor har tänt ljus för den pojke som sköts ihjäl i Jordbro i helgen. Tre personer är misstänkta.",
+      "date": "2026-12-11T11:52:33.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/IMG_1064.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Viktiga ord försvinner i vården",
+      "link": "https://8sidor.se/sverige/2026/12/viktiga-ord-forsvinner-i-varden/",
+      "summary": "Viktig information om patienter försvinner i datorer i vården. Läkare varnar för att det kan bli farligt.",
+      "date": "2026-12-11T11:00:56.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/lakardator.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Se bilderna från Nobels fest",
+      "link": "https://8sidor.se/sverige/2026/12/se-bilderna-fran-festen/",
+      "summary": "I torsdags var det stor fest i Stockholm. Det var Nobeldagen. Se bilderna från festen.",
+      "date": "2026-12-11T10:21:27.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/nobel9.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 11 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-11-december-5/",
+      "summary": "",
+      "date": "2026-12-11T09:44:08.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Barn tvingas åka utomlands för att giftas bort under jullovet",
+      "link": "https://www.sverigesradio.se/artikel/9360677",
+      "summary": "Under jullovet riskerar vissa barn att med tvång åka utomlands. Föräldrar tar barnen utomlands till exempel för att barnen ska giftas bort. Och samhället reagerar för sent enligt Jämställdhetsmyndigheten.",
+      "date": "2026-12-11T09:42:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/011ae384-b486-4ec5-8268-df948b3a6ecc.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Färre brott där människor dödas",
+      "link": "https://8sidor.se/sverige/2026/12/farre-brott-dar-manniskor-dodas/",
+      "summary": "Färre människor dödas i brott. Det säger myndigheten Brå. Det är också färre brott med grov misshandel.",
+      "date": "2026-12-11T09:30:09.000Z",
+      "image": "https://8sidor.se/app/uploads/2024/05/skogas3.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Spelet vann flest priser",
+      "link": "https://8sidor.se/kultur/2026/12/gta-6-vann-flest-priser/",
+      "summary": "Nyligen var den stora galan för spel The Game Awards. GTA 6 vann flest priser på galan i USA.",
+      "date": "2026-12-11T09:21:56.000Z",
+      "image": "https://8sidor.se/app/uploads/2025/06/webbJason_and_Lucia_02_landscape.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Han är ny ledare i Israel",
+      "link": "https://8sidor.se/varlden/2026/12/han-ar-ny-ledare-i-israel/",
+      "summary": "Nu har Israel en ny ledare. Han heter Gadi Eisenkot. Det blev klart i torsdags.",
+      "date": "2026-12-11T09:19:52.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Eisenkot.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Så gör du saftiga lussebullar",
+      "link": "https://8sidor.se/din-vardag/2026/12/sa-gor-du-saftiga-lussebullar/",
+      "summary": "En sak är extra viktig med lussebullar. Bullarna måste bli saftiga. De får inte bli torra.",
+      "date": "2026-12-11T09:14:52.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/lussebulle1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Hon är årets lucia i tv",
+      "link": "https://8sidor.se/kultur/2026/12/hon-ar-arets-lucia-i-tv-2/",
+      "summary": "Den 13 december är det dags att fira lucia. Årets lucia i tv heter Elsa Olsson.",
+      "date": "2026-12-11T09:13:49.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/2026_lucia2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
+      "title": "Näslund vann första tävlingen",
+      "link": "https://8sidor.se/sport/2026/12/naslund-vann-forsta-tavlingen/",
+      "summary": "Sandra Näslund vann vinterns första tävling i skicross. I dag fredag tävlar hon igen.",
+      "date": "2026-12-11T09:09:17.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/sandra.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-11T12:03:06.121Z"
+    },
+    {
       "title": "Över 1 000 klagomål till regeringen om elpriserna",
       "link": "https://www.sverigesradio.se/artikel/9360225",
       "summary": "Det är många som är missnöjda och oroliga över de höga elpriserna. Och allt fler hör av sig till regeringen för att klaga. Det rapporterar TV4 Nyheterna.",
@@ -1589,126 +1699,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-11-27T13:32:33.910Z"
-    },
-    {
-      "title": "Thand Ringqvist vill att Centerpartiet röstar ja till Ulf Kristersson (M) som statsminister",
-      "link": "https://www.sverigesradio.se/artikel/9351572",
-      "summary": "Centerpartiets ledare Elisabeth Thand Ringqvist vill att partiet säger ja till Ulf Kristersson från Moderaterna som statsminister. Hon vill att Centerpartiet ska vara med i regeringen tillsammans med Moderaterna, Kristdemokraterna och Liberalerna. Centerpartiets partistyrelse och riksdagsgrupp säger också ja till det.",
-      "date": "2026-11-27T11:14:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/e996f148-3848-4484-a8ef-238af8386678.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-27T12:11:29.924Z"
-    },
-    {
-      "title": "Bensin och diesel kan ta slut på vissa mackar",
-      "link": "https://www.sverigesradio.se/artikel/9351398",
-      "summary": "Den 1 december blir bensin och diesel dyrare. Priset höjs med tre kronor per liter. Det beror på att en tillfällig sänkning av skatten tas bort. Nu tankar en del extra mycket innan priset höjs.",
-      "date": "2026-11-27T10:17:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/b21a2867-f435-47fe-b198-d40df1ea3d87.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-11-27T11:07:43.384Z"
-    },
-    {
-      "title": "Drömmen om ett vackert paket",
-      "link": "https://8sidor.se/kronika/2026/11/drommen-om-ett-vackert-paket/",
-      "summary": "Varje jul drömmer jag om vackra paket till jul. Men det blir aldrig så, skriver 8 Sidors Katrin Kasström.",
-      "date": "2026-11-27T09:39:21.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/julklapp-magnus-webb.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T11:07:43.384Z"
-    },
-    {
-      "title": "Film om kamp för lag",
-      "link": "https://8sidor.se/kultur/2026/11/hon-andrade-usas-politik/",
-      "summary": "Judy Heumann kämpade för folk med funktionsnedsättningar. Hon ändrade politiken i USA. Nu finns en film om henne.",
-      "date": "2026-11-27T09:27:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/1-judy-webb.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T11:07:43.384Z"
-    },
-    {
-      "title": "Stormar i USA",
-      "link": "https://8sidor.se/varlden/2026/11/stormar-i-usa/",
-      "summary": "Många i USA är utan el efter stora stormar i landet. Samtidigt börjar den stora helgen Thanksgiving.",
-      "date": "2026-11-27T09:06:16.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/ovader-usa-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 27 november",
-      "link": "https://8sidor.se/lyssna/2026/11/nyheter-pa-latt-svenska-den-27-november-5/",
-      "summary": "",
-      "date": "2026-11-27T08:47:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Hon säger ja till Kristersson",
-      "link": "https://8sidor.se/politik/2026/11/hon-sager-ja-till-kristersson/",
-      "summary": "Centerpartiets ledare vill säga ja till Moderaternas ledare Ulf Kristersson som statsminister.",
-      "date": "2026-11-27T08:40:11.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/Centerpartiet2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Rosengård är tillbaka",
-      "link": "https://8sidor.se/sport/2026/11/rosengard-ar-tillbaka/",
-      "summary": "Laget Rosengård åkte ur damallsvenskan i fotboll. Men nu får Rosengård komma tillbaka.",
-      "date": "2026-11-27T08:29:55.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/fcrosenga%CC%8Ard.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Musikhjälp i Linköping",
-      "link": "https://8sidor.se/kultur/2026/11/musikhjalpen-i-linkoping/",
-      "summary": "Måndagen den 30 november börjar Musikhjälpen . Programmet är i staden Linköping.",
-      "date": "2026-11-27T08:18:57.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/2025_musikhjalpen.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Dags för tävlingar i skidor",
-      "link": "https://8sidor.se/sport/2026/11/dags-for-tavlingar-i-skidor/",
-      "summary": "Nu börjar världscupen i längdskidor. Moa Ilar är en av dem som tävlar för Sverige.",
-      "date": "2026-11-27T08:15:51.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/2026_moailar.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Många tänder ljus",
-      "link": "https://8sidor.se/din-vardag/2026/11/manga-tander-ljus-2/",
-      "summary": "Snart är det första advent. Många tänder ljus. Det blir viktigt att kolla att brandvarnaren fungerar.",
-      "date": "2026-11-27T08:13:47.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/adventsljusstake.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
-    },
-    {
-      "title": "Amir får kanske inte stanna",
-      "link": "https://8sidor.se/sverige/2026/11/amir-far-kanske-inte-stanna/",
-      "summary": "Amir Ansari cyklade i olympiska spelen år 2024. Nu kan han bli utvisad från Sverige.",
-      "date": "2026-11-27T08:04:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/amir.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-11-27T09:26:12.394Z"
     }
   ]
 }
