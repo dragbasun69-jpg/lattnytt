@@ -1,0 +1,221 @@
+{
+  "id": "2026-v51",
+  "year": 2026,
+  "week": 51,
+  "title": "Nyhetsquiz vecka 51",
+  "period": "7–11 december 2026",
+  "siteUrl": "https://dragbasun69-jpg.github.io/lattnytt/",
+  "created": "2026-12-14T05:12:34.601Z",
+  "model": "manuellt",
+  "teacherIntro": "Veckans quiz bygger på sex nyheter på lätt svenska från 7–11 december 2026. Nyheterna handlar om höga elpriser, ny ledare i Israel, begagnade julklappar, Nobelpristagaren Anne Carson, en färgad katt och damlandslaget i fotboll. Alla flervalsfrågor går att besvara med hjälp av rubrik och ingress på sajten.",
+  "lessonTips": [
+    "Låt eleverna arbeta i par och leta upp nyheterna på sajten innan de svarar på flervalsfrågorna.",
+    "Gå igenom ordfrågorna gemensamt och låt eleverna skriva egna meningar med orden.",
+    "Välj en eller två diskussionsfrågor och låt eleverna prata i smågrupper innan ni samlar tankarna i helklass.",
+    "Avsluta med Kahooten som en snabb repetition."
+  ],
+  "news": [
+    {
+      "n": 1,
+      "title": "Elen är dyr i södra Sverige",
+      "studentSummary": "Elen kostar mycket just nu i södra Sverige, och många har fått höga elräkningar. Energimyndigheten säger att det beror på flera saker, bland annat att en del kärnkraftverk är pausade. En restaurangägare i Västerås har fått en elräkning på nästan 70 000 kronor.",
+      "teacherBackground": "Sverige är indelat i fyra elområden, och priset är ofta högre i de södra områdena än i norr. Elpriset påverkas bland annat av väder, vind, hur mycket el som används och hur mycket el kraftverken kan producera. När kärnkraftverk står stilla, till exempel för underhåll, minskar tillgången på el i södra Sverige. Läraren kan visa aktuella elpriser per elområde, till exempel hos Nord Pool eller Energimyndigheten.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9361248",
+      "originalTitle": "Tufft när elen kostar mycket pengar"
+    },
+    {
+      "n": 2,
+      "title": "Israel har en ny premiärminister",
+      "studentSummary": "Israel har fått en ny premiärminister som heter Gadi Eisenkot. Den förra premiärministern Benjamin Netanyahu har lett landet i totalt 19 år. Kriget mellan Israel och Hamas i Gaza har haft en paus i över ett år.",
+      "teacherBackground": "Premiärministern är chef för regeringen i Israel. Benjamin Netanyahu har varit premiärminister under flera olika perioder. Gadi Eisenkot har tidigare varit högste chef för Israels armé. Kriget i Gaza började efter Hamas attack mot Israel i oktober 2023. Ämnet kan väcka starka känslor, så det är bra att hålla samtalet sakligt.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9360823",
+      "originalTitle": "Israel har fått en ny premiärminister"
+    },
+    {
+      "n": 3,
+      "title": "Många kan tänka sig begagnade julklappar",
+      "studentSummary": "Svenskarna väntas handla julklappar för 25 miljarder kronor i år, mer än förra året. Men många skulle gärna ge en begagnad julklapp. Det visar en rapport från Svensk Handel.",
+      "teacherBackground": "Svensk Handel är en organisation för företag inom handeln. Att köpa begagnat kallas ibland återbruk och är en del av det som kallas cirkulär ekonomi, där saker används längre i stället för att slängas. Begagnade saker kan vara billigare och bättre för miljön. Det kan vara intressant att jämföra med årets julklapp, som utses varje år.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9360220",
+      "originalTitle": "Många ger gärna begagnade julklappar"
+    },
+    {
+      "n": 4,
+      "title": "Nobelpristagaren Anne Carson mötte elever",
+      "studentSummary": "Författaren Anne Carson får årets Nobelpris i litteratur. Dagen innan Nobeldagen träffade hon skolelever i Rinkeby i Stockholm. Eleverna hade arbetat med hennes texter i ett skolarbete.",
+      "teacherBackground": "Anne Carson är en kanadensisk poet och författare som också översätter antik grekisk litteratur. Nobelpriset i litteratur utses av Svenska Akademien. Nobelpriserna delas ut den 10 december, som är dagen då Alfred Nobel dog. Rinkeby ligger i nordvästra Stockholm.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9359933",
+      "originalTitle": "Nobelpristagaren Anne Carson mötte skolelever i Rinkeby"
+    },
+    {
+      "n": 5,
+      "title": "Katten Motomoto har färgad päls",
+      "studentSummary": "Katten Motomoto har lång vit päls och syns dåligt i snön. Hans matte Hanna Olofsson har därför färgat pälsen blå och rosa. Länsstyrelsen har kontrollerat att katten mår bra.",
+      "teacherBackground": "Länsstyrelsen ansvarar för djurskyddskontroller i Sverige och kan undersöka om djur får det de behöver. Enligt djurskyddslagen ska djur behandlas väl och skyddas mot onödigt lidande. En vit katt kan vara svår att se för bilförare när det är snö ute. Nyheten passar bra för ett samtal om djurs välfärd.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9358934",
+      "originalTitle": "Motomoto är färgglad för att synas i snön"
+    },
+    {
+      "n": 6,
+      "title": "Sveriges damer klara för fotbolls-VM",
+      "studentSummary": "Sveriges damlandslag i fotboll ska spela VM nästa år. Det blev klart efter två matcher mot Skottland.",
+      "teacherBackground": "Damernas VM i fotboll 2027 spelas i Brasilien. Sverige har länge varit ett av de bästa landslagen i världen och tog brons i VM 2023. Att två matcher avgjorde betyder att lagen möttes både hemma och borta, och det sammanlagda resultatet räknades.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/sport/2026/12/sverige-klart-for-vm-i-fotboll/",
+      "originalTitle": "Sverige klart för VM i fotboll"
+    }
+  ],
+  "questions": {
+    "mc": [
+      {
+        "q": "Nyheten om elpriserna: Vad säger Energimyndigheten är en av orsakerna till de höga priserna i södra Sverige?",
+        "options": [
+          "All el skickas till norra Sverige.",
+          "Det blåser för mycket för vindkraften.",
+          "En del kärnkraftverk är pausade.",
+          "Restaurangerna använder nästan all el."
+        ],
+        "answer": 2,
+        "explanation": "I ingressen står det att de höga priserna beror på flera saker, bland annat att en del kärnkraftverk är pausade.",
+        "news": 1
+      },
+      {
+        "q": "Nyheten om Israel: Vad har hänt i landet?",
+        "options": [
+          "Israel har fått en ny kung.",
+          "Benjamin Netanyahu har blivit omvald som ledare.",
+          "Gadi Eisenkot har blivit ny premiärminister.",
+          "Kriget i Gaza har precis börjat igen."
+        ],
+        "answer": 2,
+        "explanation": "Rubriken och ingressen säger att Israel har fått en ny premiärminister som heter Gadi Eisenkot. Ingressen säger också att det har varit en paus i kriget i över ett år.",
+        "news": 2
+      },
+      {
+        "q": "Nyheten om julklappar: Vad visar rapporten från Svensk Handel?",
+        "options": [
+          "Nästan ingen vill ge begagnade saker i julklapp.",
+          "De flesta vill bara ge julklappar som de har gjort själva.",
+          "Många skulle gärna ge en begagnad julklapp.",
+          "Svenskarna handlar julklappar för mindre pengar än förra året."
+        ],
+        "answer": 2,
+        "explanation": "Ingressen säger att många gärna skulle ge en julklapp som är begagnad. Svenskarna väntas handla för mer pengar än förra året, inte mindre.",
+        "news": 3
+      },
+      {
+        "q": "Nyheten om Nobelpristagaren Anne Carson: Vad hade eleverna i Rinkeby gjort före mötet?",
+        "options": [
+          "De hade sett en film om hennes liv.",
+          "De hade rest till hennes hemland.",
+          "De hade varit på Nobelfesten.",
+          "De hade arbetat med hennes texter i skolan."
+        ],
+        "answer": 3,
+        "explanation": "I ingressen står det att eleverna inför mötet hade jobbat med Anne Carsons texter i ett skolarbete.",
+        "news": 4
+      },
+      {
+        "q": "Nyheten om katten Motomoto: Varför har hans matte färgat pälsen?",
+        "options": [
+          "Så att länsstyrelsen ska kunna kontrollera honom.",
+          "Så att han ska synas bättre i snön.",
+          "Så att han ska vinna en kattutställning.",
+          "Så att han ska hålla sig varmare."
+        ],
+        "answer": 1,
+        "explanation": "Ingressen säger att Motomoto har vit päls och syns dåligt i snön. Därför har pälsen färgats, så att han syns bättre.",
+        "news": 5
+      },
+      {
+        "q": "Nyheten om fotboll: Vad blev klart efter Sveriges två matcher mot Skottland?",
+        "options": [
+          "Skottland ska spela VM i stället för Sverige.",
+          "Sveriges damer har vunnit VM.",
+          "Sveriges damer ska spela VM nästa år.",
+          "Sveriges herrar är klara för EM."
+        ],
+        "answer": 2,
+        "explanation": "Rubriken och ingressen säger att Sveriges damer är klara för VM i fotboll nästa år efter två matcher mot Skottland.",
+        "news": 6
+      }
+    ],
+    "words": [
+      {
+        "word": "pausade",
+        "context": "Bland annat på att en del kärnkraftverk är pausade.",
+        "options": [
+          "sålda till ett annat land",
+          "helt nybyggda",
+          "stoppade under en tid",
+          "stängda för alltid"
+        ],
+        "answer": 2,
+        "explanation": "Något som är pausat har stoppats en tid men kan starta igen."
+      },
+      {
+        "word": "begagnad",
+        "context": "Men många skulle gärna ge en julklapp som är begagnad.",
+        "options": [
+          "väldigt dyr",
+          "har använts av någon förut",
+          "gjord för hand",
+          "helt ny"
+        ],
+        "answer": 1,
+        "explanation": "En begagnad sak har haft en ägare förut. Motsatsen är ny."
+      },
+      {
+        "word": "premiärminister",
+        "context": "Landet Israel har fått en ny premiärminister.",
+        "options": [
+          "chef för landets polis",
+          "domare i landets högsta domstol",
+          "ledaren för landets regering",
+          "landets kung"
+        ],
+        "answer": 2,
+        "explanation": "Premiärministern leder regeringen. I Sverige kallas samma roll statsminister."
+      },
+      {
+        "word": "förväntas",
+        "context": "Svenskarna förväntas handla julklappar för mer pengar i år än förra året.",
+        "options": [
+          "man tror att de kommer att göra det",
+          "är förbjudna att göra det",
+          "har redan gjort det",
+          "vill inte göra det"
+        ],
+        "answer": 0,
+        "explanation": "Att något förväntas betyder att man tror att det kommer att hända."
+      }
+    ],
+    "discussion": [
+      {
+        "q": "Hur märks det i vardagen när elen är dyr? Vad kan man göra för att använda mindre el?",
+        "tips": "Eleverna kan prata om hur hushåll, skolor och företag påverkas. Exempel på sätt att spara el: släcka lampor, duscha kortare, sänka värmen lite eller tvätta när elen är billigare. Samtalet kan också handla om att höga kostnader drabbar olika människor olika mycket.",
+        "news": 1
+      },
+      {
+        "q": "Skulle du vilja få en begagnad julklapp? Varför eller varför inte?",
+        "tips": "Låt eleverna jämföra fördelar och nackdelar: pris, miljö, kvalitet och vad andra tycker. Fråga om det finns saker som passar bättre eller sämre att köpa begagnat. Samtalet kan kopplas till hållbar konsumtion.",
+        "news": 3
+      },
+      {
+        "q": "Eleverna i Rinkeby fick träffa en Nobelpristagare. Vem skulle du vilja träffa, och vad skulle du fråga?",
+        "tips": "Eleverna kan välja en författare, forskare, idrottare eller annan person. Låt dem formulera konkreta frågor. Samtalet kan också handla om varför det är värdefullt att läsa och arbeta med en text innan man träffar den som skrev den.",
+        "news": 4
+      },
+      {
+        "q": "Är det okej att färga ett djurs päls för att djuret ska synas bättre? Var går gränsen?",
+        "tips": "Eleverna kan väga djurets säkerhet mot risken att färgen skadar eller stressar djuret. Lyft att länsstyrelsen har kontrollerat att Motomoto mår bra. Samtalet kan handla om vad djur behöver för att må bra och vem som ansvarar för det.",
+        "news": 5
+      }
+    ]
+  }
+}
