@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "title": "Nya migrationsministern: Sverige ska fortsätta ta emot få asylsökande",
+      "link": "https://www.sverigesradio.se/artikel/9365039",
+      "summary": "Benjamin Dousa från Moderaterna är migrationsminister i den nya regeringen. Han säger att Sverige ska fortsätta ta emot få asylsökande. Men han vill undersöka om reglerna kring arbetskraftsinvandring ska ändras.",
+      "date": "2026-12-15T13:23:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/8f24cdda-09c6-47f2-a882-b1ded2f7513b.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Sociala medier tar bort annonser om brott från kriminella gäng",
+      "link": "https://www.sverigesradio.se/artikel/9364821",
+      "summary": "Polisen har krävt att sociala medier tar bort annonser från kriminella gäng 70 gånger. Det har hänt sedan en ny lag började gälla i somras.",
+      "date": "2026-12-15T10:46:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/531fcb7f-2eaa-4d7e-a05e-7af98926b2f7.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Företag för el tjänar bra",
+      "link": "https://8sidor.se/sverige/2026/12/foretag-for-el-tjanar-bra/",
+      "summary": "Just nu är elen dyr i hela Sverige. Företagen för el tjänar mycket pengar.",
+      "date": "2026-12-15T09:16:47.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261215_el.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 15 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-15-december-4/",
+      "summary": "",
+      "date": "2026-12-15T09:03:50.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Billigare mat i jul",
+      "link": "https://8sidor.se/sverige/2026/12/billigare-mat-i-jul/",
+      "summary": "I år är julens mat billigare jämfört med förra året. Lax, skinka, ost och choklad kostar mindre.",
+      "date": "2026-12-15T09:03:18.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/julmat.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Partiet mindre populärt",
+      "link": "https://8sidor.se/politik/2026/12/centerpartiet-mindre-populara/",
+      "summary": "Centerpartiet skulle få hälften så många röster om det var val i dag. Det visar en ny undersökning.",
+      "date": "2026-12-15T08:56:31.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/11/Centerpartiet2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "EU stoppar Ryssland i VM",
+      "link": "https://8sidor.se/sport/2026/12/ryssland-stoppas-i-vm-2/",
+      "summary": "Ryssland får inte vara med i VM i ishockey. EU har bestämt nya regler. De stoppar alla ryska idrottare och lag.",
+      "date": "2026-12-15T08:51:19.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/putinhockey.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Putin fick kritik",
+      "link": "https://8sidor.se/varlden/2026/12/putin-fick-kritik/",
+      "summary": "Rysslands ledare Vladimir Putin fick kritik på ett viktigt möte för ledare i världen.",
+      "date": "2026-12-15T08:41:31.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261215_putin.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Kris för Volvo",
+      "link": "https://8sidor.se/sverige/2026/12/kris-for-foretaget-volvo/",
+      "summary": "Det är kris på företaget Volvo Cars. Företaget säljer färre bilar än tidigare.",
+      "date": "2026-12-15T08:39:38.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/VolvoCars.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Hon firar jul i film",
+      "link": "https://8sidor.se/kultur/2026/12/hon-firar-jul-pa-tv/",
+      "summary": "Många gillar att se filmer om julen när det är jul. Nu finns en ny sådan film. Den heter Bara till jul .",
+      "date": "2026-12-15T08:38:10.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/bara-till-jul.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
+      "title": "Hon vill förbjuda slöja i skolan",
+      "link": "https://8sidor.se/politik/2026/12/hon-vill-forbjuda-sloja-i-skolan/",
+      "summary": "Ministern Romina Pourmokhtari vill förbjuda slöja i skolan för flickor under 14 år.",
+      "date": "2026-12-15T08:36:00.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/romina.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-15T13:59:02.015Z"
+    },
+    {
       "title": "Putin säger ja till sex dagars vapenvila",
       "link": "https://www.sverigesradio.se/artikel/9364488",
       "summary": "Ryssland har gått med på en paus i kriget mot Ukraina under jul och nyårshelgerna. I fredags pratade USAs president Donald Trump med Ukarinas president Volodymyr Zelenskyj. Då föreslog han att det skulle vara en vapenvila i totalt sex dagar. Vilket Zelenskyj tyckte var bra.",
@@ -51,7 +161,7 @@
       "firstSeen": "2026-12-14T17:30:05.291Z"
     },
     {
-      "title": "Kyrka är årets pepparkakshus",
+      "title": "Kyrka är årets hus",
       "link": "https://8sidor.se/din-vardag/2026/12/kyrka-ar-arets-pepparkakshus/",
       "summary": "Ett pepparkakshus som liknar kyrkan Sagrada familia i Spanien vinner pris som årets pepparkakshus.",
       "date": "2026-12-14T13:35:06.000Z",
@@ -1559,116 +1669,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-12-01T16:17:22.453Z"
-    },
-    {
-      "title": "Andreas Almgren får pris",
-      "link": "https://8sidor.se/sport/2026/12/andreas-almgren-far-pris/",
-      "summary": "Löparen Andreas Almgren får priset Bragdguldet. Han har vunnit flera viktiga lopp under året.",
-      "date": "2026-12-01T12:58:12.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/almgren.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T13:20:38.798Z"
-    },
-    {
-      "title": "Centerpartister lämnar partiet i protest",
-      "link": "https://www.sverigesradio.se/artikel/9353773",
-      "summary": "Flera centerpartister runt om i Sverige lämnar partiet. De ville inte att partiet skulle stötta Ulf Kristersson som statsminister.",
-      "date": "2026-12-01T12:43:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/5856d308-4c21-473f-b72b-9a41591ae284.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-01T13:20:38.798Z"
-    },
-    {
-      "title": "De tävlar i Mello nästa år",
-      "link": "https://8sidor.se/kultur/2026/12/hon-tavlar-i-mello-nasta-ar/",
-      "summary": "Arja Saijonmaa är en av artisterna som är med i Melodifestivalen 2027. Här kan du läsa hela listan.",
-      "date": "2026-12-01T11:26:53.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261201_arja.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T13:20:38.798Z"
-    },
-    {
-      "title": "Estland stänger gränsen",
-      "link": "https://8sidor.se/varlden/2026/12/estland-stanger-gransen/",
-      "summary": "Estland har stängt sin gräns till Ryssland. Det beror på Rysslands krig mot Ukraina.",
-      "date": "2026-12-01T11:20:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/gra%CC%88ns.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T13:20:38.798Z"
-    },
-    {
-      "title": "Leon, Mira och Ester samlar in till Musikhjälpen",
-      "link": "https://www.sverigesradio.se/artikel/9353517",
-      "summary": "Nu har Musikhjälpen 2026 startat på Stora Torget i Linköping. Programmet sänds i Sveriges Radio P3 och på SVT .",
-      "date": "2026-12-01T10:20:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/d0428819-70a0-45a4-ae3a-cd99af9c92dc.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 1 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-1-december-7/",
-      "summary": "",
-      "date": "2026-12-01T09:18:14.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Pernilla ringde sista samtalet",
-      "link": "https://8sidor.se/sverige/2026/12/hon-ringde-sista-samtalet/",
-      "summary": "Pernilla Lindell ringde till sin gamla mormor. Det var det sista samtalet med telefon på gammalt vis.",
-      "date": "2026-12-01T09:17:20.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/telefon.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Nu gäller det för Sverige",
-      "link": "https://8sidor.se/sport/2026/12/nu-galler-det-for-sverige-3/",
-      "summary": "Nu gäller det för Sveriges damer i fotboll. De har en sista chans att komma till VM.",
-      "date": "2026-12-01T09:12:24.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/feliciaschroder.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Kris i Centerpartiet",
-      "link": "https://8sidor.se/politik/2026/12/kris-i-centerpartiet/",
-      "summary": "Det är kris i Centerpartiet. Sju politiker i partiet röstade nej till Ulf Kristersson trots att partiet hade bestämt ja.",
-      "date": "2026-12-01T09:01:36.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/Centerpartiet.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Inga bevis för fusk i valet",
-      "link": "https://8sidor.se/politik/2026/12/inga-bevis-for-fusk-i-valet/",
-      "summary": "Det finns hittills inga bevis för fusk i valet i Borlänge. Därför är nu flera personer inte längre misstänkta för fusk.",
-      "date": "2026-12-01T08:54:08.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/valet2026.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
-    },
-    {
-      "title": "Hon blev inte statsminister",
-      "link": "https://8sidor.se/politik/2026/12/hon-blev-inte-statsminister/",
-      "summary": "Många trodde att Magdalena Andersson skulle bli ny statsminister i Sverige. Men hon lyckades inte ordna en regering.",
-      "date": "2026-12-01T08:49:15.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261201_andersson.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-01T10:49:05.208Z"
     }
   ]
 }
