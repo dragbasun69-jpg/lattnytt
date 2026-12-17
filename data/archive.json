@@ -1,6 +1,136 @@
 {
   "items": [
     {
+      "title": "Robert byggde Kiruna kyrka som pepparkakshus",
+      "link": "https://www.sverigesradio.se/artikel/9366808",
+      "summary": "I Blekinge har Kiruna kyrka blivit ett pepparkakshus. Pepparkakshuset är ungefär en halv meter långt och en halv meter brett.",
+      "date": "2026-12-17T12:51:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/8ac04387-0923-4c9e-a9a7-44beabeb5cda.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Lärare dömd för tejpade munnar",
+      "link": "https://8sidor.se/sverige/2026/12/larare-domd-for-tejpade-munnar/",
+      "summary": "En lärare satte tejp på flera elevers munnar. Först blev hon friad. Nu blir hon dömd.",
+      "date": "2026-12-17T11:49:25.000Z",
+      "image": "https://8sidor.se/app/uploads/2024/01/skolsal.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Mycket svårare att få jobb inom data och IT",
+      "link": "https://www.sverigesradio.se/artikel/9366860",
+      "summary": "Det har blivit mycket svårare att få jobb inom data och IT. Till exempel som programmerare eller webbutvecklare. Det visar nya siffror från myndigheten SCB, som P3 Nyheter rapporterar om.",
+      "date": "2026-12-17T10:52:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/971fcc5f-a1b4-47bb-afeb-91cc48344861.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Anders och Mattias skickar hjälp till Ukraina inför julen",
+      "link": "https://www.sverigesradio.se/artikel/9366716",
+      "summary": "Kriget i Ukraina har snart pågått i fem år. Stödet från svenskar till ukrainare är fortfarande stort. Inför julen är det många som arbetar för att skicka hjälp till folket i Ukraina.",
+      "date": "2026-12-17T10:40:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/a3c2a25b-cad4-4a05-aa9e-859c9b5db9f8.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Fler får presenter",
+      "link": "https://8sidor.se/sverige/2026/12/presenter-till-alla/",
+      "summary": "Personer i daglig verksamhet i Helsingborg ska få presenter på samma sätt som andra i kommunen.",
+      "date": "2026-12-17T09:28:18.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/julklapp.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Företag protesterar mot dyr el",
+      "link": "https://8sidor.se/sverige/2026/12/foretag-protesterar-mot-dyr-el/",
+      "summary": "Elen är mycket dyr i södra Sverige. Nu protesterar företag mot de höga priserna.",
+      "date": "2026-12-17T09:04:58.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/elen.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Svensk kritik mot länder i EU",
+      "link": "https://8sidor.se/varlden/2026/12/svensk-kritik-mot-lander-i-eu/",
+      "summary": "Flera länder i EU vill inte ge ett lån till Ukraina. Nu får länderna kritik av Sverige.",
+      "date": "2026-12-17T09:02:49.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/kristersson-.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Fler döda i mässling i USA",
+      "link": "https://8sidor.se/varlden/2026/12/fler-doda-i-massling-i-usa/",
+      "summary": "Färre dör av mässling \u0003 än någonsin tidigare i världen. Men i USA har 20 personer dött efter att ha smittats i år.",
+      "date": "2026-12-17T08:59:52.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/vaccinmassling.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Många smittade till sjukhus",
+      "link": "https://8sidor.se/sverige/2026/12/manga-smittade-pa-sjukhus/",
+      "summary": "Just nu blir många sjuka i viruset corona och influensa. Allt fler åker till sjukhus för att få vård.",
+      "date": "2026-12-17T08:38:45.000Z",
+      "image": "https://8sidor.se/app/uploads/2025/11/251113_sjukhuset.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Häcken ute ur Champions League",
+      "link": "https://8sidor.se/sport/2026/12/hacken-ute-ur-champions-league/",
+      "summary": "Laget Häcken från Göteborg förlorade matchen mot Lyon. Det betyder att Häcken nu är ute ur tävlingen Champions League.",
+      "date": "2026-12-17T08:35:50.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/annaanvegard.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Så ska hennes parti rösta",
+      "link": "https://8sidor.se/politik/2026/12/sa-ska-hennes-parti-rosta/",
+      "summary": "Socialdemokraterna kan rösta ja till Sverigedemokraternas förslag i riksdagen. Det säger Lena Hallengren.",
+      "date": "2026-12-17T08:35:32.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261216-sdsamarbete2uv-873c7b47-a001nh.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Gyökeres får Guldbollen",
+      "link": "https://8sidor.se/sport/2026/12/viktor-gyokeres-far-guldbollen/",
+      "summary": "Viktor Gyökeres är årets bästa svenska man som spelar fotboll. Därför får han Guldbollen.",
+      "date": "2026-12-17T08:34:56.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/viktorgyokeres.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
+      "title": "Israel dödade FN-soldater",
+      "link": "https://8sidor.se/varlden/2026/12/israel-dodade-fn-soldater/",
+      "summary": "Israels militärer har dödat fyra soldater som jobbade för Förenta Nationerna, FN. Det hände i Syrien.",
+      "date": "2026-12-17T08:33:33.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261217_syrien.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-17T13:11:19.065Z"
+    },
+    {
       "title": "Finlands president: Världens länder måste göra AI säkert tillsammans",
       "link": "https://www.sverigesradio.se/artikel/9366430",
       "summary": "Värdens regeringar måste jobba tillsammans för att göra AI säkert. Det sa Finlands president Alexander Stubb på det stora G20-mötet i USA på tisdagen. På mötet sa Storbritanniens och Tysklands ledare också att världens länder måste samarbeta för att AI ska bli säkert.",
@@ -13,7 +143,7 @@
     {
       "title": "Socialministern lovar kämpa för mer pengar till personlig assistans",
       "link": "https://www.sverigesradio.se/artikel/9366391",
-      "summary": "Lina Nordqvist från Liberalerna är ny socialminister. Hon ansvarar bland annat för LSS och personlig assistans. Assistansersättningen höjs med 1,5 procent i den nya budgeten. Många funktionsrättsorganisationer tycker att det är för lite.",
+      "summary": "Lina Nordquist från Liberalerna är ny socialminister. Hon ansvarar bland annat för LSS och personlig assistans. Assistansersättningen höjs med 1,5 procent i den nya budgeten. Många funktionsrättsorganisationer tycker att det är för lite.",
       "date": "2026-12-16T15:56:00.000Z",
       "image": "https://image-api.sr.se/v1/static/AA/493/425f9c15-cfd5-44dd-86ce-17d86fab05ac.png?w=1200&h=675&q=75",
       "source": "Klartext",
@@ -1639,106 +1769,6 @@
       "source": "Klartext",
       "sourceId": "klartext",
       "firstSeen": "2026-12-03T14:34:59.320Z"
-    },
-    {
-      "title": "Dyr el i södra Sverige",
-      "link": "https://8sidor.se/sverige/2026/12/dyr-el-i-sodra-sverige/",
-      "summary": "Det är dyr el i södra Sverige. Där är elen dyrare än på flera år.",
-      "date": "2026-12-03T13:10:51.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261203_el.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T14:34:59.320Z"
-    },
-    {
-      "title": "Annika odlar vitlök på vintern: ”Den behöver kylan”",
-      "link": "https://www.sverigesradio.se/artikel/9355164",
-      "summary": "Nu är det vinter och kallt ute. Men vissa håller ändå på med odling i sina trädgårdar eller på sina balkonger.",
-      "date": "2026-12-03T10:34:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/3072137d-913b-4e99-b040-3361ffcfa5bf.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-03T11:37:36.536Z"
-    },
-    {
-      "title": "9-åriga Gabys familj fick lämna Sverige för att hennes pappa hade för låg lön",
-      "link": "https://www.sverigesradio.se/artikel/9355123",
-      "summary": "Färre arbetskraftsinvandrare får uppehållstillstånd, enligt Migrationsverket. Det beror på att kraven höjdes i november 2023 och de måste tjäna mer för att få stanna i Sverige.",
-      "date": "2026-12-03T10:17:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/be646085-9f90-414c-96f0-37a6793257ee.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-03T11:37:36.536Z"
-    },
-    {
-      "title": "Hon är redo för EM",
-      "link": "https://8sidor.se/sport/2026/12/hon-ar-redo-for-em/",
-      "summary": "Den här veckan börjar EM i handboll för damer. Nina Koppang är en av spelarna i Sveriges lag.",
-      "date": "2026-12-03T09:08:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261203_ninakoppang.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T11:37:36.536Z"
-    },
-    {
-      "title": "Flod av lera dödade många",
-      "link": "https://8sidor.se/varlden/2026/12/flod-av-lera-dodade-manga/",
-      "summary": "Nästan fyra tusen människor dog efter att en stor glaciär gick sönder i Nepal i augusti. Det säger myndigheterna.",
-      "date": "2026-12-03T08:27:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/09/nepal-oversvamning-1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 3 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-3-december-5/",
-      "summary": "",
-      "date": "2026-12-03T08:22:34.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
-    },
-    {
-      "title": "Förslag att 16-åringar får rösta",
-      "link": "https://8sidor.se/politik/2026/12/forslag-att-16-aringar-far-rosta/",
-      "summary": "Låt 16-åringar rösta i val. Det tycker myndigheten MUCF. Det kan få fler unga människor att vara med i politiken.",
-      "date": "2026-12-03T08:08:36.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/260913_valet.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
-    },
-    {
-      "title": "Många flyr till Kanarieöarna",
-      "link": "https://8sidor.se/varlden/2026/12/manga-flyr-till-kanarieoarna/",
-      "summary": "Många flyktingar åker till Kanarieöarna med båtar. Nyligen dog över hundra personer i havet.",
-      "date": "2026-12-03T07:55:28.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/flyktingar.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
-    },
-    {
-      "title": "Silver i simning",
-      "link": "https://8sidor.se/sport/2026/12/silver-i-simning-2/",
-      "summary": "Sara Junevik från Sverige tog silver på 50 meter fjärilsim på VM i simning i Kina.",
-      "date": "2026-12-03T07:51:52.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261203_simning.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
-    },
-    {
-      "title": "Över 20 döda i Ukraina",
-      "link": "https://8sidor.se/varlden/2026/12/over-20-doda-i-ukraina/",
-      "summary": "Ryssland har attackerat flera städer i Ukraina. Över 20 människor har dött.",
-      "date": "2026-12-03T07:48:49.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/attack-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-03T08:51:45.448Z"
     }
   ]
 }
