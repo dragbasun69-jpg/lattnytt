@@ -1,6 +1,136 @@
 {
   "items": [
     {
+      "title": "Hunden Scott får pris för sitt arbete med barn",
+      "link": "https://www.sverigesradio.se/artikel/9368236",
+      "summary": "Hunden Scott arbetar med att stötta barn och äldre. Nu får han pris för sitt arbete. Han har blivit utsett till Årets tjänstehund. Hundens matte Marika Zetterdahl säger till P4 Stockholm att Scott charmar alla.",
+      "date": "2026-12-18T15:14:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/d023cd51-0328-4275-8714-59a9f5980d4d.png?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Influensavaccinet ger sämre skydd i år",
+      "link": "https://www.sverigesradio.se/artikel/9367977",
+      "summary": "Nu är det många som smittas av årets influensa och covid-19. Folkhälsomyndigheten tror att antalet smittade personer kommer att fortsätta öka. Det verkar som att årets vaccin mot influensan bara ger 25 procents skydd mot allvarlig sjukdom för personer som är 65 år eller äldre.",
+      "date": "2026-12-18T15:03:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/5fa0fcb1-933e-4ae5-af6e-05664363fb76.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Mer pengar till pensionärerna nästa år",
+      "link": "https://www.sverigesradio.se/artikel/9368306",
+      "summary": "Nästa år höjs pensionen för de flesta pensionärer. Det berättar Pensionsmyndigheten. Men hur mycket mer pengar pensionärerna får skiljer sig från person till person. De flesta pensionärer får en höjning på mellan 110 och 670 kronor i månaden efter skatt, om man räknar den totala pensionen.",
+      "date": "2026-12-18T14:59:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/f3ecf661-06b9-4e8d-8a27-a9d80ee62138.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Livstids fängelse för mord på buss i Tyresö",
+      "link": "https://www.sverigesradio.se/artikel/9368152",
+      "summary": "En 22-årig man döms till livstids fängelse för ett mord på en buss i Tyresö i Stockholm i mars. Han ska också utvisas från Sverige efter att han suttit i fängelse.",
+      "date": "2026-12-18T14:57:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/03a9dcbd-635b-46f9-b773-437806140e17.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Henrik: Konsten gör mig till människa",
+      "link": "https://www.sverigesradio.se/artikel/9368186",
+      "summary": "När Henrik Pätzke var i tonåren föll han plötsligt ihop. När han vaknade upp på sjukhuset berättade läkarna för honom att han hade fått en blodpropp i hjärnan. För att må bättre började Henrik måla tavlor och konsten blev hans räddning. ”Då kanske jag inte hade funnits...känner jag”, säger konstnären Henrik Pätzke.",
+      "date": "2026-12-18T14:07:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/a1bd6ff2-464d-451f-aaa8-d71a505f9ec8.jpeg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Man misstänks för terrorbrott",
+      "link": "https://8sidor.se/sverige/2026/12/man-misstanks-for-terrorbrott/",
+      "summary": "Den 18-åring som är misstänkt för en attack på en skola i Fagersta är nu misstänkt för terrorbrott.",
+      "date": "2026-12-18T13:56:19.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/09/260917_fagersta.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Straff för mord på buss",
+      "link": "https://8sidor.se/sverige/2026/12/straff-for-mord-pa-buss/",
+      "summary": "En 18-årig ung man blev mördad på en buss i Tyresö i mars i år. Nu straffas flera personer.",
+      "date": "2026-12-18T13:40:11.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/bussmord.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Trafikverket: Välj de stora vägarna under julen",
+      "link": "https://www.sverigesradio.se/artikel/9367921",
+      "summary": "Under julen och nyårshelgen reser många i Sverige. Många reser till andra delar av landet för att träffa släkt och vänner. Men i år tror Trafikverket att resorna blir ganska utspridda. Alla kommer alltså inte att resa samma dagar.",
+      "date": "2026-12-18T12:56:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/66ba58a0-1802-4b3a-a8c5-763ed0b550f1.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Barnmorska döms till böter",
+      "link": "https://8sidor.se/sverige/2026/12/barnmorska-doms-till-boter/",
+      "summary": "Barnmorskan Agneta Bergenheim hjälper folk att föda hemma. Nu blir hon dömd för brott mot lagen för patienters säkerhet.",
+      "date": "2026-12-18T11:03:13.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261215-hemforlossning2uv-3f44609c-a002nh.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Allt fler tar medicin för att gå ner i vikt",
+      "link": "https://www.sverigesradio.se/artikel/9367696",
+      "summary": "Antalet svenskar som använder medicin för att gå ner i vikt har ökat mycket. På två år har de blivit mer än fem gånger så många. Det visar siffror från Socialstyrelsen.",
+      "date": "2026-12-18T10:36:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/d77639ef-c833-4cfb-b251-5c2416ccf11b.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "De röstade emot Trump",
+      "link": "https://8sidor.se/varlden/2026/12/de-rostade-emot-trump/",
+      "summary": "USAs riksdag röstade emot landets ledare Donald Trump. Nu blir fler papper om sexbrottslingen Epstein fria.",
+      "date": "2026-12-18T10:11:32.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/sdlhm4FSW1Z0wA-nh-1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Kritik mot hennes lön",
+      "link": "https://8sidor.se/sverige/2026/12/kritik-mot-hog-lon/",
+      "summary": "Chefen för statens företag för el tjänar 1,6 miljoner kronor i månaden. Det gör många arga.",
+      "date": "2026-12-18T09:50:41.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/borg.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
+      "title": "Sveriges grupp är klar",
+      "link": "https://8sidor.se/sport/2026/12/sveriges-grupp-ar-klar/",
+      "summary": "Det är klart vilka lag som Sverige ska spela mot i sommarens VM i fotboll för damer.",
+      "date": "2026-12-18T09:46:12.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/261205_vm.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T16:16:43.992Z"
+    },
+    {
       "title": "Många smällare i Sverige",
       "link": "https://8sidor.se/sverige/2026/12/manga-smallare-i-sverige/",
       "summary": "Smällare är förbjudna i Sverige sedan länge. Men många beställer smällare från andra länder.",
@@ -33,7 +163,7 @@
     {
       "title": "Miljoner till Ukraina",
       "link": "https://8sidor.se/sverige/2026/12/miljoner-till-ukraina/",
-      "summary": "Sveriges regering ger 715 miljoner till Ukraina. Pengarna ska hjälpa Ukraina att försvara sig i kriget.",
+      "summary": "Sveriges regering ger 715 miljoner kronor till Ukraina. Pengarna ska hjälpa Ukraina att försvara sig i kriget.",
       "date": "2026-12-18T08:55:19.000Z",
       "image": "https://8sidor.se/app/uploads/2026/12/ukraina-stod.jpg",
       "source": "8 Sidor",
@@ -1679,136 +1809,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-12-07T08:57:37.370Z"
-    },
-    {
-      "title": "Hästarna hjälpte Ava må bättre – nu läggs projektet ner",
-      "link": "https://www.sverigesradio.se/artikel/9352958",
-      "summary": "Ava Binnquist brukade vara hemma från skolan alla dagar. Men efter att ha varit med i projektet Väx med häst, har hon börjat gå till skolan igen. ”Man blir lugn av att vara med hästar. Hästar känner av väldigt mycket hur man mår”, säger Ava. Men nu ska projektet bakom Väx med häst läggas ner av Strängnäs kommun .",
-      "date": "2026-12-04T15:41:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/2b33f2b6-6941-41df-802e-6295c9c3e289.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-04T16:19:04.610Z"
-    },
-    {
-      "title": "Varningslarm kommer till allas mobiler",
-      "link": "https://www.sverigesradio.se/artikel/9356439",
-      "summary": "På måndag den 7 december klockan 15.00 kommer ett nytt varningslarm att testas i Sverige. Larmet kommer komma till allas smarta mobiltelefoner. Det behövs ingen speciell app för att larmet ska fungera. Mobilen kommer att låta och vibrera, även om mobilen är på tyst läge.",
-      "date": "2026-12-04T14:33:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/b5d58e17-0fc4-419e-a73c-e6fe9938d3e9.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-04T16:19:04.610Z"
-    },
-    {
-      "title": "Hästen Bella räddar Kärleksstigen",
-      "link": "https://www.sverigesradio.se/artikel/9356412",
-      "summary": "I Svärdsjö, Dalarna, får hästen Isabella, eller Bella som hon kallas, hjälpa till att ta bort träd som fallit i en storm.",
-      "date": "2026-12-04T14:07:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/60038a17-e7cc-47d6-b812-51c3a02cdc61.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-04T14:31:58.778Z"
-    },
-    {
-      "title": "Klartext avslöjar: Hon får ansvar för LSS och funktionshinderfrågor",
-      "link": "https://www.sverigesradio.se/artikel/9356389",
-      "summary": "Sverige har fått en ny regering. Statsminister Ulf Kristersson berättade under fredagen vad regeringen planerar att göra de kommande fyra åren. Han sa också att alla partierna i riksdagen behöver samarbeta nu. Även de partier som inte är med i regeringen. Han berättade vilka som blir ministrar.",
-      "date": "2026-12-04T13:51:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/a80b0fcb-03d7-4d7f-ab24-58572d6bc210.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-04T14:31:58.778Z"
-    },
-    {
-      "title": "Ulf Kristersson presenterade nya regeringens politik",
-      "link": "https://www.sverigesradio.se/artikel/9356054",
-      "summary": "Idag kom statsminister Ulf Kristersson med regeringsförklaringen och berättade vilken politik som hans nya regering vill ha.",
-      "date": "2026-12-04T12:44:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/a27a996f-717e-446e-95df-76cb62a6fdd5.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-04T14:31:58.778Z"
-    },
-    {
-      "title": "Duterte i domstol",
-      "link": "https://8sidor.se/varlden/2026/12/duterte-i-domstol/",
-      "summary": "Nu börjar en rättegång mot Filippinernas tidigare ledare. Han är misstänkt för brott mot mänskligheten.",
-      "date": "2026-12-04T12:41:23.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/Duterte.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T14:31:58.778Z"
-    },
-    {
-      "title": "De är överens om pengarna",
-      "link": "https://8sidor.se/politik/2026/12/de-ar-overens-om-pengarna/",
-      "summary": "Delar av regeringen och Sverigedemokraterna är överens om att rösta på samma plan för Sveriges pengar.",
-      "date": "2026-12-04T12:15:57.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/05/regeringen5.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T12:24:04.318Z"
-    },
-    {
-      "title": "Sveriges nya regering",
-      "link": "https://8sidor.se/politik/2026/12/de-ar-med-i-nya-regeringen/",
-      "summary": "På fredagen berättade statsminister Ulf Kristersson vilka som är med i hans nya regering.",
-      "date": "2026-12-04T12:07:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ny.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T12:24:04.318Z"
-    },
-    {
-      "title": "Ebba Busch blir ny utrikesminister",
-      "link": "https://www.sverigesradio.se/artikel/9356058",
-      "summary": "Det är nu klart vilka som blir ministrar i den nya regeringen. Centerledaren Elisabeth Thand Ringqvist blir näringsminister. Ebba Busch, ledare för Kristdemokraterna, blir utrikesminister.",
-      "date": "2026-12-04T11:07:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/b4b62619-e39a-4f7a-88cd-36b5d111640d.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "Pensionärer missar pengar",
-      "link": "https://8sidor.se/sverige/2026/12/pensionarer-missar-pengar/",
-      "summary": "Pensionärer kan få hjälp av staten att betala hyran. Men många missar att söka de extra pengarna.",
-      "date": "2026-12-04T10:30:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2023/05/230503_pengar.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 4 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-4-december-5/",
-      "summary": "",
-      "date": "2026-12-04T10:18:53.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "Nej till regeringens förslag",
-      "link": "https://8sidor.se/politik/2026/12/regeringen-kan-fa-svart/",
-      "summary": "Snart ska politikerna rösta om en plan för Sveriges pengar. Sverigedemokraterna säger nej till regeringens förslag.",
-      "date": "2026-12-04T10:09:30.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/sdlrMKBqRAVtSc-nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "Många som fått återvandringsbidraget är syrier",
-      "link": "https://www.sverigesradio.se/artikel/9356001",
-      "summary": "Många som söker och får det så kallade återvandringsbidraget är från Syrien. De väljer att åka tillbaka hem igen nu när det är säkrare i landet.",
-      "date": "2026-12-04T09:45:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/9b1bcad2-8f4c-4b24-a2a4-f1e7505fea7d.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
     }
   ]
 }
