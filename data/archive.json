@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "title": "Många smällare i Sverige",
+      "link": "https://8sidor.se/sverige/2026/12/manga-smallare-i-sverige/",
+      "summary": "Smällare är förbjudna i Sverige sedan länge. Men många beställer smällare från andra länder.",
+      "date": "2026-12-18T09:09:09.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/smallare.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Explosioner i sundet Hormuz",
+      "link": "https://8sidor.se/varlden/2026/12/explosioner-i-sundet-hormuz/",
+      "summary": "Fyra stora båtar har kört på minor i sundet Hormuz. Det har blivit explosioner, säger Irans militärer.",
+      "date": "2026-12-18T08:59:21.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/hormuz.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Tiktok ska betala böter",
+      "link": "https://8sidor.se/varlden/2026/12/tiktok-ska-betala-boter/",
+      "summary": "Företaget Tiktok ska betala böter till EU. De straffas för att appen gör det svårt för unga att sluta titta.",
+      "date": "2026-12-18T08:56:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2025/12/251212_appar2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Miljoner till Ukraina",
+      "link": "https://8sidor.se/sverige/2026/12/miljoner-till-ukraina/",
+      "summary": "Sveriges regering ger 715 miljoner till Ukraina. Pengarna ska hjälpa Ukraina att försvara sig i kriget.",
+      "date": "2026-12-18T08:55:19.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/ukraina-stod.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 18 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-18-december-5/",
+      "summary": "",
+      "date": "2026-12-18T08:42:06.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Hon får Diamantbollen",
+      "link": "https://8sidor.se/sport/2026/12/hon-far-diamantbollen/",
+      "summary": "Felicia Schröder är årets bästa svenska kvinna som spelar fotboll. Hon får Diamantbollen.",
+      "date": "2026-12-18T08:39:21.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/feliciaschroder1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Årets mest sålda böcker",
+      "link": "https://8sidor.se/kultur/2026/12/arets-mest-salda-bocker/",
+      "summary": "För tredje året i rad är böckerna av Ruth Kvarnström-Jones bland de mest sålda.",
+      "date": "2026-12-18T08:02:42.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Ruth-Kvarnstro%CC%88m-Jones.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
+      "title": "Fullt med paket inför jul",
+      "link": "https://8sidor.se/din-vardag/2026/12/fullt-med-paket-infor-jul/",
+      "summary": "Folk beställer allt fler paket. Nu är många butiker fulla av paket som ingen hämtat än.",
+      "date": "2026-12-18T08:02:36.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/paket-.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-18T09:40:52.907Z"
+    },
+    {
       "title": "Äldre får hjälp av många olika – nu ska antalet personal räknas",
       "link": "https://www.sverigesradio.se/artikel/9367339",
       "summary": "Äldre som bor på särskilt boende eller har hemtjänst får ofta hjälp av många olika personer under en vecka. Men att få hjälp av många olika personer kan kännas jobbigt för de äldre. Därför ska myndigheten Socialstyrelsen ta reda på hur många olika personal i äldreomsorgen som de äldre brukar träffa under två veckor.",
@@ -1729,56 +1809,6 @@
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
       "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "– Rättigheterna måste bli lag",
-      "link": "https://8sidor.se/politik/2026/12/rattigheterna-maste-bli-lag/",
-      "summary": "FNs rättigheter för personer med funktionsnedsättning måste bli lag i Sverige. Det vill Nicklas Mårtensson.",
-      "date": "2026-12-04T09:39:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/nicklasmartensson1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T11:14:56.093Z"
-    },
-    {
-      "title": "Rättegång om mord på kvinna",
-      "link": "https://8sidor.se/sverige/2026/12/rattegang-om-mord-pa-kvinna-3/",
-      "summary": "Förra året vid jul mördades en 25-årig kvinna i Rönninge. Snart börjar rättegången mot den misstänkta mördaren.",
-      "date": "2026-12-04T09:07:57.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ronninge.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T09:30:01.286Z"
-    },
-    {
-      "title": "Oväder kostar mycket pengar",
-      "link": "https://8sidor.se/varlden/2026/12/ovader-kostar-mycket-pengar/",
-      "summary": "Det var mycket torka, värme och översvämningar i Europa i somras. Ovädret kostar mycket pengar.",
-      "date": "2026-12-04T09:00:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/brand.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T09:30:01.286Z"
-    },
-    {
-      "title": "Ostkakan får särskilt skydd",
-      "link": "https://8sidor.se/din-vardag/2026/12/ostkakan-far-sarskilt-skydd/",
-      "summary": "Ostkakan från Hälsingland får särskilt skydd av EU. Kakan görs av färsk mjölk från kor.",
-      "date": "2026-12-04T08:23:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ostkaka.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T09:30:01.286Z"
-    },
-    {
-      "title": "De tävlar i finalen i Idol",
-      "link": "https://8sidor.se/kultur/2026/12/de-tavlar-i-finalen-i-idol-3/",
-      "summary": "På lördag är det final i programmet Idol . Darya Turial, Bligh Walter och Saga Uvemark tävlar.",
-      "date": "2026-12-04T08:22:35.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/idol.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-04T09:30:01.286Z"
     }
   ]
 }

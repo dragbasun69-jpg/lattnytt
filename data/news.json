@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:28:22.453Z",
+  "updated": "2026-12-18T09:40:52.910Z",
   "sources": [
     {
       "id": "8sidor",
@@ -22,6 +22,94 @@
   ],
   "items": [
     {
+      "title": "Många smällare i Sverige",
+      "link": "https://8sidor.se/sverige/2026/12/manga-smallare-i-sverige/",
+      "summary": "Smällare är förbjudna i Sverige sedan länge. Men många beställer smällare från andra länder.",
+      "date": "2026-12-18T09:09:09.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/smallare.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-0"
+    },
+    {
+      "title": "Explosioner i sundet Hormuz",
+      "link": "https://8sidor.se/varlden/2026/12/explosioner-i-sundet-hormuz/",
+      "summary": "Fyra stora båtar har kört på minor i sundet Hormuz. Det har blivit explosioner, säger Irans militärer.",
+      "date": "2026-12-18T08:59:21.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/hormuz.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-1"
+    },
+    {
+      "title": "Tiktok ska betala böter",
+      "link": "https://8sidor.se/varlden/2026/12/tiktok-ska-betala-boter/",
+      "summary": "Företaget Tiktok ska betala böter till EU. De straffas för att appen gör det svårt för unga att sluta titta.",
+      "date": "2026-12-18T08:56:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2025/12/251212_appar2.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-2"
+    },
+    {
+      "title": "Miljoner till Ukraina",
+      "link": "https://8sidor.se/sverige/2026/12/miljoner-till-ukraina/",
+      "summary": "Sveriges regering ger 715 miljoner till Ukraina. Pengarna ska hjälpa Ukraina att försvara sig i kriget.",
+      "date": "2026-12-18T08:55:19.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/ukraina-stod.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-3"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 18 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-18-december-5/",
+      "summary": "",
+      "date": "2026-12-18T08:42:06.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-4"
+    },
+    {
+      "title": "Hon får Diamantbollen",
+      "link": "https://8sidor.se/sport/2026/12/hon-far-diamantbollen/",
+      "summary": "Felicia Schröder är årets bästa svenska kvinna som spelar fotboll. Hon får Diamantbollen.",
+      "date": "2026-12-18T08:39:21.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/feliciaschroder1.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-5"
+    },
+    {
+      "title": "Årets mest sålda böcker",
+      "link": "https://8sidor.se/kultur/2026/12/arets-mest-salda-bocker/",
+      "summary": "För tredje året i rad är böckerna av Ruth Kvarnström-Jones bland de mest sålda.",
+      "date": "2026-12-18T08:02:42.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/Ruth-Kvarnstro%CC%88m-Jones.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-6"
+    },
+    {
+      "title": "Fullt med paket inför jul",
+      "link": "https://8sidor.se/din-vardag/2026/12/fullt-med-paket-infor-jul/",
+      "summary": "Folk beställer allt fler paket. Nu är många butiker fulla av paket som ingen hämtat än.",
+      "date": "2026-12-18T08:02:36.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/paket-.jpg",
+      "sourceId": "8sidor",
+      "source": "8 Sidor",
+      "color": "#d62828",
+      "id": "8sidor-7"
+    },
+    {
       "title": "Äldre får hjälp av många olika – nu ska antalet personal räknas",
       "link": "https://www.sverigesradio.se/artikel/9367339",
       "summary": "Äldre som bor på särskilt boende eller har hemtjänst får ofta hjälp av många olika personer under en vecka. Men att få hjälp av många olika personer kan kännas jobbigt för de äldre. Därför ska myndigheten Socialstyrelsen ta reda på hur många olika personal i äldreomsorgen som de äldre brukar träffa under två veckor.",
@@ -30,7 +118,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-0"
+      "id": "klartext-8"
     },
     {
       "title": "FN ska välja ny ledare – kommer inte överens",
@@ -41,7 +129,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-1"
+      "id": "klartext-9"
     },
     {
       "title": "Dyrt för kommuner när rätt stöd uteblir",
@@ -52,7 +140,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-2"
+      "id": "klartext-10"
     },
     {
       "title": "Par blev rånade och knivhuggna i sitt hem",
@@ -63,7 +151,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-3"
+      "id": "radiosweden-11"
     },
     {
       "title": "Par rånade i hemmet",
@@ -74,7 +162,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-4"
+      "id": "8sidor-12"
     },
     {
       "title": "Robert byggde Kiruna kyrka som pepparkakshus",
@@ -85,7 +173,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-5"
+      "id": "radiosweden-13"
     },
     {
       "title": "Lärare dömd för tejpade munnar",
@@ -96,7 +184,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-6"
+      "id": "8sidor-14"
     },
     {
       "title": "Mycket svårare att få jobb inom data och IT",
@@ -107,7 +195,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-7"
+      "id": "radiosweden-15"
     },
     {
       "title": "Anders och Mattias skickar hjälp till Ukraina inför julen",
@@ -118,7 +206,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-8"
+      "id": "radiosweden-16"
     },
     {
       "title": "Fler får presenter",
@@ -129,7 +217,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-9"
+      "id": "8sidor-17"
     },
     {
       "title": "Företag protesterar mot dyr el",
@@ -140,7 +228,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-10"
+      "id": "8sidor-18"
     },
     {
       "title": "Svensk kritik mot länder i EU",
@@ -151,7 +239,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-11"
+      "id": "8sidor-19"
     },
     {
       "title": "Fler döda i mässling i USA",
@@ -162,7 +250,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-12"
+      "id": "8sidor-20"
     },
     {
       "title": "Många smittade till sjukhus",
@@ -173,7 +261,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-13"
+      "id": "8sidor-21"
     },
     {
       "title": "Häcken ute ur Champions League",
@@ -184,7 +272,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-14"
+      "id": "8sidor-22"
     },
     {
       "title": "Så ska hennes parti rösta",
@@ -195,7 +283,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-15"
+      "id": "8sidor-23"
     },
     {
       "title": "Gyökeres får Guldbollen",
@@ -206,7 +294,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-16"
+      "id": "8sidor-24"
     },
     {
       "title": "Israel dödade FN-soldater",
@@ -217,7 +305,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-17"
+      "id": "8sidor-25"
     },
     {
       "title": "Finlands president: Världens länder måste göra AI säkert tillsammans",
@@ -228,7 +316,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-18"
+      "id": "klartext-26"
     },
     {
       "title": "Socialministern lovar kämpa för mer pengar till personlig assistans",
@@ -239,7 +327,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-19"
+      "id": "klartext-27"
     },
     {
       "title": "Fan i Kina: ”Jag lär mig nya ord”",
@@ -250,7 +338,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-20"
+      "id": "radiosweden-28"
     },
     {
       "title": "Frälsningsarmén hjälpte Thomas med julmaten: ”Betyder väldigt mycket”",
@@ -261,7 +349,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-21"
+      "id": "radiosweden-29"
     },
     {
       "title": "Daniel från Brasilien: ”Lätt svenska är ett fantastiskt verktyg”",
@@ -272,7 +360,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-22"
+      "id": "radiosweden-30"
     },
     {
       "title": "Eric från Schweiz: ”Genom att lyssna lär jag mig mer”",
@@ -283,7 +371,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-23"
+      "id": "radiosweden-31"
     },
     {
       "title": "Yin från Kina: ”Jag minns en nyhet om prinsesstårta”",
@@ -294,7 +382,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-24"
+      "id": "radiosweden-32"
     },
     {
       "title": "Vikas från Indien: ”Hjälpt mig mycket att knyta an till Sverige”",
@@ -305,7 +393,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-25"
+      "id": "radiosweden-33"
     },
     {
       "title": "2026 – Vi firade tio år med våra lyssnare",
@@ -316,7 +404,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-26"
+      "id": "radiosweden-34"
     },
     {
       "title": "Så minskar du risken för brand under vintern",
@@ -327,7 +415,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-27"
+      "id": "radiosweden-35"
     },
     {
       "title": "Arbetsförmedlingen: Fler kommer att få jobb",
@@ -338,7 +426,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-28"
+      "id": "radiosweden-36"
     },
     {
       "title": "Personuppgifter har läckt från stora företag",
@@ -349,7 +437,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-29"
+      "id": "radiosweden-37"
     },
     {
       "title": "Nyheter på lätt svenska den 16 december",
@@ -360,7 +448,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-30"
+      "id": "8sidor-38"
     },
     {
       "title": "Ledare pratade om AI",
@@ -371,7 +459,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-31"
+      "id": "8sidor-39"
     },
     {
       "title": "Attacker på internet ökar",
@@ -382,7 +470,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-32"
+      "id": "8sidor-40"
     },
     {
       "title": "Flera döda i Kiev",
@@ -393,7 +481,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-33"
+      "id": "8sidor-41"
     },
     {
       "title": "Ingen medalj till Sverige",
@@ -404,7 +492,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-34"
+      "id": "8sidor-42"
     },
     {
       "title": "Poliserna undersöker terrorism",
@@ -415,7 +503,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-35"
+      "id": "8sidor-43"
     },
     {
       "title": "Varning för halka",
@@ -426,7 +514,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-36"
+      "id": "8sidor-44"
     },
     {
       "title": "Tips för att spara el",
@@ -437,7 +525,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-37"
+      "id": "8sidor-45"
     },
     {
       "title": "Nu kommer kräksjukan",
@@ -448,7 +536,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-38"
+      "id": "8sidor-46"
     },
     {
       "title": "Polisens julkort varnar äldre för bedragare",
@@ -459,7 +547,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-39"
+      "id": "klartext-47"
     },
     {
       "title": "Tre virus sprids samtidigt – så skyddar du dig",
@@ -470,7 +558,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-40"
+      "id": "radiosweden-48"
     },
     {
       "title": "Putin fick kritik av EU:s ledare",
@@ -481,7 +569,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-41"
+      "id": "klartext-49"
     },
     {
       "title": "Linda lär pappor att fläta hår",
@@ -492,7 +580,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-42"
+      "id": "radiosweden-50"
     },
     {
       "title": "Gunvor får besök av hästen Harry Potter på äldreboendet",
@@ -503,7 +591,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-43"
+      "id": "klartext-51"
     },
     {
       "title": "Nya migrationsministern: Sverige ska fortsätta ta emot få asylsökande",
@@ -514,7 +602,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-44"
+      "id": "radiosweden-52"
     },
     {
       "title": "Sociala medier tar bort annonser om brott från kriminella gäng",
@@ -525,7 +613,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-45"
+      "id": "radiosweden-53"
     },
     {
       "title": "Företag för el tjänar bra",
@@ -536,7 +624,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-46"
+      "id": "8sidor-54"
     },
     {
       "title": "Nyheter på lätt svenska den 15 december",
@@ -547,7 +635,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-47"
+      "id": "8sidor-55"
     },
     {
       "title": "Billigare mat i jul",
@@ -558,7 +646,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-48"
+      "id": "8sidor-56"
     },
     {
       "title": "Partiet mindre populärt",
@@ -569,7 +657,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-49"
+      "id": "8sidor-57"
     },
     {
       "title": "EU stoppar Ryssland i VM",
@@ -580,7 +668,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-50"
+      "id": "8sidor-58"
     },
     {
       "title": "Putin fick kritik",
@@ -591,7 +679,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-51"
+      "id": "8sidor-59"
     },
     {
       "title": "Kris för Volvo",
@@ -602,7 +690,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-52"
+      "id": "8sidor-60"
     },
     {
       "title": "Hon firar jul i film",
@@ -613,7 +701,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-53"
+      "id": "8sidor-61"
     },
     {
       "title": "Hon vill förbjuda slöja i skolan",
@@ -624,7 +712,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-54"
+      "id": "8sidor-62"
     },
     {
       "title": "Putin säger ja till sex dagars vapenvila",
@@ -635,7 +723,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-55"
+      "id": "klartext-63"
     },
     {
       "title": "Läraren Sofie använder AI för att hjälpa elever med adhd",
@@ -646,7 +734,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-56"
+      "id": "klartext-64"
     },
     {
       "title": "Explosioner på fabrik i Serbien – över 1700 skadade",
@@ -657,7 +745,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-57"
+      "id": "klartext-65"
     },
     {
       "title": "Folk köper mer ved på grund av höga elpriser",
@@ -668,7 +756,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-58"
+      "id": "radiosweden-66"
     },
     {
       "title": "Efter pensionen hittade Birgitta sitt drömjobb",
@@ -679,7 +767,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-59"
+      "id": "radiosweden-67"
     },
     {
       "title": "Kyrka är årets hus",
@@ -690,7 +778,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-60"
+      "id": "8sidor-68"
     },
     {
       "title": "Kritiker varnar: Barn kan förlora medborgarskap om föräldrar gjort fel",
@@ -701,7 +789,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-61"
+      "id": "radiosweden-69"
     },
     {
       "title": "Talmannens fru är död",
@@ -712,7 +800,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-62"
+      "id": "8sidor-70"
     },
     {
       "title": "Därför är priset på el olika",
@@ -723,7 +811,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-63"
+      "id": "8sidor-71"
     },
     {
       "title": "19 barn omhändertagna efter skoldådet i Fagersta",
@@ -734,7 +822,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-64"
+      "id": "radiosweden-72"
     },
     {
       "title": "Politiker pratar om elen",
@@ -745,7 +833,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-65"
+      "id": "8sidor-73"
     },
     {
       "title": "Apan Punch är död",
@@ -756,7 +844,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-66"
+      "id": "8sidor-74"
     },
     {
       "title": "Nyheter på lätt svenska den 14 december",
@@ -767,7 +855,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-67"
+      "id": "8sidor-75"
     },
     {
       "title": "Flera döda efter explosion",
@@ -778,7 +866,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-68"
+      "id": "8sidor-76"
     },
     {
       "title": "Jordbävning i Kina",
@@ -789,7 +877,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-69"
+      "id": "8sidor-77"
     },
     {
       "title": "Larsson populär på Tiktok",
@@ -800,7 +888,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-70"
+      "id": "8sidor-78"
     },
     {
       "title": "Hunden Ada hittade droger",
@@ -811,7 +899,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-71"
+      "id": "8sidor-79"
     },
     {
       "title": "Tufft när elen kostar mycket pengar",
@@ -822,7 +910,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-72"
+      "id": "klartext-80"
     },
     {
       "title": "Sture Bergwall död",
@@ -833,7 +921,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-73"
+      "id": "8sidor-81"
     },
     {
       "title": "Ida klagade – nu blir ledsagning gratis i Strömsund",
@@ -844,7 +932,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-74"
+      "id": "klartext-82"
     },
     {
       "title": "Israel har fått en ny premiärminister",
@@ -855,7 +943,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-75"
+      "id": "klartext-83"
     },
     {
       "title": "5-årige Svante hittade 400 år gammalt mynt",
@@ -866,7 +954,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-76"
+      "id": "radiosweden-84"
     },
     {
       "title": "Många ger gärna begagnade julklappar",
@@ -877,7 +965,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-77"
+      "id": "radiosweden-85"
     },
     {
       "title": "Unga vill bli av med diagnoserna ADHD och autism",
@@ -888,7 +976,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-78"
+      "id": "radiosweden-86"
     },
     {
       "title": "Ljus för pojken i Jordbro",
@@ -899,7 +987,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-79"
+      "id": "8sidor-87"
     },
     {
       "title": "Viktiga ord försvinner i vården",
@@ -910,7 +998,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-80"
+      "id": "8sidor-88"
     },
     {
       "title": "Se bilderna från Nobels fest",
@@ -921,7 +1009,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-81"
+      "id": "8sidor-89"
     },
     {
       "title": "Nyheter på lätt svenska den 11 december",
@@ -932,7 +1020,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-82"
+      "id": "8sidor-90"
     },
     {
       "title": "Barn tvingas åka utomlands för att giftas bort under jullovet",
@@ -943,7 +1031,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-83"
+      "id": "radiosweden-91"
     },
     {
       "title": "Färre brott där människor dödas",
@@ -954,7 +1042,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-84"
+      "id": "8sidor-92"
     },
     {
       "title": "Spelet vann flest priser",
@@ -965,7 +1053,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-85"
+      "id": "8sidor-93"
     },
     {
       "title": "Han är ny ledare i Israel",
@@ -976,7 +1064,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-86"
+      "id": "8sidor-94"
     },
     {
       "title": "Så gör du saftiga lussebullar",
@@ -987,7 +1075,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-87"
+      "id": "8sidor-95"
     },
     {
       "title": "Hon är årets lucia i tv",
@@ -998,7 +1086,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-88"
+      "id": "8sidor-96"
     },
     {
       "title": "Näslund vann första tävlingen",
@@ -1009,7 +1097,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-89"
+      "id": "8sidor-97"
     },
     {
       "title": "Över 1 000 klagomål till regeringen om elpriserna",
@@ -1020,7 +1108,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-90"
+      "id": "radiosweden-98"
     },
     {
       "title": "Nobelpristagaren Anne Carson mötte skolelever i Rinkeby",
@@ -1031,7 +1119,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-91"
+      "id": "klartext-99"
     },
     {
       "title": "Stora problem i Nepal",
@@ -1042,7 +1130,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-92"
+      "id": "8sidor-100"
     },
     {
       "title": "Organisation vill ha mer pengar till funktionsrätt",
@@ -1053,7 +1141,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-93"
+      "id": "klartext-101"
     },
     {
       "title": "Flera olyckor på vägarna",
@@ -1064,7 +1152,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-94"
+      "id": "8sidor-102"
     },
     {
       "title": "Elever mötte Nobelpristagaren Anne Carson",
@@ -1075,7 +1163,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-95"
+      "id": "radiosweden-103"
     },
     {
       "title": "Kommunen lyssnade – nu kan Stefan komma in i värmen",
@@ -1086,7 +1174,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-96"
+      "id": "klartext-104"
     },
     {
       "title": "Bygge stoppas när arbetare blir sjuka",
@@ -1097,7 +1185,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-97"
+      "id": "radiosweden-105"
     },
     {
       "title": "Färre åker fast utan biljett efter lägre priser",
@@ -1108,7 +1196,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-98"
+      "id": "radiosweden-106"
     },
     {
       "title": "Attacker i Colombia",
@@ -1119,7 +1207,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-99"
+      "id": "8sidor-107"
     },
     {
       "title": "Tonåring gripen för skjutning",
@@ -1130,7 +1218,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-100"
+      "id": "8sidor-108"
     },
     {
       "title": "Ja till en plan för pengarna",
@@ -1141,7 +1229,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-101"
+      "id": "8sidor-109"
     },
     {
       "title": "I dag är det Nobels fest",
@@ -1152,7 +1240,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-102"
+      "id": "8sidor-110"
     },
     {
       "title": "Arbetare sjuka igen",
@@ -1163,7 +1251,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-103"
+      "id": "8sidor-111"
     },
     {
       "title": "Nyheter på lätt svenska den 10 december",
@@ -1174,7 +1262,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-104"
+      "id": "8sidor-112"
     },
     {
       "title": "Han läser dikten på nyår",
@@ -1185,7 +1273,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-105"
+      "id": "8sidor-113"
     },
     {
       "title": "Regeringen fick igenom budgeten med stöd av SD",
@@ -1196,7 +1284,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-106"
+      "id": "radiosweden-114"
     },
     {
       "title": "Varje vinter flyttar Stefan till skidbacken",
@@ -1207,7 +1295,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-107"
+      "id": "radiosweden-115"
     },
     {
       "title": "Imago läggs ner – konstnärer mister en plats att synas",
@@ -1218,7 +1306,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-108"
+      "id": "klartext-116"
     },
     {
       "title": "Motomoto är färgglad för att synas i snön",
@@ -1229,7 +1317,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-109"
+      "id": "klartext-117"
     },
     {
       "title": "Druid kom inte tillbaka",
@@ -1240,7 +1328,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-110"
+      "id": "8sidor-118"
     },
     {
       "title": "Dikter ändrar hur jag tänker",
@@ -1251,7 +1339,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-111"
+      "id": "8sidor-119"
     },
     {
       "title": "Caisa är orolig för elpriserna i december",
@@ -1262,7 +1350,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-112"
+      "id": "radiosweden-120"
     },
     {
       "title": "Carson i Rinkeby",
@@ -1273,7 +1361,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-113"
+      "id": "8sidor-121"
     },
     {
       "title": "Lättare för iranier att få asyl i Sverige",
@@ -1284,7 +1372,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-114"
+      "id": "radiosweden-122"
     },
     {
       "title": "Mycket snö i Stockholm",
@@ -1295,7 +1383,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-115"
+      "id": "8sidor-123"
     },
     {
       "title": "Många i Syrien firar",
@@ -1306,7 +1394,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-116"
+      "id": "8sidor-124"
     },
     {
       "title": "Kakan som gör dig snäll",
@@ -1317,7 +1405,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-117"
+      "id": "8sidor-125"
     },
     {
       "title": "Nyheter på lätt svenska den 9 december",
@@ -1328,7 +1416,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-118"
+      "id": "8sidor-126"
     },
     {
       "title": "Riksdagen röstar om pengarna",
@@ -1339,7 +1427,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-119"
+      "id": "8sidor-127"
     },
     {
       "title": "Här finns jobben",
@@ -1350,7 +1438,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-120"
+      "id": "8sidor-128"
     },
     {
       "title": "Parti får makt i Tyskland",
@@ -1361,7 +1449,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-121"
+      "id": "8sidor-129"
     },
     {
       "title": "– Fler ska få assistans",
@@ -1372,7 +1460,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-122"
+      "id": "8sidor-130"
     },
     {
       "title": "Damerna vidare i handboll",
@@ -1383,7 +1471,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-123"
+      "id": "8sidor-131"
     },
     {
       "title": "Attack mot hus i Saudiarabien",
@@ -1394,7 +1482,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-124"
+      "id": "8sidor-132"
     },
     {
       "title": "Ingen Järvavecka nästa år",
@@ -1405,7 +1493,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-125"
+      "id": "8sidor-133"
     },
     {
       "title": "Ola älskar livet utan smart telefon",
@@ -1416,7 +1504,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-126"
+      "id": "radiosweden-134"
     },
     {
       "title": "Ny lag gör det krångligt för gode män",
@@ -1427,7 +1515,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-127"
+      "id": "klartext-135"
     },
     {
       "title": "Hanna färgar sin vita katt för att han ska synas",
@@ -1438,7 +1526,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-128"
+      "id": "radiosweden-136"
     },
     {
       "title": "Elsa blir lucia i SVT – så fick hon jobbet",
@@ -1449,7 +1537,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-129"
+      "id": "klartext-137"
     },
     {
       "title": "Kvartsfinal för Sveriges herrar",
@@ -1460,7 +1548,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-130"
+      "id": "8sidor-138"
     },
     {
       "title": "Personer med IF utnyttjas – Emma har knep för att skydda sig",
@@ -1471,7 +1559,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-131"
+      "id": "klartext-139"
     },
     {
       "title": "Guide från WWF: Svensk hummer är ett bra val",
@@ -1482,7 +1570,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-132"
+      "id": "radiosweden-140"
     },
     {
       "title": "Få unga är med och bestämmer i kommunerna",
@@ -1493,7 +1581,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-133"
+      "id": "radiosweden-141"
     },
     {
       "title": "Sveriges regering",
@@ -1504,7 +1592,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-134"
+      "id": "8sidor-142"
     },
     {
       "title": "Varmaste november hittills",
@@ -1515,7 +1603,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-135"
+      "id": "8sidor-143"
     },
     {
       "title": "Nyheter på lätt svenska den 8 december",
@@ -1526,7 +1614,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-136"
+      "id": "8sidor-144"
     },
     {
       "title": "Larm kom en minut för sent",
@@ -1537,7 +1625,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-137"
+      "id": "8sidor-145"
     },
     {
       "title": "Man släppt för gamla mord",
@@ -1548,7 +1636,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-138"
+      "id": "8sidor-146"
     },
     {
       "title": "Busch fick ut mannen själv",
@@ -1559,7 +1647,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-139"
+      "id": "8sidor-147"
     },
     {
       "title": "Drottning Kristina 400 år",
@@ -1570,7 +1658,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-140"
+      "id": "8sidor-148"
     },
     {
       "title": "Man misstänks för brott hemma hos Ebba Busch",
@@ -1581,7 +1669,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-141"
+      "id": "klartext-149"
     },
     {
       "title": "Sveriges nya varningssystem testades i hela landet",
@@ -1592,7 +1680,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-142"
+      "id": "radiosweden-150"
     },
     {
       "title": "Rekordmånga samlade in pengar till Musikhjälpen",
@@ -1603,7 +1691,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-143"
+      "id": "radiosweden-151"
     },
     {
       "title": "Nobelpriset lyser upp Stockholm",
@@ -1614,7 +1702,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-144"
+      "id": "8sidor-152"
     },
     {
       "title": "Yvonne Lombard är död",
@@ -1625,7 +1713,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-145"
+      "id": "8sidor-153"
     },
     {
       "title": "Varbergsband samlade in mycket pengar till Musikhjälpen",
@@ -1636,7 +1724,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-146"
+      "id": "klartext-154"
     },
     {
       "title": "Texas lever med ovanligt syndrom – kan äta ihjäl sig",
@@ -1647,7 +1735,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-147"
+      "id": "klartext-155"
     },
     {
       "title": "Protester mot AI",
@@ -1658,7 +1746,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-148"
+      "id": "8sidor-156"
     },
     {
       "title": "Centerpartist lämnar viktiga uppdrag – vill inte samarbeta med Sverigedemokraterna",
@@ -1669,7 +1757,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-149"
+      "id": "radiosweden-157"
     },
     {
       "title": "Sverige klart för VM i fotboll",
@@ -1680,7 +1768,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-150"
+      "id": "8sidor-158"
     },
     {
       "title": "Tonårspojke sköts till döds i Jordbro",
@@ -1691,7 +1779,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-151"
+      "id": "radiosweden-159"
     },
     {
       "title": "Israel kan få ny regering",
@@ -1702,7 +1790,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-152"
+      "id": "8sidor-160"
     },
     {
       "title": "Nyheter på lätt svenska den 7 december",
@@ -1713,7 +1801,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-153"
+      "id": "8sidor-161"
     },
     {
       "title": "Han protesterar mot sitt parti",
@@ -1724,7 +1812,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-154"
+      "id": "8sidor-162"
     },
     {
       "title": "Darya vann Idol",
@@ -1735,7 +1823,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-155"
+      "id": "8sidor-163"
     },
     {
       "title": "De samlade in 71 miljoner",
@@ -1746,7 +1834,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-156"
+      "id": "8sidor-164"
     },
     {
       "title": "Misstänkt inbrott hos Busch",
@@ -1757,7 +1845,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-157"
+      "id": "8sidor-165"
     },
     {
       "title": "Pojke sköts ihjäl",
@@ -1768,7 +1856,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-158"
+      "id": "8sidor-166"
     },
     {
       "title": "Larmet testas i mobilen",
@@ -1779,7 +1867,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-159"
+      "id": "8sidor-167"
     },
     {
       "title": "Hästarna hjälpte Ava må bättre – nu läggs projektet ner",
@@ -1790,7 +1878,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-160"
+      "id": "klartext-168"
     },
     {
       "title": "Varningslarm kommer till allas mobiler",
@@ -1801,7 +1889,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-161"
+      "id": "klartext-169"
     },
     {
       "title": "Hästen Bella räddar Kärleksstigen",
@@ -1812,7 +1900,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-162"
+      "id": "radiosweden-170"
     },
     {
       "title": "Klartext avslöjar: Hon får ansvar för LSS och funktionshinderfrågor",
@@ -1823,7 +1911,7 @@
       "sourceId": "klartext",
       "source": "Klartext",
       "color": "#2a9d8f",
-      "id": "klartext-163"
+      "id": "klartext-171"
     },
     {
       "title": "Ulf Kristersson presenterade nya regeringens politik",
@@ -1834,7 +1922,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-164"
+      "id": "radiosweden-172"
     },
     {
       "title": "Duterte i domstol",
@@ -1845,7 +1933,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-165"
+      "id": "8sidor-173"
     },
     {
       "title": "De är överens om pengarna",
@@ -1856,7 +1944,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-166"
+      "id": "8sidor-174"
     },
     {
       "title": "Sveriges nya regering",
@@ -1867,7 +1955,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-167"
+      "id": "8sidor-175"
     },
     {
       "title": "Ebba Busch blir ny utrikesminister",
@@ -1878,7 +1966,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-168"
+      "id": "radiosweden-176"
     },
     {
       "title": "Pensionärer missar pengar",
@@ -1889,7 +1977,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-169"
+      "id": "8sidor-177"
     },
     {
       "title": "Nyheter på lätt svenska den 4 december",
@@ -1900,7 +1988,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-170"
+      "id": "8sidor-178"
     },
     {
       "title": "Nej till regeringens förslag",
@@ -1911,7 +1999,7 @@
       "sourceId": "8sidor",
       "source": "8 Sidor",
       "color": "#d62828",
-      "id": "8sidor-171"
+      "id": "8sidor-179"
     },
     {
       "title": "Många som fått återvandringsbidraget är syrier",
@@ -1922,62 +2010,7 @@
       "sourceId": "radiosweden",
       "source": "Radio Sweden på lätt svenska",
       "color": "#1d4e89",
-      "id": "radiosweden-172"
-    },
-    {
-      "title": "– Rättigheterna måste bli lag",
-      "link": "https://8sidor.se/politik/2026/12/rattigheterna-maste-bli-lag/",
-      "summary": "FNs rättigheter för personer med funktionsnedsättning måste bli lag i Sverige. Det vill Nicklas Mårtensson.",
-      "date": "2026-12-04T09:39:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/nicklasmartensson1.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-173"
-    },
-    {
-      "title": "Rättegång om mord på kvinna",
-      "link": "https://8sidor.se/sverige/2026/12/rattegang-om-mord-pa-kvinna-3/",
-      "summary": "Förra året vid jul mördades en 25-årig kvinna i Rönninge. Snart börjar rättegången mot den misstänkta mördaren.",
-      "date": "2026-12-04T09:07:57.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ronninge.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-174"
-    },
-    {
-      "title": "Oväder kostar mycket pengar",
-      "link": "https://8sidor.se/varlden/2026/12/ovader-kostar-mycket-pengar/",
-      "summary": "Det var mycket torka, värme och översvämningar i Europa i somras. Ovädret kostar mycket pengar.",
-      "date": "2026-12-04T09:00:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/brand.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-175"
-    },
-    {
-      "title": "Ostkakan får särskilt skydd",
-      "link": "https://8sidor.se/din-vardag/2026/12/ostkakan-far-sarskilt-skydd/",
-      "summary": "Ostkakan från Hälsingland får särskilt skydd av EU. Kakan görs av färsk mjölk från kor.",
-      "date": "2026-12-04T08:23:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ostkaka.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-176"
-    },
-    {
-      "title": "De tävlar i finalen i Idol",
-      "link": "https://8sidor.se/kultur/2026/12/de-tavlar-i-finalen-i-idol-3/",
-      "summary": "På lördag är det final i programmet Idol . Darya Turial, Bligh Walter och Saga Uvemark tävlar.",
-      "date": "2026-12-04T08:22:35.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/idol.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-177"
+      "id": "radiosweden-180"
     }
   ]
 }
