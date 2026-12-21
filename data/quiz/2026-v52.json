@@ -1,0 +1,221 @@
+{
+  "id": "2026-v52",
+  "year": 2026,
+  "week": 52,
+  "title": "Nyhetsquiz vecka 52",
+  "period": "14–18 december 2026",
+  "siteUrl": "https://dragbasun69-jpg.github.io/lattnytt/",
+  "created": "2026-12-21T05:12:26.806Z",
+  "model": "manuellt",
+  "teacherIntro": "Veckans quiz bygger på sex nyheter på lätt svenska från 14–18 december 2026. Nyheterna handlar om böter för Tiktok, valet av ny ledare för FN, resor under julen, polisens julkort till äldre, årets tjänstehund och Diamantbollen i fotboll. Alla flervalsfrågor går att besvara med hjälp av rubrik och ingress på sajten.",
+  "lessonTips": [
+    "Låt eleverna arbeta i par och leta upp nyheterna på sajten innan de svarar på flervalsfrågorna.",
+    "Gå igenom ordfrågorna gemensamt och låt eleverna skriva egna meningar med orden.",
+    "Låt varje grupp välja en diskussionsfråga och sedan berätta för klassen vad de kom fram till.",
+    "Avsluta med att låta eleverna rösta om vilken nyhet som var viktigast och motivera sitt val."
+  ],
+  "news": [
+    {
+      "n": 1,
+      "title": "Tiktok ska betala böter till EU",
+      "studentSummary": "Företaget Tiktok ska betala böter till EU. Orsaken är att appen gör det svårt för unga att sluta titta.",
+      "teacherBackground": "EU har en lag om digitala tjänster som ofta kallas DSA. Den ställer extra hårda krav på mycket stora plattformar, bland annat att de ska minska risker för användarna och skydda barn och unga. Funktioner som ofta diskuteras är oändligt flöde, automatisk uppspelning och notiser. Kontrollera gärna i aktuella nyheter hur stora böterna är och om företaget överklagar.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/varlden/2026/12/tiktok-ska-betala-boter/",
+      "originalTitle": "Tiktok ska betala böter"
+    },
+    {
+      "n": 2,
+      "title": "FN har svårt att välja en ny ledare",
+      "studentSummary": "FN:s ledare slutar den sista december och FN ska välja en ny. Länderna i säkerhetsrådet har röstat elva gånger men har inte kommit överens.",
+      "teacherBackground": "FN:s högsta ledare kallas generalsekreterare. Säkerhetsrådet föreslår en person och sedan utser generalförsamlingen, där alla medlemsländer är med, generalsekreteraren. Säkerhetsrådet har 15 medlemmar. Fem av dem är permanenta och har vetorätt: USA, Kina, Ryssland, Storbritannien och Frankrike. Läget kan ändras snabbt, så kontrollera om något har hänt sedan nyheten skrevs.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9367291",
+      "originalTitle": "FN ska välja ny ledare – kommer inte överens"
+    },
+    {
+      "n": 3,
+      "title": "Många reser under julen",
+      "studentSummary": "Många i Sverige reser under jul och nyår för att träffa släkt och vänner. Trafikverket tror att resorna blir ganska utspridda i år. Myndigheten tipsar om att välja de stora vägarna.",
+      "teacherBackground": "Trafikverket är den myndighet som ansvarar för statliga vägar och järnvägar i Sverige. På vintern kan snö, halka och mörker göra det svårare att köra. Större vägar prioriteras ofta när det gäller snöröjning och halkbekämpning. Aktuell trafikinformation finns på Trafikverkets webbplats.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9367921",
+      "originalTitle": "Trafikverket: Välj de stora vägarna under julen"
+    },
+    {
+      "n": 4,
+      "title": "Polisen skickar julkort till äldre",
+      "studentSummary": "Flera tusen äldre i Västra Götalands och Hallands län får julkort från polisen. Korten ska informera om hur man undviker att bli lurad. Men det är inte bara äldre i de länen som blir lurade.",
+      "teacherBackground": "Vid bedrägerier låtsas brottslingen ofta vara någon annan, till exempel en bankanställd, en polis eller en släkting. Vanliga råd är att aldrig lämna ut koder, att inte logga in med BankID när någon annan ber om det och att lägga på luren om något känns fel. Bedrägerier kan drabba människor i alla åldrar. Polisen har mer information på sin webbplats.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9365428",
+      "originalTitle": "Polisens julkort varnar äldre för bedragare"
+    },
+    {
+      "n": 5,
+      "title": "Scott är årets tjänstehund",
+      "studentSummary": "Hunden Scott är årets tjänstehund. Han hjälper barn att komma tillbaka till skolan. I januari får han pris i Göteborg: rosett, diplom och mat.",
+      "teacherBackground": "Tjänstehundar är hundar som är tränade för ett arbete, till exempel hos polisen, i tullen eller som stöd för människor. I skolan kan en hund bidra till att elever känner sig lugnare och tryggare. Skolan behöver samtidigt ta hänsyn till allergier och till elever som är rädda för hundar.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9368411",
+      "originalTitle": "Årets tjänstehund Scott hjälper barn tillbaka till skolan"
+    },
+    {
+      "n": 6,
+      "title": "Felicia Schröder får Diamantbollen",
+      "studentSummary": "Felicia Schröder är årets bästa svenska kvinna som spelar fotboll. Därför får hon Diamantbollen.",
+      "teacherBackground": "Diamantbollen är ett svenskt pris till årets bästa kvinnliga fotbollsspelare. Motsvarande pris för män heter Guldbollen. Samma vecka fanns även en nyhet på sajten om vem som får Guldbollen, så eleverna kan jämföra de två nyheterna.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/sport/2026/12/hon-far-diamantbollen/",
+      "originalTitle": "Hon får Diamantbollen"
+    }
+  ],
+  "questions": {
+    "mc": [
+      {
+        "q": "Nyheten om Tiktok: Varför ska företaget betala böter?",
+        "options": [
+          "Appen är för dyr för unga att använda.",
+          "Appen gör att unga lätt fastnar framför skärmen.",
+          "Appen visar bara filmer från andra världsdelar.",
+          "Appen får inte längre användas av vuxna."
+        ],
+        "answer": 1,
+        "explanation": "I ingressen står det att Tiktok straffas för att appen gör det svårt för unga att sluta titta. Det betyder att de lätt fastnar.",
+        "news": 1
+      },
+      {
+        "q": "Nyheten om FN: Varför har FN inte valt någon ny ledare än?",
+        "options": [
+          "Ingen har fått rösta om saken.",
+          "FN ska inte ha någon ledare i framtiden.",
+          "Länderna i säkerhetsrådet är oense.",
+          "Den gamla ledaren vill inte sluta."
+        ],
+        "answer": 2,
+        "explanation": "Ingressen säger att länderna i säkerhetsrådet har röstat elva gånger men inte har kunnat komma överens. De är alltså oense.",
+        "news": 2
+      },
+      {
+        "q": "Nyheten om julresorna: Hur tror Trafikverket att det blir i år?",
+        "options": [
+          "Nästan ingen reser till släkt och vänner.",
+          "Nästan alla reser på julafton.",
+          "Folk reser på olika dagar.",
+          "Alla väljer att åka tåg i stället för bil."
+        ],
+        "answer": 2,
+        "explanation": "I ingressen står det att resorna blir ganska utspridda och att alla inte kommer att resa samma dagar.",
+        "news": 3
+      },
+      {
+        "q": "Nyheten om polisens julkort: Vad vill polisen uppnå med korten?",
+        "options": [
+          "Att äldre ska ge pengar till polisen.",
+          "Att fler äldre börjar arbeta som poliser.",
+          "Att äldre ska skicka fler julkort.",
+          "Att färre äldre blir lurade."
+        ],
+        "answer": 3,
+        "explanation": "Ingressen säger att polisen vill informera äldre om hur de kan undvika att bli lurade och råka ut för bedrägerier.",
+        "news": 4
+      },
+      {
+        "q": "Nyheten om hunden Scott i Klartext: Vad tror hans matte att han kommer att gilla mest med priset?",
+        "options": [
+          "Resan till Göteborg",
+          "Rosetten",
+          "Diplomet",
+          "Något gott att äta"
+        ],
+        "answer": 3,
+        "explanation": "Scott får rosett, diplom och mat. I ingressen står det att hans matte tror att han kommer att gilla maten mest.",
+        "news": 5
+      },
+      {
+        "q": "Nyheten om Diamantbollen: Varför får Felicia Schröder priset?",
+        "options": [
+          "Hon är den yngsta domaren i svensk fotboll.",
+          "Hon har slutat spela fotboll efter många år.",
+          "Hon har spelat bäst av de svenska kvinnorna i år.",
+          "Hon är årets bästa fotbollstränare."
+        ],
+        "answer": 2,
+        "explanation": "Ingressen säger att Felicia Schröder är årets bästa svenska kvinna som spelar fotboll.",
+        "news": 6
+      }
+    ],
+    "words": [
+      {
+        "word": "böter",
+        "context": "Företaget Tiktok ska betala böter till EU.",
+        "options": [
+          "pengar man ger i present",
+          "pengar man får i lön",
+          "pengar man betalar som straff",
+          "pengar man lånar av en bank"
+        ],
+        "answer": 2,
+        "explanation": "Böter är pengar som man måste betala som straff när man har brutit mot en regel eller lag."
+      },
+      {
+        "word": "komma överens",
+        "context": "Länderna i FN:s säkerhetsråd har röstat elva gånger, men har inte kunnat komma överens.",
+        "options": [
+          "börja bråka om något",
+          "resa till samma plats",
+          "bli eniga om något",
+          "komma för sent till ett möte"
+        ],
+        "answer": 2,
+        "explanation": "Att komma överens betyder här att bli eniga, alltså att fatta ett beslut som alla kan acceptera."
+      },
+      {
+        "word": "utspridda",
+        "context": "Men i år tror Trafikverket att resorna blir ganska utspridda.",
+        "options": [
+          "mycket dyra",
+          "fördelade på olika tider",
+          "längre än vanligt",
+          "inställda"
+        ],
+        "answer": 1,
+        "explanation": "Här betyder utspridda att resorna sker vid olika tider och inte alla samma dag."
+      },
+      {
+        "word": "bedragare",
+        "context": "Polisens julkort varnar äldre för bedragare",
+        "options": [
+          "någon som delar ut post",
+          "någon som lurar andra, ofta för att få pengar",
+          "någon som arbetar i en butik",
+          "någon som hjälper äldre i hemmet"
+        ],
+        "answer": 1,
+        "explanation": "En bedragare lurar andra människor, ofta för att få deras pengar. Brottet heter bedrägeri."
+      }
+    ],
+    "discussion": [
+      {
+        "q": "Varför kan det vara svårt att sluta titta på sociala medier? Vem har ansvaret: företagen, föräldrarna eller användarna själva?",
+        "tips": "Eleverna kan prata om flöden som aldrig tar slut, notiser och egna vanor. Låt dem ge argument för olika svar. Fråga också om de har egna knep för att lägga undan mobilen. Ingen behöver berätta om sin egen skärmtid.",
+        "news": 1
+      },
+      {
+        "q": "Vad kan en grupp göra när den ska fatta ett beslut men inte kommer överens?",
+        "tips": "Börja med exempel från vardagen, som ett grupparbete eller en familj som ska välja resmål. Jämför olika sätt: rösta, kompromissa, ta hjälp av någon utanför gruppen eller vänta. Koppla sedan till FN, där många länder med olika intressen ska enas.",
+        "news": 2
+      },
+      {
+        "q": "Hur kan man märka att någon försöker lura en på telefon, i sms eller på nätet?",
+        "tips": "Samla varningstecken på tavlan: någon stressar, ber om koder, skickar konstiga länkar eller lovar något som låter för bra. Prata om vad man kan göra, till exempel lägga på och fråga någon man litar på. Påpeka att alla kan bli lurade och att man inte behöver skämmas.",
+        "news": 4
+      },
+      {
+        "q": "Vad tycker du om att ha en hund i skolan? Vilka fördelar och nackdelar finns det?",
+        "tips": "Fördelar kan vara trygghet, lugn och att det blir roligare att komma till skolan. Nackdelar kan vara allergier, rädsla för hundar och att hunden behöver vila. Låt eleverna föreslå regler som gör att det fungerar för både elever och hund.",
+        "news": 5
+      }
+    ]
+  }
+}
