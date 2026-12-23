@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "title": "Regeringen pausar pengar till organisationer utomlands",
+      "link": "https://www.sverigesradio.se/artikel/9370664",
+      "summary": "Regeringen pausar delar av nästa års bistånd. Det rapporterar Svenska Dagbladet. Totalt är det 4,4 miljarder kronor.",
+      "date": "2026-12-23T09:51:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/fe2fc1f9-cc12-449f-9716-34db903b4012.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "De gör en ny film",
+      "link": "https://8sidor.se/kultur/2026/12/de-gor-en-ny-film/",
+      "summary": "David Hellenius och Peter Magnusson har gjort en ny film ihop. Det är Hösten med Göran .",
+      "date": "2026-12-23T09:40:12.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/goran.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 23 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-23-december-6/",
+      "summary": "",
+      "date": "2026-12-23T09:36:05.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "De straffas för hans död",
+      "link": "https://8sidor.se/sport/2026/12/de-straffas-for-hans-dod/",
+      "summary": "Sex personer får fängelse. De straffas för den kända fotbollspelaren Diego Maradonas död.",
+      "date": "2026-12-23T09:32:18.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/04/maradona1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Clint Eastwood är död",
+      "link": "https://8sidor.se/kultur/2026/12/clint-eastwood-ar-dod/",
+      "summary": "Clint Eastwood är död. Han blev 96 år. Han var en känd skådespelare från USA.",
+      "date": "2026-12-23T09:31:52.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/eastwood.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Många tagna i andra länder",
+      "link": "https://8sidor.se/sverige/2026/12/poliserna-tar-fast-manga-utomlands/",
+      "summary": "Över 300 misstänkta brottslingar från Sverige har blivit tagna i andra länder i år. Det är rekord.",
+      "date": "2026-12-23T09:22:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/lundh.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Kör försiktigt på vägarna",
+      "link": "https://8sidor.se/sverige/2026/12/kor-forsiktigt-i-jul/",
+      "summary": "Trafiken i jul har startat lugnt. Men det kan bli halt på vägarna.",
+      "date": "2026-12-23T08:57:45.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/bilar.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Attacker före paus i kriget",
+      "link": "https://8sidor.se/varlden/2026/12/attacker-fore-paus-i-jul/",
+      "summary": "Det ska vara paus i kriget i Ukraina i jul. Men dagarna före jul har det varit attacker.",
+      "date": "2026-12-23T08:54:14.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/kiev1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Nu är elen billigare",
+      "link": "https://8sidor.se/sverige/2026/12/billigare-el-i-jul/",
+      "summary": "Elen har varit mycket dyr den senaste tiden. Men nu verkar priset bli lägre igen.",
+      "date": "2026-12-23T08:42:07.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/elpriser.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "Messi som docka",
+      "link": "https://8sidor.se/sport/2026/12/messi-som-docka/",
+      "summary": "Nu finns en docka som ser ut som fotbollsspelaren Lionel Messi. – Jag är stolt, säger han.",
+      "date": "2026-12-23T08:18:25.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/dockan.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
+      "title": "VM i ishockey för unga",
+      "link": "https://8sidor.se/sport/2026/12/vm-i-ishockey-for-unga/",
+      "summary": "Många gillar att kolla på VM i ishockey för unga män under julen. Nu är det dags igen.",
+      "date": "2026-12-23T08:17:49.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/juniorvm.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-23T10:09:10.037Z"
+    },
+    {
       "title": "Socialtjänsten valde att orosanmäla istället för att hjälpa",
       "link": "https://www.sverigesradio.se/artikel/9370237",
       "summary": "Linn och Matilda Lindeborg bor i Boxholm. Deras sexåriga son Olle har flera funktionsnedsättningar. Han behöver mycket stöd. Familjen sökte stöd och hjälp hos Socialtjänsten i kommunen. Istället för att få hjälp blev familjen orosanmäld. Nu är Boxholms kommun anmälda till myndigheten Justitieombudsmannen, JO.",
@@ -1709,106 +1819,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-12-09T11:54:09.070Z"
-    },
-    {
-      "title": "Många i Syrien firar",
-      "link": "https://8sidor.se/varlden/2026/12/manga-i-syrien-firar/",
-      "summary": "Folk i Syrien firar att det gått två år sedan diktatorn Bashar al-Assad tvingades fly landet.",
-      "date": "2026-12-09T09:37:51.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/syrien2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T11:54:09.070Z"
-    },
-    {
-      "title": "Kakan som gör dig snäll",
-      "link": "https://8sidor.se/din-vardag/2026/12/kakan-som-gor-dig-snall/",
-      "summary": "I dag är pepparkakans dag. Det är julens mest älskade kaka. Det sägs att den som äter pepparkakor blir snäll.",
-      "date": "2026-12-09T09:15:01.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/pepparkakor-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 9 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-9-december-5/",
-      "summary": "",
-      "date": "2026-12-09T09:06:48.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Riksdagen röstar om pengarna",
-      "link": "https://8sidor.se/politik/2026/12/riksdagen-rostar-om-pengarna/",
-      "summary": "I dag onsdag röstar riksdagen om planen för Sveriges pengar. Sverigedemokraterna kommer säga ja till regeringens förslag.",
-      "date": "2026-12-09T09:04:12.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/budget.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Här finns jobben",
-      "link": "https://8sidor.se/sverige/2026/12/har-finns-jobben/",
-      "summary": "Arbetsförmedlingen har gjort en lista över yrken där chansen att få jobb är stor. Kock är ett sådant jobb.",
-      "date": "2026-12-09T09:00:16.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/kock.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Parti får makt i Tyskland",
-      "link": "https://8sidor.se/varlden/2026/12/parti-far-makt-i-tyskland/",
-      "summary": "Partiet som heter Alternativ för Tyskland får nu makt i ett område i Tyskland.",
-      "date": "2026-12-09T08:58:32.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261209_magdeburg2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "– Fler ska få assistans",
-      "link": "https://8sidor.se/politik/2026/12/fler-ska-fa-assistans/",
-      "summary": "Fler ska få personlig assistans. Det säger den nya ministern Lina Nordquist till tidningen Heja Olika .",
-      "date": "2026-12-09T08:47:15.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/Nordquist.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Damerna vidare i handboll",
-      "link": "https://8sidor.se/sport/2026/12/damerna-vidare-i-handboll/",
-      "summary": "Just nu är det EM i handboll för damer. Sveriges damer är klara att spela vidare.",
-      "date": "2026-12-09T08:45:08.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261209_handboll.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Attack mot hus i Saudiarabien",
-      "link": "https://8sidor.se/varlden/2026/12/attack-mot-hus-i-saudiarabien/",
-      "summary": "Ett högt hus i Saudiarabiens huvudstad Riyad har blivit attackerat av något från luften.",
-      "date": "2026-12-09T07:58:13.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/saudiarabien-hus.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
-    },
-    {
-      "title": "Ingen Järvavecka nästa år",
-      "link": "https://8sidor.se/politik/2026/12/ingen-jarvavecka-nasta-ar/",
-      "summary": "Varje år är Järvaveckan i Stockholm. Det är ett stort möte om politik. Men nästa år blir det ingen Järvavecka.",
-      "date": "2026-12-09T07:38:43.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/jarvaveckan2026.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-09T09:18:38.985Z"
     }
   ]
 }
