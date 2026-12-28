@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "title": "USA har attackerat Kuba",
+      "link": "https://www.sverigesradio.se/artikel/9372386",
+      "summary": "USA har under natten till måndagen attackerat Kubas huvudstad Havanna. Bombattacken var mot byggnader i stadens hamnområde. USA:s president säger att Kuba samlar och tillverkar bomber och andra vapen där. Kubas ledning säger att de inte tillverkar några bomber eller vapen på den platsen.",
+      "date": "2026-12-28T15:30:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/6a9d1a6b-a19c-40fd-b3ff-0169e185eafb.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Två personer sköts till döds i Stockholm",
+      "link": "https://www.sverigesradio.se/artikel/9372303",
+      "summary": "Två personer har skjutits till döds i området Tallkrogen i Stockholm. Det hände under natten till söndagen. Polisen har tagit fast två personer. De misstänks för morden. Journalister på SVT Nyheter och P3 Krim skriver att polisen tror att det kriminella gänget Foxtrot kan ligga bakom morden.",
+      "date": "2026-12-28T14:29:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/53ad1752-b7d2-417f-9e39-2cad3d42d83f.jpg?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Eric visar livet med Downs syndrom för youtubern Mauri",
+      "link": "https://www.sverigesradio.se/artikel/9372278",
+      "summary": "Eric Hedegård från Strängnäs är en av personerna som medverkar i Mauri Hermundssons Youtube-program om livet med Downs syndrom. Programmet vill visa hur det är att leva med Downs syndrom. I programmet följde Mauri med flera personer som lever med Down syndrom.",
+      "date": "2026-12-28T13:59:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/493/628002b1-955a-4ab5-8aee-c86229fa4a21.png?w=1200&h=675&q=75",
+      "source": "Klartext",
+      "sourceId": "klartext",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Här är årets nya ord - många handlar om krig",
+      "link": "https://www.sverigesradio.se/artikel/9372244",
+      "summary": "Myndigheten Språkrådet och Språktidningen gör en lista med nya ord varje år. Listan kallas nyordslistan. I år finns det 23 nya ord.",
+      "date": "2026-12-28T13:57:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/4535d739-7276-406a-8ad5-fe45023f37c8.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Många tar hand om sina gamla föräldrar istället för att ha hemtjänst",
+      "link": "https://www.sverigesradio.se/artikel/9372042",
+      "summary": "Många äldre väntar länge med att ansöka om hemtjänst. Trots att de behöver hjälp i hemmet med till exempel städning och att tvätta kläder. Istället är det deras släktingar som får ta hand om dem och hjälpa dem.",
+      "date": "2026-12-28T13:24:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/d37da91e-8c98-4687-ab70-d8880120a814.jpeg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Flera hundra personer badade i havet på juldagen",
+      "link": "https://www.sverigesradio.se/artikel/9372131",
+      "summary": "I Göteborg har det blivit tradition för vissa att bada utomhus på juldagen.",
+      "date": "2026-12-28T12:34:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/a2c5a168-a65f-4c4c-a20a-f6018190a02b.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
+      "title": "Två personer mördades i Stockholm",
+      "link": "https://www.sverigesradio.se/artikel/9372090",
+      "summary": "Under natten till söndag sköts två personer till döds i området Tallkrogen i Stockholm. Tre personer är gripna misstänkta för inblandning i morden.",
+      "date": "2026-12-28T10:14:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/c3e42718-af51-4007-8281-1ff0bf3adcea.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-28T19:06:49.305Z"
+    },
+    {
       "title": "Män gör mer hemma",
       "link": "https://8sidor.se/din-vardag/2026/12/man-gor-mer-hemma/",
       "summary": "Män gör mer hemma nu än tidigare. Kvinnor gör lite mindre. Det visar en undersökning.",
@@ -1289,176 +1359,6 @@
       "source": "8 Sidor",
       "sourceId": "8sidor",
       "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Putin säger ja till sex dagars vapenvila",
-      "link": "https://www.sverigesradio.se/artikel/9364488",
-      "summary": "Ryssland har gått med på en paus i kriget mot Ukraina under jul och nyårshelgerna. I fredags pratade USAs president Donald Trump med Ukarinas president Volodymyr Zelenskyj. Då föreslog han att det skulle vara en vapenvila i totalt sex dagar. Vilket Zelenskyj tyckte var bra.",
-      "date": "2026-12-14T16:08:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/9d9ae950-6a76-4d46-a0e3-4d882ce0618d.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Läraren Sofie använder AI för att hjälpa elever med adhd",
-      "link": "https://www.sverigesradio.se/artikel/9364426",
-      "summary": "Sofie Rosqvist i Västerås är mellanstadielärare. I vår kan hon få ett fint pris för att hon är en bra lärare. Hon är nominerad till Guldäpplet för hennes sätt att använda AI i skolan. När AI kom så började Sofie använda det för att hjälpa sina elever. AI hjälper henne att göra filmer med text, ljud och bild.",
-      "date": "2026-12-14T15:09:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/00dc1d08-1ec5-4d30-8540-a67a74be43da.jpeg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Explosioner på fabrik i Serbien – över 1700 skadade",
-      "link": "https://www.sverigesradio.se/artikel/9362347",
-      "summary": "Minst 14 personer har dött och över 1700 personer har skadats i stora explosioner på en fabrik i landet Serbien. Explosionerna hände tidigt på lördagsmorgonen. På fabriken tillverkades explosiva ämnen som används till vapen. Varför explosionerna hände vet man inte än.",
-      "date": "2026-12-14T14:45:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/4f06b625-2651-4509-87dd-e5c0c9033ce0.jpg?w=1200&h=675&q=75",
-      "source": "Klartext",
-      "sourceId": "klartext",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Folk köper mer ved på grund av höga elpriser",
-      "link": "https://www.sverigesradio.se/artikel/9363415",
-      "summary": "Många vill köpa ved nu. Elpriset har stigit mycket och därför vill fler elda med ved hemma. Då behöver de inte använda lika mycket el för att värma sina hem.",
-      "date": "2026-12-14T14:43:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/4894aeba-d69b-4adc-9834-2c32389fd192.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Efter pensionen hittade Birgitta sitt drömjobb",
-      "link": "https://www.sverigesradio.se/artikel/9362272",
-      "summary": "Birgitta Norberg är 83 år och bor på Orust. För tre år sedan hittade hon sitt drömjobb. Att vara klassmormor i skolan.",
-      "date": "2026-12-14T14:17:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/f2961008-0eaf-4de9-836c-7517b3b7095e.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Kyrka är årets hus",
-      "link": "https://8sidor.se/din-vardag/2026/12/kyrka-ar-arets-pepparkakshus/",
-      "summary": "Ett pepparkakshus som liknar kyrkan Sagrada familia i Spanien vinner pris som årets pepparkakshus.",
-      "date": "2026-12-14T13:35:06.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/pepparkaka2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Kritiker varnar: Barn kan förlora medborgarskap om föräldrar gjort fel",
-      "link": "https://www.sverigesradio.se/artikel/9362196",
-      "summary": "Riksdagen har nyligen ändrat i grundlagen. Ändringen gör att det kan bli möjligt att ta tillbaka svenskt medborgarskap i framtiden. Men ändringen får kritik. Kritiker varnar för att även barn kan förlora sitt medborgarskap, om deras föräldrar har gjort fel när de fick sitt medborgarskap.",
-      "date": "2026-12-14T12:51:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/326b3c03-4dc8-4b89-937f-8b900d02ab00.png?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Talmannens fru är död",
-      "link": "https://8sidor.se/politik/2026/12/talmannens-fru-ar-dod/",
-      "summary": "Talmannen Andreas Norléns fru har dött. Nu ska han vara ledig från sitt arbete i Sveriges riksdag.",
-      "date": "2026-12-14T12:50:39.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/norle%CC%81n.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Därför är priset på el olika",
-      "link": "https://8sidor.se/sverige/2026/12/darfor-ar-priset-pa-el-olika/",
-      "summary": "Sverige har fyra områden för el där priset på el ofta är olika. Vad beror skillnaderna på? 8 Sidor berättar.",
-      "date": "2026-12-14T10:48:51.000Z",
-      "image": "https://8sidor.se/app/uploads/2021/12/211207_kraftledningar.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "19 barn omhändertagna efter skoldådet i Fagersta",
-      "link": "https://www.sverigesradio.se/artikel/9362054",
-      "summary": "I slutet av augusti dödades en elev vid en skolattack i Fagersta. Efter det har minst 19 barn blivit omhändertagna av socialtjänsten och polisen. Barnen misstänks ha blivit radikaliserade på nätet, i forum som handlar om våld. Några misstänks ha planerat attacker mot skolor.",
-      "date": "2026-12-14T10:45:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/cf52ed5d-8a48-4c33-acbf-7e795c99ea64.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Politiker pratar om elen",
-      "link": "https://8sidor.se/politik/2026/12/politiker-pratar-om-elen/",
-      "summary": "Elen är dyr i Sverige just nu. Sveriges nya minister för el och energi vill undersöka vad regeringen kan göra åt det.",
-      "date": "2026-12-14T10:31:40.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/Bohlin.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Apan Punch är död",
-      "link": "https://8sidor.se/varlden/2026/12/apan-punch-ar-dod/",
-      "summary": "Apan Punch har dött i Japan. Han blev ungefär ett år. Punch blev känd när han kramade en leksak.",
-      "date": "2026-12-14T09:54:17.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/punch1.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 14 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-14-december-4/",
-      "summary": "",
-      "date": "2026-12-14T09:39:42.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Flera döda efter explosion",
-      "link": "https://8sidor.se/varlden/2026/12/flera-doda-efter-explosion/",
-      "summary": "En fabrik har exploderat i landet Serbien. Minst 14 människor har dött. Över tusen är skadade.",
-      "date": "2026-12-14T09:39:07.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261212-serbienexplo24uv-1c4f5c65-a003nh.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Jordbävning i Kina",
-      "link": "https://8sidor.se/varlden/2026/12/jordbavning-i-kina/",
-      "summary": "Det har varit en jordbävning i Kina. Många människor har dött.",
-      "date": "2026-12-14T09:21:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261214_kina.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Larsson populär på Tiktok",
-      "link": "https://8sidor.se/kultur/2026/12/larsson-stor-pa-tiktok/",
-      "summary": "Zara Larsson är en av de populäraste artisterna i appen Tiktok i år. En av hennes låtar hördes i OS.",
-      "date": "2026-12-14T09:21:03.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/zara-liu.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
-    },
-    {
-      "title": "Hunden Ada hittade droger",
-      "link": "https://8sidor.se/sverige/2026/12/hunden-ada-hittade-droger/",
-      "summary": "Hunden Ada hittade droger som var gömda i en bil. Nu får hon ett pris för hundar som jobbar i tullen.",
-      "date": "2026-12-14T09:19:27.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/ada.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-14T17:30:05.291Z"
     }
   ]
 }
