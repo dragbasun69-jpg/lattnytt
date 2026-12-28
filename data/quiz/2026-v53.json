@@ -1,0 +1,221 @@
+{
+  "id": "2026-v53",
+  "year": 2026,
+  "week": 53,
+  "title": "Nyhetsquiz vecka 53",
+  "period": "21–23 december 2026",
+  "siteUrl": "https://dragbasun69-jpg.github.io/lattnytt/",
+  "created": "2026-12-28T05:12:32.209Z",
+  "model": "manuellt",
+  "teacherIntro": "Veckans quiz bygger på sex nyheter från 21–23 december, alltså veckan före jul. Nyheterna handlar om ljuset som kommer tillbaka, sjukhus och funktionsnedsättning, mobilförbudet i skolan, julklappar och pengar, handboll och nya djurarter. Alla flervalsfrågor går att besvara med rubriken och ingressen på sajten.",
+  "lessonTips": [
+    "Låt eleverna arbeta i par och leta upp nyheterna på sajten innan de svarar på flervalsfrågorna.",
+    "Gå igenom ordfrågorna gemensamt och be eleverna hitta på en egen mening med varje ord.",
+    "Välj en eller två diskussionsfrågor och låt eleverna först prata i små grupper och sedan i helklass.",
+    "Avsluta med Kahooten som en snabb repetition."
+  ],
+  "news": [
+    {
+      "n": 1,
+      "title": "Nu blir dagarna ljusare",
+      "studentSummary": "Den 21 december var vintersolståndet. Det var årets kortaste dag och längsta natt. Nu blir dagarna längre och ljusare.",
+      "teacherBackground": "Årstiderna beror på att jordaxeln lutar. Vid vintersolståndet står solen som lägst på himlen på norra halvklotet. Längst norrut i Sverige går solen inte upp alls under en period runt vintersolståndet, så kallat polarnatt. På södra halvklotet är det i stället sommarsolstånd samtidigt.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9369877",
+      "originalTitle": "Den mörkaste tiden över – nu blir dagarna längre och ljusare"
+    },
+    {
+      "n": 2,
+      "title": "Marie granskar sjukhusen i Skåne",
+      "studentSummary": "Ett projekt i Skåne undersöker hur det är att besöka sjukhus om man har en funktionsnedsättning. Granskningen visar att sjukhusen behöver bli tydligare med sin information. Marie Lander är döv, använder rullstol och är med i granskningen.",
+      "teacherBackground": "Tillgänglighet handlar om att alla ska kunna ta sig fram, förstå information och använda samhällets tjänster, oavsett funktionsnedsättning. Det kan gälla både fysiska hinder, som trappor, och information, som skyltar, ljudutrop eller teckenspråkstolkning. Regionerna ansvarar för sjukvården i Sverige.",
+      "source": "Klartext",
+      "link": "https://www.sverigesradio.se/artikel/9369445",
+      "originalTitle": "Marie funkisgranskar sjukhusen – vill ha bättre information"
+    },
+    {
+      "n": 3,
+      "title": "Mobilförbudet gör vissa elever ensamma",
+      "studentSummary": "I augusti i år blev det förbjudet att ha mobiler i skolan. Vissa elever känner sig mer ensamma i skolan på grund av förbudet.",
+      "teacherBackground": "Mobilförbudet har diskuterats mycket. De som är för brukar säga att det ger mer arbetsro och mer umgänge på rasterna. De som är kritiska pekar bland annat på att vissa elever använder mobilen för att hålla kontakt med vänner. Läraren kan kontrollera vilka skolformer förbudet gäller för.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9369313",
+      "originalTitle": "Vissa elever känner sig mer ensamma på grund av mobilförbudet"
+    },
+    {
+      "n": 4,
+      "title": "Unga känner press att köpa dyra julklappar",
+      "studentSummary": "Unga handlar julklappar för mer pengar än de har råd med. De känner press att ge dyrare julklappar än de egentligen vill.",
+      "teacherBackground": "Julen är den period på året då handeln säljer mest. Reklam och sociala medier kan påverka vad man tycker att man borde köpa. Nyheten passar bra för att prata om privatekonomi, budget och att handla på avbetalning eller med kredit.",
+      "source": "Radio Sweden på lätt svenska",
+      "link": "https://www.sverigesradio.se/artikel/9369362",
+      "originalTitle": "Unga känner press att köpa dyrare julklappar"
+    },
+    {
+      "n": 5,
+      "title": "Frankrike vann EM i handboll",
+      "studentSummary": "Frankrike har vunnit EM i handboll för damer. Det betyder att Frankrike har Europas bästa damlag i handboll.",
+      "teacherBackground": "EM betyder Europamästerskap och VM betyder världsmästerskap. Handboll är en stor sport i Europa, särskilt i de nordiska länderna, Frankrike, Tyskland och Spanien. Frankrike har länge varit ett av de starkaste landslagen i handboll, både för damer och herrar.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/sport/2026/12/frankrike-vann-em/",
+      "originalTitle": "Frankrike vann EM"
+    },
+    {
+      "n": 6,
+      "title": "Forskare har hittat nya djur i Afrika",
+      "studentSummary": "Forskare har upptäckt två nya djur i Afrika. Det ena är en speciell groda. Det andra är en insekt som gör höga ljud.",
+      "teacherBackground": "Forskare beskriver nya arter av djur och växter varje år, ofta insekter och groddjur. Många arter finns i tropiska skogar, där det finns stor biologisk mångfald. När en ny art beskrivs får den ett vetenskapligt namn. Nyheten kan kopplas till biologi och artkunskap.",
+      "source": "8 Sidor",
+      "link": "https://8sidor.se/varlden/2026/12/forskare-har-upptackt-nya-djur/",
+      "originalTitle": "Forskare har upptäckt nya djur"
+    }
+  ],
+  "questions": {
+    "mc": [
+      {
+        "q": "Nyheten om vintersolståndet: Vad händer nu när den mörkaste tiden är över?",
+        "options": [
+          "Det blir årets längsta dag",
+          "Solen syns inte alls i Sverige",
+          "Dagarna blir längre och ljusare",
+          "Nätterna blir längre och mörkare"
+        ],
+        "answer": 2,
+        "explanation": "Ingressen säger att den 21 december var årets kortaste dag och att dagarna nu blir längre och ljusare.",
+        "news": 1
+      },
+      {
+        "q": "Nyheten om Marie som granskar sjukhusen: Vad behöver sjukhusen i Skåne bli bättre på?",
+        "options": [
+          "Att vara tydliga med sin information",
+          "Att anställa fler läkare",
+          "Att köpa fler rullstolar",
+          "Att bygga nya sjukhus"
+        ],
+        "answer": 0,
+        "explanation": "Ingressen säger att granskningen visar att sjukhusen behöver bli bättre på att vara tydliga med sin information.",
+        "news": 2
+      },
+      {
+        "q": "Nyheten om mobilförbudet: Hur har förbudet påverkat vissa elever?",
+        "options": [
+          "De har slutat använda mobilen hemma",
+          "De har fått högre betyg",
+          "De har bytt till en annan skola",
+          "De känner sig mer ensamma i skolan"
+        ],
+        "answer": 3,
+        "explanation": "Rubriken och ingressen säger att vissa elever känner sig mer ensamma i skolan på grund av mobilförbudet.",
+        "news": 3
+      },
+      {
+        "q": "Nyheten om unga och julklappar: Vilket problem har många unga?",
+        "options": [
+          "De handlar för mer pengar än de har råd med",
+          "De vill ge dyrare julklappar men får inte",
+          "De får inga julklappar själva",
+          "De hittar inga julklappar i affärerna"
+        ],
+        "answer": 0,
+        "explanation": "Ingressen säger att unga julhandlar för mer pengar än de har råd med och känner press att ge dyrare julklappar än de vill.",
+        "news": 4
+      },
+      {
+        "q": "Nyheten om handboll: Vad betyder det att Frankrike vann EM?",
+        "options": [
+          "Frankrike har världens bästa herrlag i handboll",
+          "Frankrike fick arrangera nästa EM",
+          "Frankrike vann OS i handboll",
+          "Frankrike har Europas bästa damlag i handboll"
+        ],
+        "answer": 3,
+        "explanation": "Ingressen säger att Frankrike har Europas bästa lag i handboll för damer och att de vann EM.",
+        "news": 5
+      },
+      {
+        "q": "Nyheten om forskarnas upptäckt: Vilka nya djur har de hittat i Afrika?",
+        "options": [
+          "En groda och en insekt som gör höga ljud",
+          "En apa och en fladdermus",
+          "En fågel och en orm",
+          "En fisk och en spindel"
+        ],
+        "answer": 0,
+        "explanation": "Ingressen säger att en speciell groda och en insekt som gör höga ljud är två nya djur som forskare har upptäckt i Afrika.",
+        "news": 6
+      }
+    ],
+    "words": [
+      {
+        "word": "inträffade",
+        "context": "Under måndagskvällen inträffade vintersolståndet.",
+        "options": [
+          "slutade",
+          "flyttades",
+          "glömdes bort",
+          "hände"
+        ],
+        "answer": 3,
+        "explanation": "Att något inträffar betyder att det händer eller sker."
+      },
+      {
+        "word": "funktionsnedsättning",
+        "context": "Ett projekt i Skåne tar reda på hur det är att besöka sjukhusen i länet, om man har en funktionsnedsättning.",
+        "options": [
+          "en sjukdom som smittar lätt",
+          "när till exempel syn, hörsel eller rörelse fungerar sämre",
+          "en sorts information på sjukhuset",
+          "ett arbete på ett sjukhus"
+        ],
+        "answer": 1,
+        "explanation": "En funktionsnedsättning betyder att en förmåga, till exempel att se, höra eller röra sig, fungerar sämre."
+      },
+      {
+        "word": "granskar",
+        "context": "Hon är med och granskar sjukhusen.",
+        "options": [
+          "städar",
+          "bygger",
+          "undersöker noga",
+          "bestämmer över"
+        ],
+        "answer": 2,
+        "explanation": "Att granska betyder att undersöka något noga, ofta för att se vad som fungerar och vad som kan bli bättre."
+      },
+      {
+        "word": "press",
+        "context": "Unga känner press att ge dyrare julklappar än de egentligen vill.",
+        "options": [
+          "en present man ger bort",
+          "en sorts tidning",
+          "en rabatt i affären",
+          "en känsla av att man måste"
+        ],
+        "answer": 3,
+        "explanation": "Att känna press betyder att man känner att man måste göra något, ofta för att andra förväntar sig det."
+      }
+    ],
+    "discussion": [
+      {
+        "q": "Hur påverkar mörkret på vintern dig? Gör du något för att må bra när det är mörkt ute?",
+        "tips": "Prata om ljus, sömn, att vara ute på dagen och om skillnader mellan norra och södra Sverige. Elever från andra länder kan jämföra med hur det är där.",
+        "news": 1
+      },
+      {
+        "q": "Vad kan göra det svårt att besöka ett sjukhus eller en annan plats om man har en funktionsnedsättning? Hur kan det bli bättre?",
+        "tips": "Låt eleverna tänka på olika slags funktionsnedsättningar, till exempel syn, hörsel och rörelse. Prata om skyltar, ramper, hissar, teckenspråk och lätt språk.",
+        "news": 2
+      },
+      {
+        "q": "Vad tycker du om mobilförbudet i skolan? Vad är bra och vad är mindre bra?",
+        "tips": "Låt eleverna ge argument för och emot. Lyft både arbetsro och umgänge på rasterna. Läraren tar inte ställning utan hjälper eleverna att motivera sina åsikter.",
+        "news": 3
+      },
+      {
+        "q": "Varför tror du att unga känner press att köpa dyra julklappar? Hur kan man ge något fint utan att det kostar mycket?",
+        "tips": "Prata om reklam, sociala medier och förväntningar. Eleverna kan ge exempel på julklappar som inte kostar mycket, som tid, något man gör själv eller en upplevelse.",
+        "news": 4
+      }
+    ]
+  }
+}
