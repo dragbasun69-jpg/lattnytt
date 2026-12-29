@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "title": "Tolv nyheter från året",
+      "link": "https://8sidor.se/sverige/2026/12/tolv-nyheter-fran-aret/",
+      "summary": "Det är dags att säga hej då till året 2026. Här är tolv bilder på händelser vi minns.",
+      "date": "2026-12-29T10:18:19.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/51-2-maduro.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Kommuner ändrar skatten",
+      "link": "https://8sidor.se/politik/2026/12/kommuner-andrar-skatten/",
+      "summary": "Många kommuner i Sverige ändrar skatten år 2027. Två kommuner i Skåne gör de största ändringarna.",
+      "date": "2026-12-29T10:15:06.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/skatter.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Regeringen splittrad om kvotflyktingar",
+      "link": "https://www.sverigesradio.se/artikel/9372684",
+      "summary": "Innan valet sa Centerpartiet att de vill att Sverige ska ta emot fler kvotflyktingar. Idag tar Sverige emot 900 kvotflyktingar varje år. Centerpartiet ville höja det till 5000. Men de andra tre partierna i regeringen vill inte ta emot fler kvotflyktingar.",
+      "date": "2026-12-29T10:15:00.000Z",
+      "image": "https://image-api.sr.se/v1/static/AA/4916/529379c7-b8ae-4a35-bc4d-53cadcb8d22d.jpg?w=1200&h=675&q=75",
+      "source": "Radio Sweden på lätt svenska",
+      "sourceId": "radiosweden",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Tonåringar misstänkta för mord",
+      "link": "https://8sidor.se/sverige/2026/12/tonaringar-misstankta-for-mord-2/",
+      "summary": "Två tonåringar är misstänkta för morden i Tallkrogen i Stockholm.",
+      "date": "2026-12-29T09:37:26.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/tallkrogen-3.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Nyheter på lätt svenska den 29 december",
+      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-29-december-4/",
+      "summary": "",
+      "date": "2026-12-29T09:20:26.000Z",
+      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "USA får kritik för bomber",
+      "link": "https://8sidor.se/varlden/2026/12/usa-far-kritik-for-bomber/",
+      "summary": "USA har bombat Kuba. Många säger att det är ett brott mot världens regler för våld.",
+      "date": "2026-12-29T08:46:34.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/kuba.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Putin erkänner raket",
+      "link": "https://8sidor.se/varlden/2026/12/putin-erkanner-raket/",
+      "summary": "Rysslands ledare Putin säger att det var deras raket som kom till Finland av misstag.",
+      "date": "2026-12-29T08:37:30.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/putin-stubb-ny1.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
+      "title": "Smilla kan få pris på gala",
+      "link": "https://8sidor.se/sport/2026/12/smilla-kan-fa-pris-pa-gala/",
+      "summary": "Smilla Sundell är proffs i sporten MMA. Hon kan vinna pris på Idrottsgalan i januari.",
+      "date": "2026-12-29T08:02:32.000Z",
+      "image": "https://8sidor.se/app/uploads/2026/12/smilla.jpg",
+      "source": "8 Sidor",
+      "sourceId": "8sidor",
+      "firstSeen": "2026-12-29T11:04:46.617Z"
+    },
+    {
       "title": "USA har attackerat Kuba",
       "link": "https://www.sverigesradio.se/artikel/9372386",
       "summary": "USA har under natten till måndagen attackerat Kubas huvudstad Havanna. Bombattacken var mot byggnader i stadens hamnområde. USA:s president säger att Kuba samlar och tillverkar bomber och andra vapen där. Kubas ledning säger att de inte tillverkar några bomber eller vapen på den platsen.",
@@ -1328,106 +1408,6 @@
       "image": "https://image-api.sr.se/v1/static/AA/4916/8f24cdda-09c6-47f2-a882-b1ded2f7513b.jpg?w=1200&h=675&q=75",
       "source": "Radio Sweden på lätt svenska",
       "sourceId": "radiosweden",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Sociala medier tar bort annonser om brott från kriminella gäng",
-      "link": "https://www.sverigesradio.se/artikel/9364821",
-      "summary": "Polisen har krävt att sociala medier tar bort annonser från kriminella gäng 70 gånger. Det har hänt sedan en ny lag började gälla i somras.",
-      "date": "2026-12-15T10:46:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/531fcb7f-2eaa-4d7e-a05e-7af98926b2f7.jpg?w=1200&h=675&q=75",
-      "source": "Radio Sweden på lätt svenska",
-      "sourceId": "radiosweden",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Företag för el tjänar bra",
-      "link": "https://8sidor.se/sverige/2026/12/foretag-for-el-tjanar-bra/",
-      "summary": "Just nu är elen dyr i hela Sverige. Företagen för el tjänar mycket pengar.",
-      "date": "2026-12-15T09:16:47.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261215_el.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Nyheter på lätt svenska den 15 december",
-      "link": "https://8sidor.se/lyssna/2026/12/nyheter-pa-latt-svenska-den-15-december-4/",
-      "summary": "",
-      "date": "2026-12-15T09:03:50.000Z",
-      "image": "https://8sidor.se/app/uploads/2020/03/APPIKON_8SIDOR_A01_RGB-2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Billigare mat i jul",
-      "link": "https://8sidor.se/sverige/2026/12/billigare-mat-i-jul/",
-      "summary": "I år är julens mat billigare jämfört med förra året. Lax, skinka, ost och choklad kostar mindre.",
-      "date": "2026-12-15T09:03:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/julmat.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Partiet mindre populärt",
-      "link": "https://8sidor.se/politik/2026/12/centerpartiet-mindre-populara/",
-      "summary": "Centerpartiet skulle få hälften så många röster om det var val i dag. Det visar en ny undersökning.",
-      "date": "2026-12-15T08:56:31.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/11/Centerpartiet2.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "EU stoppar Ryssland i VM",
-      "link": "https://8sidor.se/sport/2026/12/ryssland-stoppas-i-vm-2/",
-      "summary": "Ryssland får inte vara med i VM i ishockey. EU har bestämt nya regler. De stoppar alla ryska idrottare och lag.",
-      "date": "2026-12-15T08:51:19.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/putinhockey.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Putin fick kritik",
-      "link": "https://8sidor.se/varlden/2026/12/putin-fick-kritik/",
-      "summary": "Rysslands ledare Vladimir Putin fick kritik på ett viktigt möte för ledare i världen.",
-      "date": "2026-12-15T08:41:31.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261215_putin.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Kris för Volvo",
-      "link": "https://8sidor.se/sverige/2026/12/kris-for-foretaget-volvo/",
-      "summary": "Det är kris på företaget Volvo Cars. Företaget säljer färre bilar än tidigare.",
-      "date": "2026-12-15T08:39:38.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/VolvoCars.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Hon firar jul i film",
-      "link": "https://8sidor.se/kultur/2026/12/hon-firar-jul-pa-tv/",
-      "summary": "Många gillar att se filmer om julen när det är jul. Nu finns en ny sådan film. Den heter Bara till jul .",
-      "date": "2026-12-15T08:38:10.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/bara-till-jul.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
-      "firstSeen": "2026-12-15T13:59:02.015Z"
-    },
-    {
-      "title": "Hon vill förbjuda slöja i skolan",
-      "link": "https://8sidor.se/politik/2026/12/hon-vill-forbjuda-sloja-i-skolan/",
-      "summary": "Ministern Romina Pourmokhtari vill förbjuda slöja i skolan för flickor under 14 år.",
-      "date": "2026-12-15T08:36:00.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/romina.jpg",
-      "source": "8 Sidor",
-      "sourceId": "8sidor",
       "firstSeen": "2026-12-15T13:59:02.015Z"
     }
   ]
