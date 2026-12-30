@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:10:03.300Z",
+  "updated": "2026-12-30T22:08:45.135Z",
   "sources": [
     {
       "id": "8sidor",
@@ -1494,17 +1494,6 @@
       "source": "8 Sidor",
       "color": "#d62828",
       "id": "8sidor-133"
-    },
-    {
-      "title": "Finlands president: Världens länder måste göra AI säkert tillsammans",
-      "link": "https://www.sverigesradio.se/artikel/9366430",
-      "summary": "Värdens regeringar måste jobba tillsammans för att göra AI säkert. Det sa Finlands president Alexander Stubb på det stora G20-mötet i USA på tisdagen. På mötet sa Storbritanniens och Tysklands ledare också att världens länder måste samarbeta för att AI ska bli säkert.",
-      "date": "2026-12-16T16:39:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/493/e0a0a97b-a6d3-4529-9041-59dc590632a2.jpg?w=1200&h=675&q=75",
-      "sourceId": "klartext",
-      "source": "Klartext",
-      "color": "#2a9d8f",
-      "id": "klartext-134"
     }
   ]
 }
