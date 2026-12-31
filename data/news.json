@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T22:08:45.135Z",
+  "updated": "2026-12-31T11:01:52.940Z",
   "sources": [
     {
       "id": "8sidor",
       "name": "8 Sidor",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "id": "radiosweden",
@@ -1373,127 +1373,6 @@
       "source": "8 Sidor",
       "color": "#d62828",
       "id": "8sidor-122"
-    },
-    {
-      "title": "Mycket svårare att få jobb inom data och IT",
-      "link": "https://www.sverigesradio.se/artikel/9366860",
-      "summary": "Det har blivit mycket svårare att få jobb inom data och IT. Till exempel som programmerare eller webbutvecklare. Det visar nya siffror från myndigheten SCB, som P3 Nyheter rapporterar om.",
-      "date": "2026-12-17T10:52:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/971fcc5f-a1b4-47bb-afeb-91cc48344861.jpg?w=1200&h=675&q=75",
-      "sourceId": "radiosweden",
-      "source": "Radio Sweden på lätt svenska",
-      "color": "#1d4e89",
-      "id": "radiosweden-123"
-    },
-    {
-      "title": "Anders och Mattias skickar hjälp till Ukraina inför julen",
-      "link": "https://www.sverigesradio.se/artikel/9366716",
-      "summary": "Kriget i Ukraina har snart pågått i fem år. Stödet från svenskar till ukrainare är fortfarande stort. Inför julen är det många som arbetar för att skicka hjälp till folket i Ukraina.",
-      "date": "2026-12-17T10:40:00.000Z",
-      "image": "https://image-api.sr.se/v1/static/AA/4916/a3c2a25b-cad4-4a05-aa9e-859c9b5db9f8.png?w=1200&h=675&q=75",
-      "sourceId": "radiosweden",
-      "source": "Radio Sweden på lätt svenska",
-      "color": "#1d4e89",
-      "id": "radiosweden-124"
-    },
-    {
-      "title": "Fler får presenter",
-      "link": "https://8sidor.se/sverige/2026/12/presenter-till-alla/",
-      "summary": "Personer i daglig verksamhet i Helsingborg ska få presenter på samma sätt som andra i kommunen.",
-      "date": "2026-12-17T09:28:18.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/julklapp.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-125"
-    },
-    {
-      "title": "Företag protesterar mot dyr el",
-      "link": "https://8sidor.se/sverige/2026/12/foretag-protesterar-mot-dyr-el/",
-      "summary": "Elen är mycket dyr i södra Sverige. Nu protesterar företag mot de höga priserna.",
-      "date": "2026-12-17T09:04:58.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/elen.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-126"
-    },
-    {
-      "title": "Svensk kritik mot länder i EU",
-      "link": "https://8sidor.se/varlden/2026/12/svensk-kritik-mot-lander-i-eu/",
-      "summary": "Flera länder i EU vill inte ge ett lån till Ukraina. Nu får länderna kritik av Sverige.",
-      "date": "2026-12-17T09:02:49.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/kristersson-.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-127"
-    },
-    {
-      "title": "Fler döda i mässling i USA",
-      "link": "https://8sidor.se/varlden/2026/12/fler-doda-i-massling-i-usa/",
-      "summary": "Färre dör av mässling \u0003 än någonsin tidigare i världen. Men i USA har 20 personer dött efter att ha smittats i år.",
-      "date": "2026-12-17T08:59:52.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/vaccinmassling.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-128"
-    },
-    {
-      "title": "Många smittade till sjukhus",
-      "link": "https://8sidor.se/sverige/2026/12/manga-smittade-pa-sjukhus/",
-      "summary": "Just nu blir många sjuka i viruset corona och influensa. Allt fler åker till sjukhus för att få vård.",
-      "date": "2026-12-17T08:38:45.000Z",
-      "image": "https://8sidor.se/app/uploads/2025/11/251113_sjukhuset.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-129"
-    },
-    {
-      "title": "Häcken ute ur Champions League",
-      "link": "https://8sidor.se/sport/2026/12/hacken-ute-ur-champions-league/",
-      "summary": "Laget Häcken från Göteborg förlorade matchen mot Lyon. Det betyder att Häcken nu är ute ur tävlingen Champions League.",
-      "date": "2026-12-17T08:35:50.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/annaanvegard.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-130"
-    },
-    {
-      "title": "Så ska hennes parti rösta",
-      "link": "https://8sidor.se/politik/2026/12/sa-ska-hennes-parti-rosta/",
-      "summary": "Socialdemokraterna kan rösta ja till Sverigedemokraternas förslag i riksdagen. Det säger Lena Hallengren.",
-      "date": "2026-12-17T08:35:32.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261216-sdsamarbete2uv-873c7b47-a001nh.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-131"
-    },
-    {
-      "title": "Gyökeres får Guldbollen",
-      "link": "https://8sidor.se/sport/2026/12/viktor-gyokeres-far-guldbollen/",
-      "summary": "Viktor Gyökeres är årets bästa svenska man som spelar fotboll. Därför får han Guldbollen.",
-      "date": "2026-12-17T08:34:56.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/viktorgyokeres.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-132"
-    },
-    {
-      "title": "Israel dödade FN-soldater",
-      "link": "https://8sidor.se/varlden/2026/12/israel-dodade-fn-soldater/",
-      "summary": "Israels militärer har dödat fyra soldater som jobbade för Förenta Nationerna, FN. Det hände i Syrien.",
-      "date": "2026-12-17T08:33:33.000Z",
-      "image": "https://8sidor.se/app/uploads/2026/12/261217_syrien.jpg",
-      "sourceId": "8sidor",
-      "source": "8 Sidor",
-      "color": "#d62828",
-      "id": "8sidor-133"
     }
   ]
 }
